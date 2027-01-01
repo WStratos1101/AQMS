@@ -381,7 +381,9 @@ final class GbotManager: ObservableObject {
                         if Self.hideArmyBots && (cat.lowercased().contains("army") || e.name.lowercased().contains("army")) {
                             continue
                         }
-                        let url = bDir.appendingPathComponent(e.file)
+                        guard let url = SecurityPathGuard.safeSubpathURL(in: bDir, relativePath: e.file) else {
+                            continue
+                        }
                         byId[e.id] = GbotFileEntry(
                             id: e.id,
                             name: e.name,
@@ -424,17 +426,26 @@ final class GbotManager: ObservableObject {
     func importGbot(from url: URL) {
         let accessed = url.startAccessingSecurityScopedResource()
         defer { if accessed { url.stopAccessingSecurityScopedResource() } }
-        guard let text = try? String(contentsOf: url, encoding: .utf8) else {
-            bridge.appendLog("[Gbot] Failed to read \(url.lastPathComponent)")
+        guard let safeName = SecurityPathGuard.safeFileName(url.lastPathComponent),
+              let dest = SecurityPathGuard.safeSubpathURL(
+                in: gbotDir,
+                relativePath: safeName.lowercased().hasSuffix(".gbot") ? safeName : "\(safeName).gbot"
+              ) else {
+            bridge.appendLog("[Gbot] Blocked unsafe filename")
+            return
+        }
+        guard let data = try? Data(contentsOf: url),
+              data.count <= 5 * 1024 * 1024,
+              let text = String(data: data, encoding: .utf8) else {
+            bridge.appendLog("[Gbot] Failed to read \(safeName)")
             return
         }
         guard (try? GbotParser.parse(json: text)) != nil else {
-            bridge.appendLog("[Gbot] Invalid .gbot file: \(url.lastPathComponent)")
+            bridge.appendLog("[Gbot] Invalid .gbot file: \(safeName)")
             return
         }
-        let dest = gbotDir.appendingPathComponent(url.lastPathComponent)
         try? text.write(to: dest, atomically: true, encoding: .utf8)
-        bridge.appendLog("[Gbot] Imported \(url.lastPathComponent)")
+        bridge.appendLog("[Gbot] Imported \(dest.lastPathComponent)")
         reloadFiles()
     }
 
@@ -449,15 +460,7 @@ final class GbotManager: ObservableObject {
             return
         }
 
-        let backends: [BotBackend]
-        if targetMode == .visual {
-            backends = [bridge.bot]
-        } else {
-            bridge.skadiManager.stopAll()
-            bridge.skadiManager.mode = .gbot
-            bridge.skadiManager.connectAll()
-            backends = bridge.skadiManager.slots
-        }
+        let backends = runner.resolveTargetBackends(mode: targetMode, bridge: bridge)
 
         guard !backends.isEmpty else {
             bridge.appendLog("[Gbot] No target account available")
@@ -478,8 +481,15 @@ final class GbotManager: ObservableObject {
             group.enter()
             let t = Thread { [weak self] in
                 defer { group.leave() }
+                guard let self else { return }
                 autoreleasepool {
-                    self?.executeLoop(config: cfg, backend: backend, runID: runID)
+                    if backend.isRawTcp && !self.runner.waitUntilReady(backend: backend, runID: runID, timeoutMs: 20_000) {
+                        if !self.isCancelled(runID) {
+                            self.bridge.appendLog("[Gbot] \(backend.backendLabel) did not finish connecting in 20s - skipped")
+                        }
+                        return
+                    }
+                    self.executeLoop(config: cfg, backend: backend, runID: runID)
                 }
             }
             t.name = "AQMS Gbot (\(backend.backendLabel))"
@@ -519,14 +529,7 @@ final class GbotManager: ObservableObject {
     }
 
     static func normalizeMapName(_ map: String) -> String {
-        let trimmed = map.trimmingCharacters(in: .whitespacesAndNewlines).lowercased()
-        if let dash = trimmed.lastIndex(of: "-") {
-            let suffix = trimmed[trimmed.index(after: dash)...]
-            if !suffix.isEmpty && (suffix.allSatisfy(\.isNumber) || suffix.hasPrefix("1e9")) {
-                return String(trimmed[..<dash])
-            }
-        }
-        return trimmed
+        BotRunController.normalizeMapName(map)
     }
 
     static func rewritePacketRoomId(_ packet: String, liveRoomId: Int?) -> String {
@@ -652,24 +655,15 @@ final class GbotManager: ObservableObject {
                 let resolvedMap = resolve(cmd.mapName)
                 let resolvedCell = resolve(cmd.cell)
                 let resolvedPad = resolve(cmd.pad)
-                let curMap = Self.normalizeMapName(callOnBackend(backend) { backend.mapName })
-                let targetMap = Self.normalizeMapName(resolvedMap)
-                if !targetMap.isEmpty && !targetMap.contains("[") && curMap != targetMap {
-                    enforceGap(&lastMapMoveTime, 1.8)
-                    guard !isCancelled(runID) else { break }
-                    bridge.appendLog("[Gbot] Joining \(resolvedMap) (\(resolvedCell.isEmpty ? "Enter" : resolvedCell))")
-                    callOnBackend(backend) {
-                        backend.join(resolvedMap, cell: resolvedCell.isEmpty ? "Enter" : resolvedCell, pad: resolvedPad.isEmpty ? "Spawn" : resolvedPad)
-                    }
-
-                    var waited = 0
-                    while !isCancelled(runID) && waited < 4500 {
-                        sleepInterruptible(300, runID: runID)
-                        waited += 300
-                        let nowMap = Self.normalizeMapName(callOnBackend(backend) { backend.mapName })
-                        if nowMap == targetMap { break }
-                    }
-                }
+                runner.joinMapAndWait(
+                    resolvedMap,
+                    cell: resolvedCell,
+                    pad: resolvedPad,
+                    backend: backend,
+                    runID: runID,
+                    enforceGap: { enforceGap(&lastMapMoveTime, $0) },
+                    log: { self.bridge.appendLog("[Gbot] \($0)") }
+                )
             case .moveToCell:
                 let c = resolve(cmd.cell)
                 let p = resolve(cmd.pad)
@@ -688,19 +682,19 @@ final class GbotManager: ObservableObject {
                 }
             case .kill, .attack:
                 let mon = resolve(cmd.monster)
-                killOne(monster: mon.isEmpty ? "*" : mon, backend: backend, runID: runID)
+                runner.killOne(monster: mon, backend: backend, bridge: bridge, runID: runID, maxAttempts: 90, pollMs: 380)
             case .killFor, .hunt:
                 let resolvedMap = resolve(cmd.mapName)
                 if !resolvedMap.isEmpty && !resolvedMap.contains("[") {
-                    let curMap = Self.normalizeMapName(callOnBackend(backend) { backend.mapName })
-                    let targetMap = Self.normalizeMapName(resolvedMap)
-                    if curMap != targetMap {
-                        enforceGap(&lastMapMoveTime, 1.8)
-                        let rc = resolve(cmd.cell)
-                        let rp = resolve(cmd.pad)
-                        callOnBackend(backend) { backend.join(resolvedMap, cell: rc.isEmpty ? "Enter" : rc, pad: rp.isEmpty ? "Spawn" : rp) }
-                        sleepInterruptible(1800, runID: runID)
-                    }
+                    runner.joinMapAndWait(
+                        resolvedMap,
+                        cell: resolve(cmd.cell),
+                        pad: resolve(cmd.pad),
+                        backend: backend,
+                        runID: runID,
+                        enforceGap: { enforceGap(&lastMapMoveTime, $0) },
+                        log: { self.bridge.appendLog("[Gbot] \($0)") }
+                    )
                 }
                 let mon = resolve(cmd.monster)
                 let item = resolve(cmd.itemName)
@@ -709,7 +703,7 @@ final class GbotManager: ObservableObject {
                         cmd.isTempItem ? backend.tempInventoryQuantity(item) : backend.inventoryQuantity(item)
                     }
                     if !item.isEmpty && have >= cmd.quantity { break }
-                    killOne(monster: mon.isEmpty ? "*" : mon, backend: backend, runID: runID)
+                    runner.killOne(monster: mon, backend: backend, bridge: bridge, runID: runID, maxAttempts: 90, pollMs: 380)
                     if item.isEmpty { break }
                 }
             case .useSkill:
@@ -787,69 +781,35 @@ final class GbotManager: ObservableObject {
                 callOnBackend(backend) { backend.getMapItem(cmd.itemId) }
             case .acceptQuest:
                 if cmd.questId > 0 {
-                    let alreadyActive = callOnBackend(backend) { backend.isQuestInProgress(cmd.questId) }
-                    if !alreadyActive {
-                        if let visual = backend as? SkuaBotAPI {
-                            let loaded = callOnBackend(backend) { visual.isQuestLoaded(cmd.questId) }
-                            if !loaded {
-                                enforceGap(&lastPacketTime, 0.75)
-                                callOnBackend(backend) { visual.loadQuests([cmd.questId]) }
-                                sleepInterruptible(850, runID: runID)
-                            }
-                        }
-                        for attempt in 0..<5 {
-                            guard !isCancelled(runID) else { break }
-                            let active = callOnBackend(backend) { backend.isQuestInProgress(cmd.questId) }
-                            if active { break }
-                            enforceGap(&lastPacketTime, 0.85)
-                            callOnBackend(backend) {
-                                if let visual = backend as? SkuaBotAPI {
-                                    if attempt == 0 && visual.isQuestLoaded(cmd.questId) {
-                                        visual.acceptQuest(cmd.questId)
-                                    } else {
-                                        visual.acceptQuestPacket(cmd.questId)
-                                    }
-                                } else {
-                                    backend.acceptQuest(cmd.questId)
-                                }
-                            }
-                            var waited = 0
-                            while !isCancelled(runID) && waited < 900 {
-                                sleepInterruptible(180, runID: runID)
-                                waited += 180
-                                if callOnBackend(backend, { backend.isQuestInProgress(cmd.questId) }) { break }
-                            }
-                        }
-                    }
+                    runner.ensureAcceptQuest(
+                        cmd.questId,
+                        backend: backend,
+                        runID: runID,
+                        enforceGap: { enforceGap(&lastPacketTime, $0) },
+                        log: { self.bridge.appendLog($0) }
+                    )
                 }
             case .completeQuest:
                 if cmd.questId > 0 {
                     let tries = max(cmd.completeTry, 2)
-                    for attempt in 0..<tries {
-                        guard !isCancelled(runID) else { break }
-                        enforceGap(&lastPacketTime, 0.75)
-                        callOnBackend(backend) {
-                            if let visual = backend as? SkuaBotAPI {
-                                if attempt == 0 {
-                                    visual.completeQuest(cmd.questId, itemId: cmd.questItemId, special: false)
-                                } else {
-                                    visual.completeQuestPacket(cmd.questId, itemId: cmd.questItemId, special: false, turnIns: 1)
-                                }
-                            } else {
-                                backend.completeQuest(cmd.questId, itemId: cmd.questItemId, special: false)
-                            }
-                        }
-                        sleepInterruptible(max(700, cmd.delayMs), runID: runID)
-                        let stillInProg = callOnBackend(backend) { backend.isQuestInProgress(cmd.questId) }
-                        if !stillInProg {
-                            bridge.appendLog("[Gbot] Turned in quest #\(cmd.questId)")
-                            break
-                        }
-                    }
+                    runner.ensureCompleteQuest(
+                        cmd.questId,
+                        itemId: cmd.questItemId,
+                        tries: tries,
+                        waitMs: max(700, cmd.delayMs),
+                        backend: backend,
+                        runID: runID,
+                        enforceGap: { enforceGap(&lastPacketTime, $0) },
+                        log: { self.bridge.appendLog("[Gbot] \($0)") }
+                    )
                     if cmd.reAccept && !isCancelled(runID) {
-                        enforceGap(&lastPacketTime, 0.65)
-                        callOnBackend(backend) { backend.ensureAccept(cmd.questId) }
-                        sleepInterruptible(500, runID: runID)
+                        runner.ensureAcceptQuest(
+                            cmd.questId,
+                            backend: backend,
+                            runID: runID,
+                            enforceGap: { enforceGap(&lastPacketTime, $0) },
+                            log: { self.bridge.appendLog($0) }
+                        )
                     }
                 }
             case .statement:
@@ -927,34 +887,6 @@ final class GbotManager: ObservableObject {
             default:
                 sleepInterruptible(max(minDelay, activeBotDelay), runID: runID)
             }
-        }
-    }
-
-    private func killOne(monster: String, backend: BotBackend, runID: UUID) {
-        let target = monster.isEmpty ? "*" : monster
-        var tries = 0
-        while !isCancelled(runID) && tries < 90 {
-            let state: (alivePlayer: Bool, aliveTarget: Bool) = callOnBackend(backend) {
-                guard backend.alive else { return (false, true) }
-                let mons = backend.availableMonsters().filter { $0.alive }
-                let match = (target == "*")
-                    ? !mons.isEmpty
-                    : mons.contains { $0.name.localizedCaseInsensitiveContains(target) }
-                if match {
-                    _ = backend.attack(name: target)
-                    let rotation = backend.isRawTcp ? [1, 2, 3, 4] : self.bridge.activeSkillIndices()
-                    backend.useSkillRotation(rotation)
-                }
-                return (true, match)
-            }
-            if !state.alivePlayer {
-                sleepInterruptible(1200, runID: runID)
-                tries += 1
-                continue
-            }
-            if !state.aliveTarget { break }
-            sleepInterruptible(380, runID: runID)
-            tries += 1
         }
     }
 

@@ -248,14 +248,13 @@ struct GbotPanelView: View {
         return ["All"] + cats.sorted()
     }
 
-    private var filteredFiles: [GbotFileEntry] {
+    private var matchingFiles: [GbotFileEntry] {
         let q = searchText.trimmingCharacters(in: .whitespacesAndNewlines)
-        let list = gbot.files.filter { f in
+        return gbot.files.filter { f in
             if selectedCategory != "All" && f.category != selectedCategory { return false }
             if q.isEmpty { return true }
             return f.name.localizedCaseInsensitiveContains(q) || f.category.localizedCaseInsensitiveContains(q)
         }
-        return Array(list.prefix(100))
     }
 
     var body: some View {
@@ -280,8 +279,10 @@ struct GbotPanelView: View {
             Rectangle().fill(AQTheme.hairline).frame(height: 1)
 
             ScrollView {
+                let allMatches = matchingFiles
+                let shown = Array(allMatches.prefix(100))
                 LazyVStack(alignment: .leading, spacing: 0) {
-                    ForEach(filteredFiles) { entry in
+                    ForEach(shown) { entry in
                         let isActive = gbot.isRunning && gbot.activeName == entry.name
                         VStack(spacing: 0) {
                             HStack(spacing: 10) {
@@ -315,6 +316,12 @@ struct GbotPanelView: View {
                             .frame(minHeight: AQMetrics.rowMinHeight)
                             Rectangle().fill(AQTheme.hairline).frame(height: 1)
                         }
+                    }
+                    if allMatches.count > shown.count {
+                        Text("Showing \(shown.count) of \(allMatches.count) scripts · type to narrow search")
+                            .font(.system(size: 11.5, design: .monospaced))
+                            .foregroundStyle(AQTheme.labelSecondary)
+                            .padding(.vertical, 10)
                     }
                 }
                 .padding(.bottom, 12)

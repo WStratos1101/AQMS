@@ -62,8 +62,8 @@ targets:
       path: Info.plist
       properties:
         CFBundleDisplayName: AQMS
-        CFBundleShortVersionString: "1.0.0"
-        CFBundleVersion: "1"
+        CFBundleShortVersionString: "1.0.1"
+        CFBundleVersion: "2"
         CFBundleIcons:
           CFBundlePrimaryIcon:
             CFBundleIconFiles:
@@ -80,7 +80,7 @@ targets:
         UIViewControllerBasedStatusBarAppearance: false
         UILaunchScreen: {}
         NSAppTransportSecurity:
-          NSAllowsArbitraryLoads: true
+          NSAllowsArbitraryLoads: false
         UIRequiredDeviceCapabilities:
           - arm64
           - metal

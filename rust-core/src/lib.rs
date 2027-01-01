@@ -26,6 +26,8 @@ use std::collections::HashSet;
 use std::ffi::{CStr, CString, c_char, c_void};
 use std::fs::{File, OpenOptions};
 use std::io::{self, Write};
+#[cfg(unix)]
+use std::os::unix::fs::OpenOptionsExt;
 use std::path::{Path, PathBuf};
 use std::rc::Rc;
 use std::sync::{Arc, Mutex};
@@ -45,6 +47,28 @@ struct CallbackTarget {
 unsafe impl Send for CallbackTarget {}
 unsafe impl Sync for CallbackTarget {}
 
+fn scrub_log_secrets(input: &str) -> String {
+    let lower = input.to_ascii_lowercase();
+    if lower.contains("\"pass\"")
+        || lower.contains("\"password\"")
+        || lower.contains("\"strtoken\"")
+        || lower.contains("\"stoken\"")
+        || lower.contains("<pword>")
+        || lower.contains("%login%")
+    {
+        return "[REDACTED_CREDENTIALS]".to_string();
+    }
+    input.to_string()
+}
+
+fn open_private_log(path: &Path) -> io::Result<File> {
+    let mut opts = OpenOptions::new();
+    opts.create(true).append(true);
+    #[cfg(unix)]
+    opts.mode(0o600);
+    opts.open(path)
+}
+
 impl CallbackTarget {
     fn emit(&self, event: &str, args: &[Json]) {
         let serialized = serde_json::to_string(args).unwrap_or_else(|_| "[]".to_string());
@@ -53,14 +77,15 @@ impl CallbackTarget {
             && let Ok(mut guard) = self.log_file.lock()
             && let Some(file) = guard.as_mut()
         {
-            let snippet = if serialized.len() > 300 {
+            let cleaned = scrub_log_secrets(&serialized);
+            let snippet = if cleaned.len() > 300 {
                 let mut end = 300;
-                while end > 0 && !serialized.is_char_boundary(end) {
+                while end > 0 && !cleaned.is_char_boundary(end) {
                     end -= 1;
                 }
-                &serialized[..end]
+                &cleaned[..end]
             } else {
-                &serialized
+                &cleaned
             };
             let _ = writeln!(file, "[{event}] {snippet}");
             let _ = file.flush();
@@ -136,7 +161,10 @@ impl NavigatorInterface for IosNavigatorInterface {
     fn navigate_to_website(&self, _url: Url) {}
 
     async fn open_file(&self, path: &Path) -> io::Result<File> {
-        File::open(path)
+        let owned = path.to_path_buf();
+        tokio::task::spawn_blocking(move || File::open(owned))
+            .await
+            .map_err(io::Error::other)?
     }
 
     async fn confirm_socket(&self, _host: &str, _port: u16) -> bool {
@@ -292,7 +320,7 @@ fn json_to_external(val: &Json) -> ExternalValue {
 }
 
 #[unsafe(no_mangle)]
-pub extern "C" fn aqms_player_create(
+pub unsafe extern "C" fn aqms_player_create(
     metal_layer: *mut c_void,
     width: u32,
     height: u32,
@@ -369,7 +397,7 @@ pub extern "C" fn aqms_player_create(
     }
     let panic_log_path = log_file_path.clone();
     std::panic::set_hook(Box::new(move |info| {
-        if let Ok(mut f) = OpenOptions::new().create(true).append(true).open(&panic_log_path) {
+        if let Ok(mut f) = open_private_log(&panic_log_path) {
             let _ = writeln!(f, "[__panic] {info}");
             let _ = f.flush();
         }
@@ -383,7 +411,7 @@ pub extern "C" fn aqms_player_create(
     )) {
         Ok(res) => res,
         Err(e) => {
-            if let Ok(mut f) = OpenOptions::new().create(true).append(true).open(&log_file_path) {
+            if let Ok(mut f) = open_private_log(&log_file_path) {
                 let _ = writeln!(f, "[__error] request_adapter_and_device failed: {e}");
             }
             return std::ptr::null_mut();
@@ -401,11 +429,7 @@ pub extern "C" fn aqms_player_create(
         Err(_) => return std::ptr::null_mut(),
     };
 
-    let log_file = OpenOptions::new()
-        .create(true)
-        .append(true)
-        .open(&log_file_path)
-        .ok();
+    let log_file = open_private_log(&log_file_path).ok();
     let cb_target = Arc::new(CallbackTarget {
         cb: callback,
         user_data: user_data as usize,
@@ -501,7 +525,7 @@ pub extern "C" fn aqms_player_create(
 }
 
 #[unsafe(no_mangle)]
-pub extern "C" fn aqms_player_destroy(player: *mut AqmsPlayer) {
+pub unsafe extern "C" fn aqms_player_destroy(player: *mut AqmsPlayer) {
     if !player.is_null() {
         unsafe {
             drop(Box::from_raw(player));
@@ -510,7 +534,7 @@ pub extern "C" fn aqms_player_destroy(player: *mut AqmsPlayer) {
 }
 
 #[unsafe(no_mangle)]
-pub extern "C" fn aqms_player_tick(player: *mut AqmsPlayer) {
+pub unsafe extern "C" fn aqms_player_tick(player: *mut AqmsPlayer) {
     if player.is_null() {
         return;
     }
@@ -586,7 +610,7 @@ pub extern "C" fn aqms_player_tick(player: *mut AqmsPlayer) {
 }
 
 #[unsafe(no_mangle)]
-pub extern "C" fn aqms_player_resize(
+pub unsafe extern "C" fn aqms_player_resize(
     player: *mut AqmsPlayer,
     width: u32,
     height: u32,
@@ -613,7 +637,7 @@ pub extern "C" fn aqms_player_resize(
 }
 
 #[unsafe(no_mangle)]
-pub extern "C" fn aqms_player_pointer_event(
+pub unsafe extern "C" fn aqms_player_pointer_event(
     player: *mut AqmsPlayer,
     kind: i32,
     x: f64,
@@ -658,7 +682,7 @@ pub extern "C" fn aqms_player_pointer_event(
 }
 
 #[unsafe(no_mangle)]
-pub extern "C" fn aqms_player_wheel_event(player: *mut AqmsPlayer, delta_lines: f64) {
+pub unsafe extern "C" fn aqms_player_wheel_event(player: *mut AqmsPlayer, delta_lines: f64) {
     if player.is_null() || !delta_lines.is_finite() || delta_lines == 0.0 {
         return;
     }
@@ -672,7 +696,7 @@ pub extern "C" fn aqms_player_wheel_event(player: *mut AqmsPlayer, delta_lines: 
 }
 
 #[unsafe(no_mangle)]
-pub extern "C" fn aqms_player_tick_count(player: *mut AqmsPlayer) -> u64 {
+pub unsafe extern "C" fn aqms_player_tick_count(player: *mut AqmsPlayer) -> u64 {
     if player.is_null() {
         return 0;
     }
@@ -681,7 +705,7 @@ pub extern "C" fn aqms_player_tick_count(player: *mut AqmsPlayer) -> u64 {
 }
 
 #[unsafe(no_mangle)]
-pub extern "C" fn aqms_player_text_input(player: *mut AqmsPlayer, utf8: *const c_char) {
+pub unsafe extern "C" fn aqms_player_text_input(player: *mut AqmsPlayer, utf8: *const c_char) {
     if player.is_null() {
         return;
     }
@@ -709,7 +733,7 @@ pub extern "C" fn aqms_player_text_input(player: *mut AqmsPlayer, utf8: *const c
 }
 
 #[unsafe(no_mangle)]
-pub extern "C" fn aqms_player_key_event(
+pub unsafe extern "C" fn aqms_player_key_event(
     player: *mut AqmsPlayer,
     is_down: bool,
     ascii_code: u32,
@@ -853,7 +877,7 @@ pub extern "C" fn aqms_player_key_event(
 }
 
 #[unsafe(no_mangle)]
-pub extern "C" fn aqms_player_is_text_input_focused(player: *mut AqmsPlayer) -> i32 {
+pub unsafe extern "C" fn aqms_player_is_text_input_focused(player: *mut AqmsPlayer) -> i32 {
     if player.is_null() {
         return 0;
     }
@@ -868,7 +892,7 @@ pub extern "C" fn aqms_player_is_text_input_focused(player: *mut AqmsPlayer) -> 
 }
 
 #[unsafe(no_mangle)]
-pub extern "C" fn aqms_player_clear_text_focus(player: *mut AqmsPlayer) {
+pub unsafe extern "C" fn aqms_player_clear_text_focus(player: *mut AqmsPlayer) {
     if player.is_null() {
         return;
     }
@@ -884,7 +908,7 @@ pub extern "C" fn aqms_player_clear_text_focus(player: *mut AqmsPlayer) {
 }
 
 #[unsafe(no_mangle)]
-pub extern "C" fn aqms_player_call_external(
+pub unsafe extern "C" fn aqms_player_call_external(
     player: *mut AqmsPlayer,
     name: *const c_char,
     args_json: *const c_char,
@@ -915,7 +939,7 @@ pub extern "C" fn aqms_player_call_external(
 }
 
 #[unsafe(no_mangle)]
-pub extern "C" fn aqms_player_set_headless(player: *mut AqmsPlayer, enabled: bool) {
+pub unsafe extern "C" fn aqms_player_set_headless(player: *mut AqmsPlayer, enabled: bool) {
     if player.is_null() {
         return;
     }
@@ -934,7 +958,7 @@ pub extern "C" fn aqms_player_set_headless(player: *mut AqmsPlayer, enabled: boo
 }
 
 #[unsafe(no_mangle)]
-pub extern "C" fn aqms_player_trim_memory(player: *mut AqmsPlayer, thorough: bool) {
+pub unsafe extern "C" fn aqms_player_trim_memory(player: *mut AqmsPlayer, thorough: bool) {
     if player.is_null() {
         return;
     }
@@ -947,7 +971,7 @@ pub extern "C" fn aqms_player_trim_memory(player: *mut AqmsPlayer, thorough: boo
 }
 
 #[unsafe(no_mangle)]
-pub extern "C" fn aqms_player_set_fps(player: *mut AqmsPlayer, fps: f64) {
+pub unsafe extern "C" fn aqms_player_set_fps(player: *mut AqmsPlayer, fps: f64) {
     if player.is_null() {
         return;
     }
@@ -958,7 +982,7 @@ pub extern "C" fn aqms_player_set_fps(player: *mut AqmsPlayer, fps: f64) {
 }
 
 #[unsafe(no_mangle)]
-pub extern "C" fn aqms_player_set_interpolation(player: *mut AqmsPlayer, enabled: bool) {
+pub unsafe extern "C" fn aqms_player_set_interpolation(player: *mut AqmsPlayer, enabled: bool) {
     if player.is_null() {
         return;
     }
@@ -968,7 +992,7 @@ pub extern "C" fn aqms_player_set_interpolation(player: *mut AqmsPlayer, enabled
 }
 
 #[unsafe(no_mangle)]
-pub extern "C" fn aqms_player_measured_fps(player: *mut AqmsPlayer) -> f64 {
+pub unsafe extern "C" fn aqms_player_measured_fps(player: *mut AqmsPlayer) -> f64 {
     if player.is_null() {
         return 0.0;
     }
@@ -977,7 +1001,7 @@ pub extern "C" fn aqms_player_measured_fps(player: *mut AqmsPlayer) -> f64 {
 }
 
 #[unsafe(no_mangle)]
-pub extern "C" fn aqms_player_set_quality(player: *mut AqmsPlayer, quality: i32) {
+pub unsafe extern "C" fn aqms_player_set_quality(player: *mut AqmsPlayer, quality: i32) {
     if player.is_null() {
         return;
     }
@@ -993,7 +1017,7 @@ pub extern "C" fn aqms_player_set_quality(player: *mut AqmsPlayer, quality: i32)
 }
 
 #[unsafe(no_mangle)]
-pub extern "C" fn aqms_player_memory_report(player: *mut AqmsPlayer) -> *mut c_char {
+pub unsafe extern "C" fn aqms_player_memory_report(player: *mut AqmsPlayer) -> *mut c_char {
     if player.is_null() {
         return std::ptr::null_mut();
     }
@@ -1018,7 +1042,7 @@ pub extern "C" fn aqms_player_memory_report(player: *mut AqmsPlayer) -> *mut c_c
 }
 
 #[unsafe(no_mangle)]
-pub extern "C" fn aqms_string_free(ptr: *mut c_char) {
+pub unsafe extern "C" fn aqms_string_free(ptr: *mut c_char) {
     if !ptr.is_null() {
         unsafe {
             drop(CString::from_raw(ptr));

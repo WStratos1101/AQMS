@@ -62,11 +62,15 @@ extension SkuaBotAPI: BotBackend {
 
     func tempInventoryQuantity(_ name: String) -> Int {
         guard let arr = getObject("world.myAvatar.tempitems") as? [[String: Any]] else { return 0 }
-        let lower = name.lowercased()
+        let trimmed = name.trimmingCharacters(in: .whitespacesAndNewlines)
+        let numId = Int(trimmed)
+        let lower = trimmed.lowercased()
         return arr.reduce(0) { acc, d in
+            let itemId = (d["ItemID"] as? NSNumber)?.intValue ?? Int("\(d["ItemID"] ?? 0)") ?? 0
             let sName = (d["sName"] as? String) ?? ""
-            guard sName.lowercased() == lower else { return acc }
-            let qty = (d["iQty"] as? NSNumber)?.intValue ?? 1
+            let matched = (numId != nil && numId! > 0 && itemId == numId!) || sName.lowercased() == lower
+            guard matched else { return acc }
+            let qty = (d["iQty"] as? NSNumber)?.intValue ?? Int("\(d["iQty"] ?? 1)") ?? 1
             return acc + qty
         }
     }
@@ -171,5 +175,187 @@ final class BotRunController {
             waited += 300
         }
         return callOnBackend(backend) { backend.isLoggedIn && !backend.mapName.isEmpty }
+    }
+
+    static func normalizeMapName(_ map: String) -> String {
+        let trimmed = map.trimmingCharacters(in: .whitespacesAndNewlines).lowercased()
+        if let dash = trimmed.lastIndex(of: "-") {
+            let suffix = trimmed[trimmed.index(after: dash)...]
+            if !suffix.isEmpty && (suffix.allSatisfy(\.isNumber) || suffix.hasPrefix("1e")) {
+                return String(trimmed[..<dash])
+            }
+        }
+        return trimmed
+    }
+
+    func resolveTargetBackends(mode: GbotTargetMode, bridge: PlayerBridge) -> [BotBackend] {
+        if mode == .visual {
+            return [bridge.bot]
+        }
+        bridge.skadiManager.stopAll()
+        bridge.skadiManager.mode = .gbot
+        bridge.skadiManager.connectAll()
+        return bridge.skadiManager.slots
+    }
+
+    func joinMapAndWait(
+        _ map: String,
+        cell: String,
+        pad: String,
+        backend: BotBackend,
+        runID: UUID,
+        enforceGap: (Double) -> Void,
+        log: ((String) -> Void)? = nil
+    ) {
+        let targetMap = Self.normalizeMapName(map)
+        guard !targetMap.isEmpty, !targetMap.contains("[") else { return }
+        let curMap = Self.normalizeMapName(callOnBackend(backend) { backend.mapName })
+        guard curMap != targetMap else { return }
+        enforceGap(1.8)
+        guard !isCancelled(runID) else { return }
+        let destCell = cell.isEmpty ? "Enter" : cell
+        let destPad = pad.isEmpty ? "Spawn" : pad
+        log?("Joining \(map) (\(destCell))")
+        callOnBackend(backend) { backend.join(map, cell: destCell, pad: destPad) }
+        var waited = 0
+        while !isCancelled(runID) && waited < 4500 {
+            sleepInterruptible(300, runID: runID)
+            waited += 300
+            if Self.normalizeMapName(callOnBackend(backend) { backend.mapName }) == targetMap {
+                break
+            }
+        }
+    }
+
+    func killOne(
+        monster: String,
+        backend: BotBackend,
+        bridge: PlayerBridge,
+        runID: UUID,
+        maxAttempts: Int = 100,
+        pollMs: Int = 360
+    ) {
+        let target = monster.isEmpty ? "*" : monster
+        var attempts = 0
+        while !isCancelled(runID) && attempts < maxAttempts {
+            let state: (alivePlayer: Bool, aliveTarget: Bool) = callOnBackend(backend) {
+                guard backend.alive else { return (false, true) }
+                let mons = backend.availableMonsters().filter { $0.alive }
+                let found = (target == "*")
+                    ? !mons.isEmpty
+                    : mons.contains { $0.name.localizedCaseInsensitiveContains(target) }
+                if found {
+                    _ = backend.attack(name: target)
+                    let rotation = backend.isRawTcp ? [1, 2, 3, 4] : bridge.activeSkillIndices()
+                    backend.useSkillRotation(rotation)
+                }
+                return (true, found)
+            }
+            if !state.alivePlayer {
+                sleepInterruptible(1200, runID: runID)
+                attempts += 1
+                continue
+            }
+            if !state.aliveTarget { break }
+            sleepInterruptible(pollMs, runID: runID)
+            attempts += 1
+        }
+    }
+
+    @discardableResult
+    func ensureAcceptQuest(
+        _ id: Int,
+        backend: BotBackend,
+        runID: UUID,
+        enforceGap: (Double) -> Void,
+        log: ((String) -> Void)? = nil
+    ) -> Bool {
+        guard id > 0, !isCancelled(runID) else { return false }
+        if callOnBackend(backend, { backend.isQuestInProgress(id) }) {
+            return true
+        }
+        if let visual = backend as? SkuaBotAPI {
+            let loaded = callOnBackend(backend) { visual.isQuestLoaded(id) }
+            if !loaded {
+                enforceGap(0.75)
+                guard !isCancelled(runID) else { return false }
+                callOnBackend(backend) { visual.loadQuests([id]) }
+                sleepInterruptible(850, runID: runID)
+            }
+        }
+        for attempt in 0..<5 {
+            guard !isCancelled(runID) else { break }
+            if callOnBackend(backend, { backend.isQuestInProgress(id) }) {
+                return true
+            }
+            enforceGap(0.85)
+            guard !isCancelled(runID) else { break }
+            callOnBackend(backend) {
+                if let visual = backend as? SkuaBotAPI {
+                    if attempt == 0 && visual.isQuestLoaded(id) {
+                        visual.acceptQuest(id)
+                    } else {
+                        visual.acceptQuestPacket(id)
+                    }
+                } else {
+                    backend.acceptQuest(id)
+                }
+            }
+            var waited = 0
+            while !isCancelled(runID) && waited < 900 {
+                sleepInterruptible(180, runID: runID)
+                waited += 180
+                if callOnBackend(backend, { backend.isQuestInProgress(id) }) {
+                    return true
+                }
+            }
+        }
+        let finalOk = callOnBackend(backend) { backend.isQuestInProgress(id) }
+        if !finalOk && !isCancelled(runID) {
+            log?("[Quest] Failed to accept #\(id)")
+        }
+        return finalOk
+    }
+
+    @discardableResult
+    func ensureCompleteQuest(
+        _ id: Int,
+        itemId: Int = -1,
+        tries: Int = 4,
+        waitMs: Int = 900,
+        backend: BotBackend,
+        runID: UUID,
+        enforceGap: (Double) -> Void,
+        log: ((String) -> Void)? = nil
+    ) -> Bool {
+        guard id > 0, !isCancelled(runID) else { return false }
+        let attempts = max(1, tries)
+        let pollLimit = max(700, waitMs)
+        for attempt in 0..<attempts {
+            guard !isCancelled(runID) else { break }
+            enforceGap(0.85)
+            guard !isCancelled(runID) else { break }
+            callOnBackend(backend) {
+                if let visual = backend as? SkuaBotAPI {
+                    if attempt == 0 && visual.isQuestLoaded(id) {
+                        visual.completeQuest(id, itemId: itemId, special: false)
+                    } else {
+                        visual.completeQuestPacket(id, itemId: itemId, special: false, turnIns: 1)
+                    }
+                } else {
+                    backend.completeQuest(id, itemId: itemId, special: false)
+                }
+            }
+            var waited = 0
+            while !isCancelled(runID) && waited < pollLimit {
+                sleepInterruptible(180, runID: runID)
+                waited += 180
+                if !callOnBackend(backend, { backend.isQuestInProgress(id) }) {
+                    log?("[Quest] Turned in #\(id)")
+                    return true
+                }
+            }
+        }
+        return !callOnBackend(backend) { backend.isQuestInProgress(id) }
     }
 }

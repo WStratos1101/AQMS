@@ -161,7 +161,9 @@ final class ScriptEngine: ObservableObject {
                         if Self.isHiddenScript(category: cat, file: entry.file, name: entry.name) {
                             continue
                         }
-                        let url = bundleDir.appendingPathComponent(entry.file)
+                        guard let url = SecurityPathGuard.safeSubpathURL(in: bundleDir, relativePath: entry.file) else {
+                            continue
+                        }
                         byId[entry.id] = AQMSScript(
                             id: entry.id,
                             name: entry.name,
@@ -181,7 +183,9 @@ final class ScriptEngine: ObservableObject {
                     if Self.isHiddenScript(category: cat, file: entry.file, name: entry.name) {
                         continue
                     }
-                    let url = self.scriptsDir.appendingPathComponent(entry.file)
+                    guard let url = SecurityPathGuard.safeSubpathURL(in: self.scriptsDir, relativePath: entry.file) else {
+                        continue
+                    }
                     if fm.fileExists(atPath: url.path) {
                         byId[entry.id] = AQMSScript(
                             id: entry.id,
@@ -226,11 +230,12 @@ final class ScriptEngine: ObservableObject {
 
     func resolveScriptURL(relativePath: String) -> URL? {
         let cleaned = relativePath.trimmingCharacters(in: CharacterSet(charactersIn: "/ "))
-        let userURL = scriptsDir.appendingPathComponent(cleaned)
-        if FileManager.default.fileExists(atPath: userURL.path) {
+        if let userURL = SecurityPathGuard.safeSubpathURL(in: scriptsDir, relativePath: cleaned),
+           FileManager.default.fileExists(atPath: userURL.path) {
             return userURL
         }
-        if let bundleURL = bundledScriptsDir?.appendingPathComponent(cleaned),
+        if let bundleDir = bundledScriptsDir,
+           let bundleURL = SecurityPathGuard.safeSubpathURL(in: bundleDir, relativePath: cleaned),
            FileManager.default.fileExists(atPath: bundleURL.path) {
             return bundleURL
         }
@@ -243,7 +248,10 @@ final class ScriptEngine: ObservableObject {
 
     func saveSource(_ source: String, filename: String) {
         let safeName = filename.hasSuffix(".js") ? filename : "\(filename).js"
-        let url = scriptsDir.appendingPathComponent(safeName)
+        guard let url = SecurityPathGuard.safeSubpathURL(in: scriptsDir, relativePath: safeName) else {
+            bridge.appendLog("[Script] Blocked unsafe script path")
+            return
+        }
         try? FileManager.default.createDirectory(at: url.deletingLastPathComponent(), withIntermediateDirectories: true)
         try? source.write(to: url, atomically: true, encoding: .utf8)
         reloadScripts()
@@ -252,14 +260,16 @@ final class ScriptEngine: ObservableObject {
     func updateScriptsFromRepo() {
         guard !isUpdatingRepo else { return }
         let base = repoBaseURL.trimmingCharacters(in: CharacterSet(charactersIn: "/ "))
-        guard let manifestURL = URL(string: "\(base)/manifest.json") else {
-            repoStatus = "Invalid URL"
+        guard let baseURL = SecurityPathGuard.allowedHTTPSURL(base),
+              let manifestURL = SecurityPathGuard.allowedHTTPSURL("\(base)/manifest.json") else {
+            repoStatus = "Error: HTTPS URL required"
             return
         }
+        let expectedHost = baseURL.host?.lowercased()
         isUpdatingRepo = true
         repoStatus = "Fetching manifest.json..."
 
-        URLSession.shared.dataTask(with: manifestURL) { [weak self] data, _, err in
+        URLSession.shared.dataTask(with: manifestURL) { [weak self] data, response, err in
             guard let self else { return }
             if let err {
                 DispatchQueue.main.async {
@@ -268,12 +278,30 @@ final class ScriptEngine: ObservableObject {
                 }
                 return
             }
-            guard let data, let manifest = try? JSONDecoder().decode(ScriptManifest.self, from: data) else {
+            if let http = response as? HTTPURLResponse, !(200...299).contains(http.statusCode) {
+                DispatchQueue.main.async {
+                    self.isUpdatingRepo = false
+                    self.repoStatus = "HTTP \(http.statusCode)"
+                }
+                return
+            }
+            guard let data, data.count <= 10 * 1024 * 1024,
+                  let manifest = try? JSONDecoder().decode(ScriptManifest.self, from: data) else {
                 DispatchQueue.main.async {
                     self.isUpdatingRepo = false
                     self.repoStatus = "Invalid manifest.json"
                 }
                 return
+            }
+
+            let safeEntries = manifest.scripts.prefix(5000).compactMap { entry -> (ScriptManifestEntry, URL, URL)? in
+                guard entry.file.lowercased().hasSuffix(".js"),
+                      let dest = SecurityPathGuard.safeSubpathURL(in: self.scriptsDir, relativePath: entry.file),
+                      let fileURL = SecurityPathGuard.allowedHTTPSURL("\(base)/\(entry.file)"),
+                      fileURL.host?.lowercased() == expectedHost else {
+                    return nil
+                }
+                return (entry, dest, fileURL)
             }
 
             let manifestDest = self.scriptsDir.appendingPathComponent("manifest.json")
@@ -285,17 +313,18 @@ final class ScriptEngine: ObservableObject {
                 let countLock = NSLock()
                 var downloaded = 0
 
-                for entry in manifest.scripts {
-                    guard let fileURL = URL(string: "\(base)/\(entry.file)") else { continue }
+                for (_, dest, fileURL) in safeEntries {
                     semaphore.wait()
                     group.enter()
-                    URLSession.shared.dataTask(with: fileURL) { fData, _, _ in
+                    URLSession.shared.dataTask(with: fileURL) { fData, fResp, _ in
                         defer {
                             semaphore.signal()
                             group.leave()
                         }
-                        if let fData, let text = String(data: fData, encoding: .utf8) {
-                            let dest = self.scriptsDir.appendingPathComponent(entry.file)
+                        if let http = fResp as? HTTPURLResponse, !(200...299).contains(http.statusCode) {
+                            return
+                        }
+                        if let fData, fData.count <= 2 * 1024 * 1024, let text = String(data: fData, encoding: .utf8) {
                             try? FileManager.default.createDirectory(at: dest.deletingLastPathComponent(), withIntermediateDirectories: true)
                             try? text.write(to: dest, atomically: true, encoding: .utf8)
                             countLock.withLock { downloaded += 1 }
@@ -307,7 +336,7 @@ final class ScriptEngine: ObservableObject {
                 let finalCount = countLock.withLock { downloaded }
                 DispatchQueue.main.async {
                     self.isUpdatingRepo = false
-                    self.repoStatus = "Updated \(finalCount)/\(manifest.scripts.count) scripts (v\(manifest.version ?? "1"))"
+                    self.repoStatus = "Updated \(finalCount)/\(safeEntries.count) scripts (v\(manifest.version ?? "1"))"
                     self.reloadScripts()
                 }
             }
@@ -325,15 +354,7 @@ final class ScriptEngine: ObservableObject {
         }
         let runID = runner.beginNewRun()
 
-        let backends: [BotBackend]
-        if targetMode == .visual {
-            backends = [bridge.bot]
-        } else {
-            bridge.skadiManager.stopAll()
-            bridge.skadiManager.mode = .gbot
-            bridge.skadiManager.connectAll()
-            backends = bridge.skadiManager.slots
-        }
+        let backends = runner.resolveTargetBackends(mode: targetMode, bridge: bridge)
 
         guard !backends.isEmpty else {
             _ = runner.clearRunIfMatching(runID)
@@ -572,31 +593,7 @@ final class ScriptEngine: ObservableObject {
 
         let killFn: @convention(block) (String) -> Void = { [weak self] name in
             guard let self, !self.throwStopIfCancelled(runID) else { return }
-            let target = name.isEmpty ? "*" : name
-            var attempts = 0
-            while !self.isCancelled(runID) && attempts < 120 {
-                let state: (alivePlayer: Bool, aliveTarget: Bool) = self.callOnBackend(backend) {
-                    guard backend.alive else { return (false, true) }
-                    let mons = backend.availableMonsters().filter { $0.alive }
-                    let found = (target == "*")
-                        ? !mons.isEmpty
-                        : mons.contains { $0.name.localizedCaseInsensitiveContains(target) }
-                    if found {
-                        _ = backend.attack(name: target)
-                        let rotation = backend.isRawTcp ? [1, 2, 3, 4] : self.bridge.activeSkillIndices()
-                        backend.useSkillRotation(rotation)
-                    }
-                    return (true, found)
-                }
-                if !state.alivePlayer {
-                    self.cooperativeSleep(ms: 1200, runID: runID)
-                    attempts += 1
-                    continue
-                }
-                if !state.aliveTarget { break }
-                self.cooperativeSleep(ms: 350, runID: runID)
-                attempts += 1
-            }
+            self.runner.killOne(monster: name, backend: backend, bridge: self.bridge, runID: runID, maxAttempts: 120, pollMs: 350)
             _ = self.throwStopIfCancelled(runID)
         }
         let huntFn: @convention(block) (String) -> Void = { [weak self] name in
@@ -619,8 +616,12 @@ final class ScriptEngine: ObservableObject {
             }
         }
         let skillRotationFn: @convention(block) (JSValue) -> Void = { [weak self] arrVal in
-            let indices = (arrVal.toArray() as? [NSNumber])?.map { $0.intValue } ?? [1, 2, 3, 4]
-            self?.callOnBackend(backend) { backend.useSkillRotation(indices) }
+            guard let self else { return }
+            let parsed = (arrVal.toArray() as? [NSNumber])?.map { $0.intValue }
+            self.callOnBackend(backend) {
+                let indices = (parsed?.isEmpty == false) ? parsed! : (backend.isRawTcp ? [1, 2, 3, 4] : self.bridge.activeSkillIndices())
+                backend.useSkillRotation(indices)
+            }
         }
         let combatObj: [String: Any] = [
             "Monsters": { [weak self] () -> [[String: Any]] in
@@ -663,81 +664,30 @@ final class ScriptEngine: ObservableObject {
         ]
 
         let ensureAcceptFn: @convention(block) (Int) -> Bool = { [weak self] id in
-            guard let self, id > 0, !self.throwStopIfCancelled(runID) else { return false }
-            if self.callOnBackend(backend, { backend.isQuestInProgress(id) }) {
-                return true
-            }
-            if let visual = backend as? SkuaBotAPI {
-                let loaded = self.callOnBackend(backend) { visual.isQuestLoaded(id) }
-                if !loaded {
-                    enforceActionGap(0.75)
-                    guard !self.throwStopIfCancelled(runID) else { return false }
-                    self.callOnBackend(backend) { visual.loadQuests([id]) }
-                    self.cooperativeSleep(ms: 850, runID: runID)
-                }
-            }
-            for attempt in 0..<5 {
-                guard !self.isCancelled(runID) else { break }
-                if self.callOnBackend(backend, { backend.isQuestInProgress(id) }) {
-                    return true
-                }
-                enforceActionGap(0.85)
-                guard !self.isCancelled(runID) else { break }
-                self.callOnBackend(backend) {
-                    if let visual = backend as? SkuaBotAPI {
-                        if attempt == 0 && visual.isQuestLoaded(id) {
-                            visual.acceptQuest(id)
-                        } else {
-                            visual.acceptQuestPacket(id)
-                        }
-                    } else {
-                        backend.acceptQuest(id)
-                    }
-                }
-                var waited = 0
-                while !self.isCancelled(runID) && waited < 900 {
-                    self.cooperativeSleep(ms: 180, runID: runID)
-                    waited += 180
-                    if self.callOnBackend(backend, { backend.isQuestInProgress(id) }) {
-                        return true
-                    }
-                }
-            }
+            guard let self, !self.throwStopIfCancelled(runID) else { return false }
+            let ok = self.runner.ensureAcceptQuest(
+                id,
+                backend: backend,
+                runID: runID,
+                enforceGap: enforceActionGap,
+                log: { self.bridge.appendLog($0) }
+            )
             _ = self.throwStopIfCancelled(runID)
-            let finalOk = self.callOnBackend(backend) { backend.isQuestInProgress(id) }
-            if !finalOk && !self.isCancelled(runID) {
-                self.bridge.appendLog("[Quest] Failed to accept #\(id)")
-            }
-            return finalOk
+            return ok
         }
         let ensureCompleteFn: @convention(block) (Int, JSValue) -> Void = { [weak self] id, itemVal in
-            guard let self, id > 0, !self.throwStopIfCancelled(runID) else { return }
+            guard let self, !self.throwStopIfCancelled(runID) else { return }
             let itemId = itemVal.isNumber ? Int(itemVal.toInt32()) : -1
-            for attempt in 0..<4 {
-                guard !self.isCancelled(runID) else { break }
-                enforceActionGap(0.85)
-                guard !self.isCancelled(runID) else { break }
-                self.callOnBackend(backend) {
-                    if let visual = backend as? SkuaBotAPI {
-                        if attempt == 0 && visual.isQuestLoaded(id) {
-                            visual.completeQuest(id, itemId: itemId, special: false)
-                        } else {
-                            visual.completeQuestPacket(id, itemId: itemId, special: false, turnIns: 1)
-                        }
-                    } else {
-                        backend.completeQuest(id, itemId: itemId, special: false)
-                    }
-                }
-                var waited = 0
-                while !self.isCancelled(runID) && waited < 900 {
-                    self.cooperativeSleep(ms: 180, runID: runID)
-                    waited += 180
-                    if !self.callOnBackend(backend, { backend.isQuestInProgress(id) }) {
-                        self.bridge.appendLog("[Quest] Turned in #\(id)")
-                        return
-                    }
-                }
-            }
+            self.runner.ensureCompleteQuest(
+                id,
+                itemId: itemId,
+                tries: 4,
+                waitMs: 900,
+                backend: backend,
+                runID: runID,
+                enforceGap: enforceActionGap,
+                log: { self.bridge.appendLog($0) }
+            )
             _ = self.throwStopIfCancelled(runID)
         }
         let questsObj: [String: Any] = [
@@ -929,13 +879,22 @@ final class ScriptEngine: ObservableObject {
                 return self.callOnBackend(backend) { visual.rawAuras(forTarget: true) }
             } as @convention(block) () -> [[String: Any]]
         ]
+        let isRestrictedFlashPath: (String) -> Bool = { raw in
+            let segments = raw.lowercased().components(separatedBy: CharacterSet(charactersIn: ".[]\"' "))
+            for seg in segments {
+                if seg == "logininfo" || seg == "strpassword" || seg == "strtoken" || seg == "stoken" || seg == "password" {
+                    return true
+                }
+            }
+            return false
+        }
         let flashObj: [String: Any] = [
             "GetGameObject": { [weak self] (path: String) -> Any? in
-                guard let self, let visual = backend as? SkuaBotAPI else { return nil }
+                guard let self, let visual = backend as? SkuaBotAPI, !isRestrictedFlashPath(path) else { return nil }
                 return self.callOnBackend(backend) { visual.getObject(path) }
             } as @convention(block) (String) -> Any?,
             "SetGameObject": { [weak self] (path: String, val: JSValue) in
-                guard let self, let visual = backend as? SkuaBotAPI, let obj = val.toObject() else { return }
+                guard let self, let visual = backend as? SkuaBotAPI, !isRestrictedFlashPath(path), let obj = val.toObject() else { return }
                 self.callOnBackend(backend) { visual.setObject(path, obj) }
             } as @convention(block) (String, JSValue) -> Void,
             "Call": { [weak self] (name: String, argsVal: JSValue) -> String in
@@ -944,7 +903,7 @@ final class ScriptEngine: ObservableObject {
                 return self.callOnBackend(backend) { visual.call(name, arr) }
             } as @convention(block) (String, JSValue) -> String,
             "CallGameFunction": { [weak self] (path: String, argsVal: JSValue) -> String in
-                guard let self, let visual = backend as? SkuaBotAPI else { return "null" }
+                guard let self, let visual = backend as? SkuaBotAPI, !isRestrictedFlashPath(path) else { return "null" }
                 let arr = (argsVal.toArray()) ?? []
                 return self.callOnBackend(backend) { visual.callGameFunction(path, arr) }
             } as @convention(block) (String, JSValue) -> String

@@ -253,19 +253,24 @@ final class LoadoutManager: ObservableObject {
         bridge.appendLog("[Loadout] Equipping \(set.name) (\(pieces.count) items)...")
 
         for (i, item) in pieces.enumerated() {
+            let isLast = (i == pieces.count - 1)
             DispatchQueue.main.asyncAfter(deadline: .now() + Double(i) * 0.8) { [weak self] in
                 guard let self else { return }
+                let finishIfLast = {
+                    if isLast {
+                        self.isEquipping = false
+                        self.bridge.appendLog("[Loadout] Equipped \(set.name)")
+                    }
+                }
                 if !self.bridge.bot.inventoryContains(item) && self.bridge.bot.bankContains(item) {
                     self.bridge.bot.bankToInventory(item)
                     DispatchQueue.main.asyncAfter(deadline: .now() + 0.45) { [weak self] in
                         self?.bridge.bot.equipItem(item)
+                        finishIfLast()
                     }
                 } else {
                     self.bridge.bot.equipItem(item)
-                }
-                if i == pieces.count - 1 {
-                    self.isEquipping = false
-                    self.bridge.appendLog("[Loadout] Equipped \(set.name)")
+                    finishIfLast()
                 }
             }
         }
@@ -441,6 +446,7 @@ struct MobileQuestSheetView: View {
                             manager.openInGame([qid])
                             idInput = ""
                             titleInput = ""
+                            DispatchQueue.main.asyncAfter(deadline: .now() + 0.8) { refreshQuestStates() }
                         }
                     }
                     .buttonStyle(.borderedProminent)

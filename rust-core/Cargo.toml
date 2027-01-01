@@ -2,7 +2,7 @@
 
 [package]
 name = "aqms_player"
-version = "1.0.0"
+version = "1.0.1"
 edition = "2024"
 license = "GPL-3.0-only"
 description = "In-process iOS Ruffle/Metal static library for AQMS (Mugetsu 3.0.0-skua.1 + Abyssal)"

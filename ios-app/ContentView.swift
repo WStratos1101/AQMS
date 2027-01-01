@@ -108,52 +108,6 @@ struct ContentView: View {
 
                 if !bridge.isHeadless && !showPanel {
 
-                    VStack {
-                        HStack(spacing: 0) {
-                            Spacer()
-                            HStack(spacing: 0) {
-                                Button {
-                                    showPanel = false
-                                    bridge.setHeadless(true)
-                                } label: {
-                                    Image(systemName: "moon.fill")
-                                        .font(.system(size: 13.5, weight: .semibold))
-                                        .frame(minWidth: AQMetrics.minTap, minHeight: 36)
-                                        .foregroundStyle(AQTheme.accent)
-                                        .contentShape(Rectangle())
-                                }
-                                .buttonStyle(.plain)
-
-                                Rectangle().fill(AQTheme.border).frame(width: 1, height: 36)
-
-                                Button {
-                                    bridge.dismissKeyboard()
-                                    withAnimation(.easeOut(duration: 0.16)) {
-                                        showPanel = true
-                                    }
-                                } label: {
-                                    HStack(spacing: 7) {
-                                        Rectangle()
-                                            .fill(statusColor)
-                                            .frame(width: 6, height: 6)
-                                        Text("\(bridge.measuredFps) FPS · \(Int(bridge.ramMB)) MB")
-                                            .font(.system(size: 12, weight: .medium, design: .monospaced))
-                                    }
-                                    .padding(.horizontal, 12)
-                                    .frame(minHeight: 36)
-                                    .foregroundStyle(AQTheme.labelPrimary)
-                                    .contentShape(Rectangle())
-                                }
-                                .buttonStyle(.plain)
-                            }
-                            .background(AQTheme.panelBg.opacity(0.88))
-                            .overlay(Rectangle().stroke(AQTheme.border, lineWidth: 1))
-                        }
-                        .padding(.top, safeTop)
-                        .padding(.trailing, safeTrailing)
-                        Spacer()
-                    }
-
                     HStack {
                         Spacer()
                         Button {
@@ -316,26 +270,8 @@ struct ContentView: View {
                 }
 
                 Spacer(minLength: 4)
-
-                Rectangle().fill(AQTheme.hairline).frame(height: 1)
-
-                Button {
-                    showPanel = false
-                    bridge.setHeadless(true)
-                } label: {
-                    VStack(spacing: 3) {
-                        Image(systemName: "moon.fill")
-                            .font(.system(size: 15, weight: .medium))
-                        Text("AFK")
-                            .font(.system(size: 9.5, weight: .bold, design: .monospaced))
-                    }
-                    .frame(maxWidth: .infinity, minHeight: 48)
-                    .foregroundStyle(AQTheme.labelSecondary)
-                    .contentShape(Rectangle())
-                }
-                .buttonStyle(.plain)
-                .padding(.bottom, safeBottom)
             }
+            .padding(.bottom, safeBottom)
             .frame(width: AQMetrics.railWidth)
             .background(AQTheme.railBg)
             .overlay(
@@ -346,17 +282,35 @@ struct ContentView: View {
             )
 
             VStack(alignment: .leading, spacing: 12) {
-                HStack(alignment: .center) {
-                    VStack(alignment: .leading, spacing: 2) {
+                HStack(alignment: .center, spacing: 8) {
+                    VStack(alignment: .leading, spacing: 3) {
                         Text(selectedTab.title.uppercased())
                             .font(.system(size: 16, weight: .bold, design: .monospaced))
                             .tracking(0.8)
                             .foregroundStyle(AQTheme.labelPrimary)
-                        Text("\(bridge.measuredFps) FPS · \(Int(bridge.ramMB)) MB · \(bridge.batteryPercent)%")
-                            .font(.system(size: 11.5, design: .monospaced))
-                            .foregroundStyle(AQTheme.labelSecondary)
+                        HStack(spacing: 6) {
+                            Rectangle()
+                                .fill(statusColor)
+                                .frame(width: 6, height: 6)
+                            Text("\(bridge.measuredFps) FPS · \(Int(bridge.ramMB)) MB · \(bridge.batteryPercent)%")
+                                .font(.system(size: 11.5, design: .monospaced))
+                                .foregroundStyle(AQTheme.labelSecondary)
+                                .lineLimit(1)
+                        }
                     }
                     Spacer()
+                    Button {
+                        showPanel = false
+                        bridge.setHeadless(true)
+                    } label: {
+                        Image(systemName: "moon.fill")
+                            .font(.system(size: 14, weight: .semibold))
+                            .foregroundStyle(AQTheme.accent)
+                            .frame(width: 40, height: 40)
+                    }
+                    .aqRectButton(.outline)
+                    .accessibilityLabel("OLED AFK Mode")
+
                     Button {
                         withAnimation(.easeOut(duration: 0.15)) {
                             showPanel = false
@@ -523,7 +477,7 @@ struct ContentView: View {
                     .frame(minHeight: AQMetrics.minTap)
 
                     if bridge.skillPreset == .custom {
-                        TextField("Order (e.g. 1,2,3,4,5)", text: $bridge.customSkillOrder)
+                        TextField("Order (e.g. 2,3,4,5)", text: $bridge.customSkillOrder)
                             .aqField()
                     }
 
@@ -676,6 +630,17 @@ struct ContentView: View {
                         Toggle("Hide Other Players", isOn: Binding(get: { bridge.hidePlayersEnabled }, set: { bridge.setHidePlayers($0) }))
                         Toggle("Skip Cutscenes", isOn: Binding(get: { bridge.skipCutscenesEnabled }, set: { bridge.setSkipCutscenes($0) }))
                         Toggle("Infinite Attack Range", isOn: Binding(get: { bridge.infiniteRangeEnabled }, set: { bridge.setInfiniteRange($0) }))
+                        Toggle("Mobile Controls (Joystick & Skills)", isOn: Binding(get: { bridge.mobileControlsEnabled }, set: { bridge.setMobileControls($0) }))
+                        if bridge.mobileControlsEnabled {
+                            Button {
+                                bridge.cycleMobileUISize()
+                            } label: {
+                                Text("CYCLE MOBILE UI SIZE")
+                                    .font(.system(size: 12.5, weight: .bold, design: .monospaced))
+                                    .frame(maxWidth: .infinity, minHeight: 38)
+                            }
+                            .aqRectButton(.outline)
+                        }
                         Toggle("Touch-Swipe List Scroll", isOn: $bridge.touchScrollEnabled)
                         Toggle("Live Aura HUD", isOn: $bridge.showAuraHud)
                         Toggle("AFK Auto-Reconnect", isOn: $bridge.autoReconnectEnabled)
@@ -830,14 +795,13 @@ private struct ScriptsPanelView: View {
         return ["All"] + cats.sorted()
     }
 
-    private var filteredScripts: [AQMSScript] {
+    private var matchingScripts: [AQMSScript] {
         let q = searchText.trimmingCharacters(in: .whitespacesAndNewlines)
-        let list = engine.scripts.filter { s in
+        return engine.scripts.filter { s in
             if selectedCategory != "All" && s.category != selectedCategory { return false }
             if q.isEmpty { return true }
             return s.name.localizedCaseInsensitiveContains(q) || s.category.localizedCaseInsensitiveContains(q)
         }
-        return Array(list.prefix(100))
     }
 
     var body: some View {
@@ -872,8 +836,10 @@ private struct ScriptsPanelView: View {
             Rectangle().fill(AQTheme.hairline).frame(height: 1)
 
             ScrollView {
+                let allMatches = matchingScripts
+                let shown = Array(allMatches.prefix(100))
                 LazyVStack(alignment: .leading, spacing: 0) {
-                    ForEach(filteredScripts) { script in
+                    ForEach(shown) { script in
                         let isActive = engine.isRunning && engine.activeScriptName == script.name
                         VStack(spacing: 0) {
                             HStack(spacing: 8) {
@@ -917,6 +883,12 @@ private struct ScriptsPanelView: View {
                             .frame(minHeight: AQMetrics.rowMinHeight)
                             Rectangle().fill(AQTheme.hairline).frame(height: 1)
                         }
+                    }
+                    if allMatches.count > shown.count {
+                        Text("Showing \(shown.count) of \(allMatches.count) scripts · type to narrow search")
+                            .font(.system(size: 11.5, design: .monospaced))
+                            .foregroundStyle(AQTheme.labelSecondary)
+                            .padding(.vertical, 10)
                     }
                 }
                 .padding(.bottom, 12)

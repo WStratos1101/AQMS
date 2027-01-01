@@ -368,6 +368,7 @@ final class SkuaBotAPI {
     }
 
     var isBankLoaded: Bool {
+        if bridge.bankLoadedFromPacket { return true }
         if let arr = getObject("world.bankinfo.items") as? [[String: Any]] {
             return !arr.isEmpty
         }
@@ -592,12 +593,15 @@ final class SkuaBotAPI {
         if status == "c" {
             return true
         }
+        guard isQuestInProgress(id) else {
+            return false
+        }
         guard let q = getQuestData(id),
               let reqs = q["Requirements"] as? [[String: Any]] else {
             return false
         }
         if reqs.isEmpty {
-            return isQuestInProgress(id)
+            return true
         }
         for r in reqs {
             let itemId = (r["ID"] as? Int) ?? 0
@@ -850,5 +854,36 @@ final class SkuaBotAPI {
 
     func applyMagnetize() {
         _ = call("magnetize")
+    }
+
+    func setMobileControls(_ enabled: Bool) {
+        let mode = enabled ? "on" : "off"
+        setObject("litePreference.data.sTouchMode", mode)
+        _ = callGameFunction("litePreference.flush")
+        if isLoggedIn {
+            _ = callGameFunction("world.mobileActive")
+            _ = callGameFunction("world.mobileCls.setMode", [mode])
+        }
+    }
+
+    func applyMobileUISize(_ size: Double) {
+        guard size > 0 else { return }
+        setObject("litePreference.data.nMobileUI", size)
+        _ = callGameFunction("litePreference.flush")
+        if isLoggedIn {
+            _ = callGameFunction("world.mobileCls.syncHud")
+        }
+    }
+
+    @discardableResult
+    func cycleMobileUISize() -> Double {
+        guard isLoggedIn else { return 0 }
+        _ = callGameFunction("world.mobileActive")
+        _ = callGameFunction("world.mobileCls.cycleSize")
+        _ = callGameFunction("litePreference.flush")
+        if let n = getObject("litePreference.data.nMobileUI") as? NSNumber {
+            return n.doubleValue
+        }
+        return 0
     }
 }

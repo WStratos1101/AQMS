@@ -79,8 +79,23 @@ enum CoreBotsRuntime {
             Enhancement: 24, Misc: 25, Gauntlet: 26, HandGun: 27, Rifle: 28, Whip: 29, Unknown: 30
         };
         var BoostType = { Gold: 0, Class: 1, Reputation: 2, Experience: 3 };
-        var StringComparison = { OrdinalIgnoreCase: 1, Ordinal: 0, InvariantCultureIgnoreCase: 1, CurrentCultureIgnoreCase: 1 };
-        var StringComparer = { OrdinalIgnoreCase: 1, Ordinal: 0, InvariantCultureIgnoreCase: 1 };
+        var StringComparison = {
+            OrdinalIgnoreCase: { __ignoreCase: true },
+            Ordinal: { __ignoreCase: false },
+            InvariantCultureIgnoreCase: { __ignoreCase: true },
+            CurrentCultureIgnoreCase: { __ignoreCase: true }
+        };
+        var StringComparer = {
+            OrdinalIgnoreCase: { __ignoreCase: true },
+            Ordinal: { __ignoreCase: false },
+            InvariantCultureIgnoreCase: { __ignoreCase: true }
+        };
+        function __isIgnoreCase(cmp) {
+            return !!(cmp && (cmp.__ignoreCase === true || cmp === true));
+        }
+        function __normalizeMap(map) {
+            return String(map || "").trim().replace(/-(?:\d+|1e\d+)$/i, "").toLowerCase();
+        }
         var BindingFlags = { Public: 16, NonPublic: 32, Instance: 4, Static: 8, IgnoreCase: 1 };
         var BadgeCategory = { EpicHero: 0, Battle: 1, Support: 2, Exclusive: 3, Legendary: 4, Heromart: 5, Artix: 6, Other: 7 };
         var EnhancementType = { Lucky: 0, Wizard: 1, Fighter: 2, Hybrid: 3, Healer: 4, SpellBreaker: 5, Thief: 6, Adventurer: 7 };
@@ -124,7 +139,7 @@ enum CoreBotsRuntime {
             IsNullOrEmpty: function(s) { return s == null || String(s).length === 0; },
             IsNullOrWhiteSpace: function(s) { return s == null || String(s).trim().length === 0; },
             Join: function(sep, arr) { return Array.isArray(arr) ? arr.join(String(sep ?? "")) : ""; },
-            Equals: function(a, b, cmp) { return cmp ? String(a ?? "").toLowerCase() === String(b ?? "").toLowerCase() : String(a ?? "") === String(b ?? ""); },
+            Equals: function(a, b, cmp) { return __isIgnoreCase(cmp) ? String(a ?? "").toLowerCase() === String(b ?? "").toLowerCase() : String(a ?? "") === String(b ?? ""); },
             Concat: function() { return Array.prototype.slice.call(arguments).join(""); }
         };
         var char = { IsDigit: function(c) { return /^[0-9]$/.test(String(c || "")); }, IsLetter: function(c) { return /^[a-zA-Z]$/.test(String(c || "")); } };
@@ -580,13 +595,19 @@ enum CoreBotsRuntime {
         if (!String.prototype.ToUpper) String.prototype.ToUpper = function() { return this.toUpperCase(); };
         if (!String.prototype.Trim) String.prototype.Trim = function() { return this.trim(); };
         if (!String.prototype.Substring) String.prototype.Substring = function(start, len) { return len === undefined ? this.substring(start) : this.substr(start, len); };
-        if (!String.prototype.Contains) String.prototype.Contains = function(s, cmp) { return cmp ? this.toLowerCase().indexOf(String(s).toLowerCase()) >= 0 : this.indexOf(String(s)) >= 0; };
-        if (!String.prototype.StartsWith) String.prototype.StartsWith = function(s, cmp) { return cmp ? this.toLowerCase().indexOf(String(s).toLowerCase()) === 0 : this.indexOf(String(s)) === 0; };
-        if (!String.prototype.EndsWith) String.prototype.EndsWith = function(s, cmp) { return cmp ? this.toLowerCase().endsWith(String(s).toLowerCase()) : this.endsWith(String(s)); };
-        if (!String.prototype.Equals) String.prototype.Equals = function(o, cmp) { return cmp ? this.toLowerCase() === String(o).toLowerCase() : this === String(o); };
+        if (!String.prototype.Contains) String.prototype.Contains = function(s, cmp) { return __isIgnoreCase(cmp) ? this.toLowerCase().indexOf(String(s).toLowerCase()) >= 0 : this.indexOf(String(s)) >= 0; };
+        if (!String.prototype.StartsWith) String.prototype.StartsWith = function(s, cmp) { return __isIgnoreCase(cmp) ? this.toLowerCase().indexOf(String(s).toLowerCase()) === 0 : this.indexOf(String(s)) === 0; };
+        if (!String.prototype.EndsWith) String.prototype.EndsWith = function(s, cmp) { return __isIgnoreCase(cmp) ? this.toLowerCase().endsWith(String(s).toLowerCase()) : this.endsWith(String(s)); };
+        if (!String.prototype.Equals) String.prototype.Equals = function(o, cmp) { return __isIgnoreCase(cmp) ? String(this).toLowerCase() === String(o).toLowerCase() : String(this) === String(o); };
         if (!String.prototype.Split) String.prototype.Split = function(sep) { return this.split(sep); };
         if (!String.prototype.Replace) String.prototype.Replace = function(a, b) { return String(this).split(String(a)).join(String(b ?? "")); };
-        if (!String.prototype.IndexOf) String.prototype.IndexOf = function(s, start) { return this.indexOf(String(s), start || 0); };
+        if (!String.prototype.IndexOf) String.prototype.IndexOf = function(s, startOrCmp, cmp) {
+            if (startOrCmp && typeof startOrCmp === "object") {
+                return __isIgnoreCase(startOrCmp) ? this.toLowerCase().indexOf(String(s).toLowerCase()) : this.indexOf(String(s));
+            }
+            var from = typeof startOrCmp === "number" ? startOrCmp : 0;
+            return __isIgnoreCase(cmp) ? this.toLowerCase().indexOf(String(s).toLowerCase(), from) : this.indexOf(String(s), from);
+        };
         if (!String.prototype.LastIndexOf) String.prototype.LastIndexOf = function(s) { return this.lastIndexOf(String(s)); };
         if (!String.prototype.FormatForCompare) String.prototype.FormatForCompare = function() { return this.trim().toLowerCase(); };
         if (!String.prototype.PadLeft) String.prototype.PadLeft = function(n, ch) { return this.padStart(n, ch || " "); };
@@ -942,16 +963,16 @@ enum CoreBotsRuntime {
 
             Bot.Wait = {
                 ForMapLoad: function(map, timeoutMs) {
-                    var target = String(map || "").split("-")[0].toLowerCase();
+                    var target = __normalizeMap(map);
                     var limit = (timeoutMs && timeoutMs > 60) ? timeoutMs : ((timeoutMs || 20) * 250);
                     if (limit > 10000) limit = 10000;
                     var waited = 0;
                     while (!Bot.ShouldStop() && waited < limit) {
-                        if (Bot.Map.Name().toLowerCase() === target) return true;
+                        if (__normalizeMap(Bot.Map.Name()) === target) return true;
                         Sleep(250);
                         waited += 250;
                     }
-                    return Bot.Map.Name().toLowerCase() === target;
+                    return __normalizeMap(Bot.Map.Name()) === target;
                 },
                 ForCell: function(cell, timeoutMs) {
                     var target = String(cell || "").toLowerCase();
@@ -1061,10 +1082,10 @@ enum CoreBotsRuntime {
             },
             isSeasonalMapActive: function(map, log) {
                 if (!map) return true;
-                var target = String(map).split("-")[0].toLowerCase();
-                if (Bot.Map.Name().toLowerCase() === target) return true;
+                var target = __normalizeMap(map);
+                if (__normalizeMap(Bot.Map.Name()) === target) return true;
                 Core.Join(map);
-                var active = Bot.Map.Name().toLowerCase() === target;
+                var active = __normalizeMap(Bot.Map.Name()) === target;
                 if (!active && log !== false) {
                     Core.Logger("Seasonal map '" + map + "' is not currently active.");
                 }
@@ -1098,7 +1119,6 @@ enum CoreBotsRuntime {
                     Bot.Combat.CancelTarget();
                     return;
                 }
-                Bot.Options.SkipCutscenes(true);
                 Bot.Options.InfiniteRange(true);
                 Log("[Core] Options applied.");
             },
@@ -1232,8 +1252,8 @@ enum CoreBotsRuntime {
                 if (!map) return;
                 var c = (typeof cell === "string" && cell.length > 0) ? cell : "Enter";
                 var p = (typeof pad === "string" && pad.length > 0) ? pad : "Spawn";
-                var targetMap = String(map).split("-")[0].toLowerCase();
-                if (Bot.Map.Name().toLowerCase() !== targetMap) {
+                var targetMap = __normalizeMap(map);
+                if (__normalizeMap(Bot.Map.Name()) !== targetMap) {
                     Log("[Core] Joining " + map + " (" + c + ")");
                     Bot.Map.Join(map, c, p);
                     Bot.Wait.ForMapLoad(map, 6000);
@@ -1396,19 +1416,37 @@ enum CoreBotsRuntime {
             CancelRegisteredQuests: function() {
                 _registeredQuests = [];
             },
+            _EnsureRegisteredQuests: function() {
+                if (_registeredQuests.length === 0) return true;
+                var anyAccepted = false;
+                for (var r = 0; r < _registeredQuests.length && !Bot.ShouldStop(); r++) {
+                    var rqid = _registeredQuests[r];
+                    if (!Bot.Quests.IsInProgress(rqid)) Bot.Quests.EnsureAccept(rqid);
+                    if (Bot.Quests.IsInProgress(rqid)) anyAccepted = true;
+                }
+                return anyAccepted;
+            },
+            _TurnInRegisteredQuests: function() {
+                for (var i = 0; i < _registeredQuests.length && !Bot.ShouldStop(); i++) {
+                    var qid = _registeredQuests[i];
+                    if (Bot.Quests.CanComplete(qid)) {
+                        Bot.Quests.EnsureComplete(qid, -1);
+                        Bot.Quests.EnsureAccept(qid);
+                    }
+                }
+            },
             KillMonster: function(map, cell, pad, monster, item, quant, isTemp) {
                 Core.Join(map, cell, pad);
                 if (typeof quant === "boolean") { isTemp = quant; quant = 1; }
                 if (typeof item === "boolean") { item = null; quant = 1; }
-                if (_registeredQuests.length > 0) {
-                    for (var rq = 0; rq < _registeredQuests.length && !Bot.ShouldStop(); rq++) {
-                        if (!Bot.Quests.IsInProgress(_registeredQuests[rq])) Bot.Quests.EnsureAccept(_registeredQuests[rq]);
-                    }
+                if (_registeredQuests.length > 0 && !Core._EnsureRegisteredQuests()) {
+                    Log("[Quest] Registered quest(s) could not be accepted; skipping KillMonster.");
+                    return;
                 }
                 if (!item) {
                     if (typeof monster === "number") {
                         Bot.Combat.AttackID(monster);
-                        Bot.Combat.SkillRotation([1, 2, 3, 4]);
+                        Bot.Combat.SkillRotation();
                     } else {
                         Bot.Combat.Kill(monster || "*");
                     }
@@ -1420,32 +1458,18 @@ enum CoreBotsRuntime {
                     if (!Bot.Player.IsLoggedIn()) { Sleep(1000); continue; }
                     var have = isTemp ? Bot.TempInv.GetQuantity(item) : Bot.Inventory.GetQuantity(String(item));
                     if (have >= targetQty) break;
-                    if (_registeredQuests.length > 0) {
-                        var anyAccepted = false;
-                        for (var r = 0; r < _registeredQuests.length && !Bot.ShouldStop(); r++) {
-                            var rqid = _registeredQuests[r];
-                            if (!Bot.Quests.IsInProgress(rqid)) Bot.Quests.EnsureAccept(rqid);
-                            if (Bot.Quests.IsInProgress(rqid)) anyAccepted = true;
-                        }
-                        if (!anyAccepted) {
-                            Log("[Quest] Registered quest(s) could not be accepted; stopping KillMonster loop.");
-                            break;
-                        }
+                    if (_registeredQuests.length > 0 && !Core._EnsureRegisteredQuests()) {
+                        Log("[Quest] Registered quest(s) could not be accepted; stopping KillMonster loop.");
+                        break;
                     }
                     if (typeof monster === "number") {
                         Bot.Combat.AttackID(monster);
-                        Bot.Combat.SkillRotation([1, 2, 3, 4]);
+                        Bot.Combat.SkillRotation();
                     } else {
                         Bot.Combat.Kill(monster || "*");
                     }
                     if (_dropsWhitelist.length > 0) Bot.Drops.RejectExcept(_dropsWhitelist);
-                    for (var i = 0; i < _registeredQuests.length; i++) {
-                        var qid = _registeredQuests[i];
-                        if (Bot.Quests.CanComplete(qid)) {
-                            Bot.Quests.EnsureComplete(qid, -1);
-                            Bot.Quests.EnsureAccept(qid);
-                        }
-                    }
+                    Core._TurnInRegisteredQuests();
                     Sleep(250);
                 }
             },
@@ -1453,10 +1477,9 @@ enum CoreBotsRuntime {
                 Core.Join(map, "Enter", "Spawn");
                 if (typeof quant === "boolean") { isTemp = quant; quant = 1; }
                 if (typeof item === "boolean") { item = null; quant = 1; }
-                if (_registeredQuests.length > 0) {
-                    for (var rq = 0; rq < _registeredQuests.length && !Bot.ShouldStop(); rq++) {
-                        if (!Bot.Quests.IsInProgress(_registeredQuests[rq])) Bot.Quests.EnsureAccept(_registeredQuests[rq]);
-                    }
+                if (_registeredQuests.length > 0 && !Core._EnsureRegisteredQuests()) {
+                    Log("[Quest] Registered quest(s) could not be accepted; skipping HuntMonster.");
+                    return;
                 }
                 if (!item) {
                     Bot.Combat.Hunt(monster || "*");
@@ -1468,27 +1491,13 @@ enum CoreBotsRuntime {
                     if (!Bot.Player.IsLoggedIn()) { Sleep(1000); continue; }
                     var have = isTemp ? Bot.TempInv.GetQuantity(item) : Bot.Inventory.GetQuantity(String(item));
                     if (have >= targetQty) break;
-                    if (_registeredQuests.length > 0) {
-                        var anyAccepted = false;
-                        for (var r = 0; r < _registeredQuests.length && !Bot.ShouldStop(); r++) {
-                            var rqid = _registeredQuests[r];
-                            if (!Bot.Quests.IsInProgress(rqid)) Bot.Quests.EnsureAccept(rqid);
-                            if (Bot.Quests.IsInProgress(rqid)) anyAccepted = true;
-                        }
-                        if (!anyAccepted) {
-                            Log("[Quest] Registered quest(s) could not be accepted; stopping HuntMonster loop.");
-                            break;
-                        }
+                    if (_registeredQuests.length > 0 && !Core._EnsureRegisteredQuests()) {
+                        Log("[Quest] Registered quest(s) could not be accepted; stopping HuntMonster loop.");
+                        break;
                     }
                     Bot.Combat.Hunt(monster || "*");
                     if (_dropsWhitelist.length > 0) Bot.Drops.RejectExcept(_dropsWhitelist);
-                    for (var i = 0; i < _registeredQuests.length; i++) {
-                        var qid = _registeredQuests[i];
-                        if (Bot.Quests.CanComplete(qid)) {
-                            Bot.Quests.EnsureComplete(qid, -1);
-                            Bot.Quests.EnsureAccept(qid);
-                        }
-                    }
+                    Core._TurnInRegisteredQuests();
                     Sleep(250);
                 }
             },
@@ -1544,7 +1553,7 @@ enum CoreBotsRuntime {
                         if (have >= targetQty) break;
                     }
                     Bot.Combat.AttackID(mapId);
-                    Bot.Combat.SkillRotation([1, 2, 3, 4]);
+                    Bot.Combat.SkillRotation();
                     Sleep(350);
                     if (!item) break;
                 }

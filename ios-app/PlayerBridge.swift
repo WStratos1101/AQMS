@@ -18,7 +18,7 @@ extension UIWindow {
 }
 
 enum SkillRotationPreset: String, CaseIterable, Identifiable {
-    case balanced = "Default (1-2-3-4)"
+    case balanced = "Default (2-3-4-5)"
     case legionRevenant = "Legion Revenant (4-3-2-5)"
     case voidHighLord = "Void HighLord (4-3-2-5-2)"
     case chaosAvenger = "Chaos Avenger (4-2-3-5)"
@@ -66,7 +66,7 @@ final class PlayerBridge: ObservableObject {
 
     @Published var autoTargetMonster: String = "*"
     @Published var skillPreset: SkillRotationPreset = .balanced
-    @Published var customSkillOrder: String = "1,2,3,4"
+    @Published var customSkillOrder: String = "2,3,4,5"
     @Published var autoRestHpPercent: Int = 0
     @Published var autoDropsEnabled: Bool = false
     @Published var dropWhitelist: [String] = ["Bone Dust", "Undead Essence", "Dark Crystal Shard", "Diamond of Nulgath"]
@@ -87,11 +87,11 @@ final class PlayerBridge: ObservableObject {
     }
     @Published var savedPassword: String {
         didSet {
+            secretLock.withLock { cachedPrimarySecret = savedPassword }
             if KeychainHelper.save(password: savedPassword, account: "primary") {
                 UserDefaults.standard.removeObject(forKey: "aqms.password")
-            } else {
-
-                UserDefaults.standard.set(savedPassword, forKey: "aqms.password")
+            } else if !savedPassword.isEmpty {
+                appendLog("[Security] Failed to persist password to secure storage")
             }
         }
     }
@@ -100,11 +100,17 @@ final class PlayerBridge: ObservableObject {
     }
     @Published var isLoggingIn = false
 
-    @Published var noFxEnabled = false
+    @Published var noFxEnabled = true
     @Published var lagKillerEnabled = false
     @Published var hidePlayersEnabled = false
-    @Published var skipCutscenesEnabled = true
+    @Published var skipCutscenesEnabled = false
     @Published var infiniteRangeEnabled = false
+    @Published var mobileControlsEnabled: Bool {
+        didSet { UserDefaults.standard.set(mobileControlsEnabled, forKey: "aqms.mobileControls") }
+    }
+    @Published var mobileUISize: Double {
+        didSet { UserDefaults.standard.set(mobileUISize, forKey: "aqms.mobileUISize") }
+    }
 
     private(set) lazy var bot = SkuaBotAPI(bridge: self)
     private(set) lazy var scriptEngine = ScriptEngine(bridge: self)
@@ -116,6 +122,7 @@ final class PlayerBridge: ObservableObject {
     private weak var metalView: MetalContainerView?
     private var didRequestLoadClient = false
     private var didAssertStageAlign = false
+    private var didSyncMobileControls = false
     private var player: OpaquePointer?
     private var displayLink: CADisplayLink?
     private var telemetryTimer: Timer?
@@ -123,14 +130,18 @@ final class PlayerBridge: ObservableObject {
     private var autoAttackTimer: Timer?
     private var loginPollTimer: Timer?
     private var savedBrightness: CGFloat?
+    private var preHeadlessFps: Double = 60.0
     private var lastAutoTrimDate: Date = .distantPast
     private var memoryWarningObserver: NSObjectProtocol?
     private var lifecycleObservers: [NSObjectProtocol] = []
     private var volumeObservation: NSKeyValueObservation?
     private static let savedBrightnessKey = "aqms.afkSavedBrightness"
+    private let secretLock = NSLock()
+    private var cachedPrimarySecret: String = ""
 
     var activeDrops: [Int: String] = [:]
     var scriptDropWhitelist: Set<String> = []
+    var bankLoadedFromPacket: Bool = false
 
     private var manualLogoutRequested = false
     private var wasLoggedIn = false
@@ -149,16 +160,28 @@ final class PlayerBridge: ObservableObject {
 
     init() {
         self.savedUsername = UserDefaults.standard.string(forKey: "aqms.username") ?? ""
+        let initialPassword: String
         if let kcPass = KeychainHelper.load(account: "primary"), !kcPass.isEmpty {
-            self.savedPassword = kcPass
+            initialPassword = kcPass
+            UserDefaults.standard.removeObject(forKey: "aqms.password")
         } else {
             let legacy = UserDefaults.standard.string(forKey: "aqms.password") ?? ""
-            self.savedPassword = legacy
-            if !legacy.isEmpty && KeychainHelper.save(password: legacy, account: "primary") {
-                UserDefaults.standard.removeObject(forKey: "aqms.password")
+            initialPassword = legacy
+            if !legacy.isEmpty {
+                if KeychainHelper.save(password: legacy, account: "primary") {
+                    UserDefaults.standard.removeObject(forKey: "aqms.password")
+                }
             }
         }
+        self.savedPassword = initialPassword
+        self.cachedPrimarySecret = initialPassword
         self.savedServer = UserDefaults.standard.string(forKey: "aqms.server") ?? "Yorumi"
+        if UserDefaults.standard.object(forKey: "aqms.mobileControls") != nil {
+            self.mobileControlsEnabled = UserDefaults.standard.bool(forKey: "aqms.mobileControls")
+        } else {
+            self.mobileControlsEnabled = !ProcessInfo.processInfo.isiOSAppOnMac
+        }
+        self.mobileUISize = UserDefaults.standard.double(forKey: "aqms.mobileUISize")
         self.memoryWarningObserver = NotificationCenter.default.addObserver(
             forName: UIApplication.didReceiveMemoryWarningNotification,
             object: nil,
@@ -539,8 +562,8 @@ final class PlayerBridge: ObservableObject {
             let parsed = customSkillOrder
                 .split(separator: ",")
                 .compactMap { Int($0.trimmingCharacters(in: .whitespaces)) }
-                .filter { (0...5).contains($0) }
-                .map { max(0, $0 - 1) }
+                .filter { (1...6).contains($0) }
+                .map { $0 - 1 }
             return parsed.isEmpty ? [1, 2, 3, 4] : parsed
         }
         return skillPreset.indices
@@ -595,6 +618,24 @@ final class PlayerBridge: ObservableObject {
         infiniteRangeEnabled = enabled
         if enabled { bot.applyInfiniteRange() }
         if changed { appendLog("[Opt] InfiniteRange = \(enabled)") }
+    }
+
+    func setMobileControls(_ enabled: Bool) {
+        let changed = (mobileControlsEnabled != enabled)
+        mobileControlsEnabled = enabled
+        bot.setMobileControls(enabled)
+        if enabled && mobileUISize > 0 {
+            bot.applyMobileUISize(mobileUISize)
+        }
+        if changed { appendLog("[Opt] MobileControls = \(enabled ? "on" : "off")") }
+    }
+
+    func cycleMobileUISize() {
+        let next = bot.cycleMobileUISize()
+        if next > 0 {
+            mobileUISize = next
+            appendLog("[Opt] Mobile UI Size = \(String(format: "%.2f", next))")
+        }
     }
 
     func setAutoAttack(_ enabled: Bool) {
@@ -664,15 +705,15 @@ final class PlayerBridge: ObservableObject {
             }
             UserDefaults.standard.removeObject(forKey: Self.savedBrightnessKey)
 
-            let restoreFps = self.interpolationEnabled ? 60.0 : 30.0
-            self.targetFps = restoreFps
-            self.restartDisplayLink()
-
-            if let p = self.player {
-                aqms_player_set_fps(p, restoreFps)
-                aqms_player_set_headless(p, false)
-            }
             if wasHeadless {
+                let restoreFps = self.preHeadlessFps >= 10.0 ? self.preHeadlessFps : (self.interpolationEnabled ? 60.0 : 30.0)
+                self.targetFps = restoreFps
+                self.restartDisplayLink()
+
+                if let p = self.player {
+                    aqms_player_set_fps(p, restoreFps)
+                    aqms_player_set_headless(p, false)
+                }
                 self.appendLog("[AFK] Emergency wake (\(reason))")
             }
         }
@@ -688,6 +729,9 @@ final class PlayerBridge: ObservableObject {
         if !enabled {
             emergencyExitHeadless(reason: "User unlock")
             return
+        }
+        if !isHeadless && targetFps >= 10.0 {
+            preHeadlessFps = targetFps
         }
         isHeadless = true
         UIApplication.shared.isIdleTimerDisabled = true
@@ -727,6 +771,7 @@ final class PlayerBridge: ObservableObject {
             if event == "loaded" {
                 self.isLoaded = true
                 self.didAssertStageAlign = false
+                self.didSyncMobileControls = false
                 _ = self.callExternal(name: "setGameObject", argsJson: "[\"stage.scaleMode\",\"showAll\"]")
                 _ = self.callExternal(name: "setGameObject", argsJson: "[\"stage.align\",\"\"]")
                 self.bot.setDisableDeathAd(true)
@@ -735,6 +780,10 @@ final class PlayerBridge: ObservableObject {
                 self.bot.setKillLag(self.lagKillerEnabled)
                 self.bot.setHidePlayers(self.hidePlayersEnabled)
                 if self.infiniteRangeEnabled { self.bot.applyInfiniteRange() }
+                self.bot.setMobileControls(self.mobileControlsEnabled)
+                if self.mobileControlsEnabled && self.mobileUISize > 0 {
+                    self.bot.applyMobileUISize(self.mobileUISize)
+                }
             }
             if event == "pext" {
                 self.handlePextPacket(argsJson: argsJson)
@@ -762,10 +811,11 @@ final class PlayerBridge: ObservableObject {
 
         switch cmd {
         case "dropItem":
-            guard let items = dataObj["items"] as? [String: [String: Any]] else { return }
+            guard let items = dataObj["items"] as? [String: Any] else { return }
             let uiWhitelist = autoDropsEnabled ? Set(dropWhitelist.map { $0.trimmingCharacters(in: .whitespacesAndNewlines).lowercased() }) : Set<String>()
             let combined = scriptDropWhitelist.union(uiWhitelist)
-            for (key, item) in items {
+            for (key, rawVal) in items {
+                guard let item = rawVal as? [String: Any] else { continue }
                 let itemId = (item["ItemID"] as? NSNumber)?.intValue ?? Int("\(item["ItemID"] ?? key)") ?? 0
                 let name = ((item["sName"] as? String) ?? "").trimmingCharacters(in: .whitespacesAndNewlines)
                 guard itemId > 0, !name.isEmpty else { continue }
@@ -779,6 +829,10 @@ final class PlayerBridge: ObservableObject {
             let ok = ((dataObj["bSuccess"] as? NSNumber)?.intValue ?? Int("\(dataObj["bSuccess"] ?? 0)") ?? 0) == 1
             if ok && itemId > 0 {
                 activeDrops.removeValue(forKey: itemId)
+            }
+        case "loadBank":
+            if dataObj["items"] != nil {
+                bankLoadedFromPacket = true
             }
         default:
             break
@@ -801,11 +855,13 @@ final class PlayerBridge: ObservableObject {
     }()
 
     func appendLog(_ line: String) {
+        let secret = secretLock.withLock { cachedPrimarySecret }
+        let safeLine = SecurityScrubber.scrub(line, knownSecrets: secret.isEmpty ? [] : [secret])
         let now = Date()
         let url = botLogURL
         let applyUI: (String) -> Void = { [weak self] entry in
             guard let self else { return }
-            self.lastStatus = line
+            self.lastStatus = safeLine
             self.logs.append(entry)
             if self.logs.count > 200 {
                 self.logs.removeFirst(self.logs.count - 200)
@@ -817,23 +873,25 @@ final class PlayerBridge: ObservableObject {
                     if let attrs = try? FileManager.default.attributesOfItem(atPath: url.path),
                        let size = attrs[.size] as? Int, size > 256 * 1024 {
                         try? data.write(to: url, options: .atomic)
+                        try? FileManager.default.setAttributes([.posixPermissions: 0o600], ofItemAtPath: url.path)
                     } else if let fh = try? FileHandle(forWritingTo: url) {
                         fh.seekToEndOfFile()
                         fh.write(data)
                         try? fh.close()
                     } else {
                         try? data.write(to: url, options: .atomic)
+                        try? FileManager.default.setAttributes([.posixPermissions: 0o600], ofItemAtPath: url.path)
                     }
                 }
             }
         }
         if Thread.isMainThread {
-            let entry = "[\(Self.logTimeFormatter.string(from: now))] \(line)"
+            let entry = "[\(Self.logTimeFormatter.string(from: now))] \(safeLine)"
             formatAndWrite(entry)
             applyUI(entry)
         } else {
             DispatchQueue.main.async {
-                let entry = "[\(Self.logTimeFormatter.string(from: now))] \(line)"
+                let entry = "[\(Self.logTimeFormatter.string(from: now))] \(safeLine)"
                 formatAndWrite(entry)
                 applyUI(entry)
             }
@@ -844,6 +902,7 @@ final class PlayerBridge: ObservableObject {
         manualLogoutRequested = true
         pendingRejoinMap = nil
         activeDrops.removeAll()
+        bankLoadedFromPacket = false
         bot.logout()
     }
 
@@ -928,6 +987,13 @@ final class PlayerBridge: ObservableObject {
                     _ = callExternal(name: "setGameObject", argsJson: "[\"stage.scaleMode\",\"showAll\"]")
                     _ = callExternal(name: "setGameObject", argsJson: "[\"stage.align\",\"\"]")
                 }
+                if !didSyncMobileControls {
+                    didSyncMobileControls = true
+                    bot.setMobileControls(mobileControlsEnabled)
+                    if mobileControlsEnabled && mobileUISize > 0 {
+                        bot.applyMobileUISize(mobileUISize)
+                    }
+                }
                 playerName = bot.username
                 mapName = bot.mapName
                 playerCell = bot.cell
@@ -969,6 +1035,8 @@ final class PlayerBridge: ObservableObject {
                     targetAuras = []
                 }
                 if !activeDrops.isEmpty { activeDrops.removeAll() }
+                if bankLoadedFromPacket { bankLoadedFromPacket = false }
+                didSyncMobileControls = false
                 attemptAutoReconnectIfNeeded(currentlyLoggedIn: false)
             }
         }
