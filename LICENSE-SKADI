@@ -1,27 +1,33 @@
-SKADI ASSISTANT: PROPRIETARY LICENSE (ALL RIGHTS RESERVED)
+SKADI ASSISTANT — PROPRIETARY LICENSE (ALL RIGHTS RESERVED)
 
 © 2026 Wstratos & Nguyen Gia Bao. All rights reserved.
 Bản quyền thuộc về Wstratos và Nguyễn Gia Bảo.
 
+Applies To / Phạm vi phiên bản: All versions (v1.0.0 and all subsequent releases)
 Canonical Repository: https://github.com/WStratos1101/SKADI
 Distribution Partnership: AQMS x SKADI Assistant
 
 1. Scope of Proprietary Rights
 This license applies exclusively to SKADI Assistant, an independent proprietary
 module authored and owned exclusively by Wstratos & Nguyen Gia Bao, including:
-  - `skadi-ios/` (`SkadiProtocol.swift`, `SkadiSlotSession.swift`, `SkadiManager.swift`)
-  - Raw TCP SmartFox headless engine, aura and skill catalogs, assist and ultra boss
-    strategies, configuration schemas, and associated documentation.
 
-(Any third-party names or character references used solely for naming inspiration
-remain the property of their respective owners.)
+  - `skadi-ios/` (`SkadiProtocol.swift`, `SkadiSlotSession.swift`,
+    `SkadiManager.swift`, and any additional SKADI Assistant iOS sources/assets)
+  - Raw TCP SmartFox headless engine, aura and skill catalogs, assist and ultra
+    boss strategies, configuration schemas, UI views, and associated
+    documentation.
+
+(Any third-party names or character references used solely for naming
+inspiration — such as Skadi / Seaborn from Arknights — remain the property of
+their respective owners.)
 
 2. Partnership Distribution ("AQMS x SKADI Assistant")
-SKADI Assistant is bundled alongside AQMS strictly as an independent proprietary
-module. Bundling SKADI Assistant within the AQMS distribution does NOT place
-SKADI Assistant under the MIT License, GPL-3.0, or any other open-source license,
-and does NOT grant any right to fork, copy, redistribute, or claim ownership over
-SKADI Assistant through upstream open-source licenses.
+SKADI Assistant is bundled in official AQMS iOS release builds strictly as an
+independent proprietary partner module.
+Bundling SKADI Assistant alongside AQMS does NOT place SKADI Assistant under
+the MIT License, GPL-3.0, or any other open-source license, and does NOT grant
+any rights to fork, copy, redistribute, or claim ownership over SKADI Assistant
+through the AQMS repository or its upstream open-source licenses.
 
 3. Grant of Personal Use License
 Permission is granted solely to download and run unmodified official release
@@ -32,14 +38,22 @@ Except as expressly permitted by applicable law or with prior written consent
 from the rights holders (Wstratos & Nguyen Gia Bao), you may NOT:
   - Copy, reproduce, or republish SKADI Assistant source code, binaries, assets,
     or documentation in whole or in part.
-  - Modify, adapt, translate, or create derivative works based on SKADI Assistant.
+  - Modify, adapt, translate, or create derivative works based on SKADI
+    Assistant.
   - Redistribute, sublicense, sell, rent, lease, or offer SKADI Assistant as a
     hosted or commercial service.
-  - Reverse engineer, decompile, disassemble, or extract proprietary logic from
-    SKADI Assistant.
+  - Reverse engineer, decompile, disassemble, or extract proprietary logic,
+    configurations, or optimization routines from SKADI Assistant.
   - Remove, alter, or obscure any copyright, license, or ownership notices.
 
-5. Disclaimer of Warranty
-SKADI Assistant is provided "as is", without warranty of any kind, express or
+5. Separation from Open-Source Components
+SKADI Assistant executes strictly in the Swift/iOS host layer as a separate
+proprietary module (`skadi-ios/`) and does NOT link into `rust-core` /
+`skua-mugetsu` (GPL-3.0). It is explicitly excluded from the MIT License
+governing AQMS, MacSkua, and upstream components (`auqw/skua`,
+`ArrowDev123/Skua`, `VibeSkua`, `Bonxie`, `Arglax/MVS`).
+
+6. Disclaimer of Warranty
+SKADI Assistant is provided "AS IS", without warranty of any kind, express or
 implied. In no event shall the rights holders be liable for any claim, damages,
 account actions, or other liability arising from the use of this software.
