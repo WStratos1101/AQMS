@@ -1,0 +1,22 @@
+﻿// Transpiled by AQMS Roslyn AST Transpiler from Nation/NulgathLarvae.cs
+if (typeof Include === "function") Include("CoreFarms.js");
+if (typeof Include === "function") Include("Nation/CoreNation.js");
+
+var NulgathLarvae = globalThis.NulgathLarvae = class NulgathLarvae {
+  constructor() {
+    this.Core = Core;
+  }
+  get Nation() { return __singleton("CoreNation"); }
+  set Nation(_v) {}
+  ScriptMain(bot) {
+    (Core.BankingBlackList.push(...(this.Nation.bagDrops || [])));
+    Core.SetOptions();
+    this.Nation.NulgathLarvae();
+    Core.SetOptions(false);
+  }
+};
+
+if (typeof __AQMS_INCLUDED__ === "undefined" || !__AQMS_INCLUDED__) {
+  const __inst = new NulgathLarvae();
+  if (typeof __inst.ScriptMain === "function") __inst.ScriptMain(Bot);
+}

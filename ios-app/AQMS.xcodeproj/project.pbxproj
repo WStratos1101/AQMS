@@ -1,0 +1,469 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		10C1CE2F4E0BF249173DBAB7 /* MetalPlayerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DB3A9EC54DA6853D92D8C223 /* MetalPlayerView.swift */; };
+		13CCD2E254226B6F10B5947A /* gbots-bundle in Resources */ = {isa = PBXBuildFile; fileRef = B677464FCB8A8A2E0FA4B04E /* gbots-bundle */; };
+		1D7AAFCA3816A978C345B9FE /* KeychainHelper.swift in Sources */ = {isa = PBXBuildFile; fileRef = C57CF42A1E97192B644F61B7 /* KeychainHelper.swift */; };
+		28A64354A058D7228A8181E6 /* AppIcon76x76@2x~ipad.png in Resources */ = {isa = PBXBuildFile; fileRef = 50632ECAFF4AC71E3F070CCF /* AppIcon76x76@2x~ipad.png */; };
+		38564CDE7BC0584AB3448650 /* AppIcon60x60@3x.png in Resources */ = {isa = PBXBuildFile; fileRef = 4E91436D5BA9829560881479 /* AppIcon60x60@3x.png */; };
+		399AF8DAAEDC04CDFC4EE584 /* ScriptEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = F546894546729694158259A8 /* ScriptEngine.swift */; };
+		3A5928C1925849E333E4B6B6 /* SkadiSlotSession.swift in Sources */ = {isa = PBXBuildFile; fileRef = 27EC65BDB77D06F0B275749F /* SkadiSlotSession.swift */; };
+		3B0B2BDED0BF77A19F3E875C /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AE079FD92A4D89FA4FDB1019 /* ContentView.swift */; };
+		44D8F21A6C2ECF0B23CCD383 /* SkadiProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = 29B046AB46CD2C87CF302A0C /* SkadiProtocol.swift */; };
+		45BCCF7535AD896EBFCFB321 /* GbotEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = DD80C5FADB6DB9EFCA84052E /* GbotEngine.swift */; };
+		55E4A457084D796623D444CB /* SkuaBotAPI.swift in Sources */ = {isa = PBXBuildFile; fileRef = E6270193BD197AA8D75B2368 /* SkuaBotAPI.swift */; };
+		57359123DD513A71CFC17FAF /* BotMenuViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = E03120E0A09CEE931BB9D175 /* BotMenuViews.swift */; };
+		599AC3837BB4E5AA86C1BDF8 /* PlayerBridge.swift in Sources */ = {isa = PBXBuildFile; fileRef = 31995AF5D41429BB7B4F7662 /* PlayerBridge.swift */; };
+		732841CE3DA7AA3B956C0BF7 /* AppIcon83.5x83.5@2x~ipad.png in Resources */ = {isa = PBXBuildFile; fileRef = 9C908402E3AF6F8876134C98 /* AppIcon83.5x83.5@2x~ipad.png */; };
+		797B1DCD5A41B584148696DA /* SkadiManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = A422B0A170F33DAD3015466B /* SkadiManager.swift */; };
+		8146D4A508FEB639C06B7D02 /* AQMSApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 81F6016E8A3D5D50AA52BF39 /* AQMSApp.swift */; };
+		93509DA629B1589CFA65BD04 /* CoreBotsRuntime.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1CB0A9F9FFD966D6AA9DB1B9 /* CoreBotsRuntime.swift */; };
+		ADF376C0EF1515DAF43E9B0D /* SkadiGbotViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0BE77D80C953116646037220 /* SkadiGbotViews.swift */; };
+		C99ED344237E8E83417506C0 /* AppIcon60x60@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 90CA9E2AF29E8A3C24DD373C /* AppIcon60x60@2x.png */; };
+		CF169333BBB7A722285835A2 /* scripts-bundle in Resources */ = {isa = PBXBuildFile; fileRef = 712233C6A2A66041916BB4ED /* scripts-bundle */; };
+		DD091CB1F1A5B586B6B7AECB /* BotBackendProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4E93F56A62889455B2529EBF /* BotBackendProtocol.swift */; };
+		DDAC94C0BABD4965DAEC0DAA /* MobileFeatures.swift in Sources */ = {isa = PBXBuildFile; fileRef = CC6DB3E6271F034FDB78E939 /* MobileFeatures.swift */; };
+		DFBBD21E647B94A71998BBF4 /* skua.swf in Resources */ = {isa = PBXBuildFile; fileRef = 9E21D02786E21A36BFB9FFB8 /* skua.swf */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		0BE77D80C953116646037220 /* SkadiGbotViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SkadiGbotViews.swift; sourceTree = "<group>"; };
+		1CB0A9F9FFD966D6AA9DB1B9 /* CoreBotsRuntime.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CoreBotsRuntime.swift; sourceTree = "<group>"; };
+		27EC65BDB77D06F0B275749F /* SkadiSlotSession.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SkadiSlotSession.swift; sourceTree = "<group>"; };
+		29B046AB46CD2C87CF302A0C /* SkadiProtocol.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SkadiProtocol.swift; sourceTree = "<group>"; };
+		31995AF5D41429BB7B4F7662 /* PlayerBridge.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlayerBridge.swift; sourceTree = "<group>"; };
+		4E91436D5BA9829560881479 /* AppIcon60x60@3x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "AppIcon60x60@3x.png"; sourceTree = "<group>"; };
+		4E93F56A62889455B2529EBF /* BotBackendProtocol.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BotBackendProtocol.swift; sourceTree = "<group>"; };
+		50632ECAFF4AC71E3F070CCF /* AppIcon76x76@2x~ipad.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "AppIcon76x76@2x~ipad.png"; sourceTree = "<group>"; };
+		712233C6A2A66041916BB4ED /* scripts-bundle */ = {isa = PBXFileReference; lastKnownFileType = folder; name = "scripts-bundle"; path = "../scripts-bundle"; sourceTree = SOURCE_ROOT; };
+		73FF4A795D2A267B4DFC64CC /* AQMS.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = AQMS.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		81F6016E8A3D5D50AA52BF39 /* AQMSApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AQMSApp.swift; sourceTree = "<group>"; };
+		8CB52CB3A71BAEFD94612190 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		90CA9E2AF29E8A3C24DD373C /* AppIcon60x60@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "AppIcon60x60@2x.png"; sourceTree = "<group>"; };
+		96E1B54539520A38480A6184 /* AQMS-Bridging-Header.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "AQMS-Bridging-Header.h"; sourceTree = "<group>"; };
+		9C908402E3AF6F8876134C98 /* AppIcon83.5x83.5@2x~ipad.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "AppIcon83.5x83.5@2x~ipad.png"; sourceTree = "<group>"; };
+		9E21D02786E21A36BFB9FFB8 /* skua.swf */ = {isa = PBXFileReference; path = skua.swf; sourceTree = "<group>"; };
+		A422B0A170F33DAD3015466B /* SkadiManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SkadiManager.swift; sourceTree = "<group>"; };
+		AE079FD92A4D89FA4FDB1019 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		B677464FCB8A8A2E0FA4B04E /* gbots-bundle */ = {isa = PBXFileReference; lastKnownFileType = folder; name = "gbots-bundle"; path = "../gbots-bundle"; sourceTree = SOURCE_ROOT; };
+		C57CF42A1E97192B644F61B7 /* KeychainHelper.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeychainHelper.swift; sourceTree = "<group>"; };
+		CC6DB3E6271F034FDB78E939 /* MobileFeatures.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MobileFeatures.swift; sourceTree = "<group>"; };
+		DB3A9EC54DA6853D92D8C223 /* MetalPlayerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MetalPlayerView.swift; sourceTree = "<group>"; };
+		DD80C5FADB6DB9EFCA84052E /* GbotEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GbotEngine.swift; sourceTree = "<group>"; };
+		E03120E0A09CEE931BB9D175 /* BotMenuViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BotMenuViews.swift; sourceTree = "<group>"; };
+		E6270193BD197AA8D75B2368 /* SkuaBotAPI.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SkuaBotAPI.swift; sourceTree = "<group>"; };
+		F546894546729694158259A8 /* ScriptEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScriptEngine.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		19EE65F46979685D10B60BBB /* skadi-ios */ = {
+			isa = PBXGroup;
+			children = (
+				A422B0A170F33DAD3015466B /* SkadiManager.swift */,
+				29B046AB46CD2C87CF302A0C /* SkadiProtocol.swift */,
+				27EC65BDB77D06F0B275749F /* SkadiSlotSession.swift */,
+			);
+			name = "skadi-ios";
+			path = "../skadi-ios";
+			sourceTree = "<group>";
+		};
+		2466C551822928A168B10A3F /* Assets */ = {
+			isa = PBXGroup;
+			children = (
+				9E21D02786E21A36BFB9FFB8 /* skua.swf */,
+			);
+			name = Assets;
+			path = ../Assets;
+			sourceTree = "<group>";
+		};
+		373A417E1408C618C0039446 = {
+			isa = PBXGroup;
+			children = (
+				B677464FCB8A8A2E0FA4B04E /* gbots-bundle */,
+				712233C6A2A66041916BB4ED /* scripts-bundle */,
+				2466C551822928A168B10A3F /* Assets */,
+				6226EF15E80A37210A12FF87 /* Icons */,
+				73FEFBC93A1ED818DE86815D /* ios-app */,
+				19EE65F46979685D10B60BBB /* skadi-ios */,
+				D427A577750B33FCFEE0B66C /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		6226EF15E80A37210A12FF87 /* Icons */ = {
+			isa = PBXGroup;
+			children = (
+				90CA9E2AF29E8A3C24DD373C /* AppIcon60x60@2x.png */,
+				4E91436D5BA9829560881479 /* AppIcon60x60@3x.png */,
+				50632ECAFF4AC71E3F070CCF /* AppIcon76x76@2x~ipad.png */,
+				9C908402E3AF6F8876134C98 /* AppIcon83.5x83.5@2x~ipad.png */,
+			);
+			name = Icons;
+			path = ../Assets/Icons;
+			sourceTree = "<group>";
+		};
+		73FEFBC93A1ED818DE86815D /* ios-app */ = {
+			isa = PBXGroup;
+			children = (
+				96E1B54539520A38480A6184 /* AQMS-Bridging-Header.h */,
+				81F6016E8A3D5D50AA52BF39 /* AQMSApp.swift */,
+				4E93F56A62889455B2529EBF /* BotBackendProtocol.swift */,
+				E03120E0A09CEE931BB9D175 /* BotMenuViews.swift */,
+				AE079FD92A4D89FA4FDB1019 /* ContentView.swift */,
+				1CB0A9F9FFD966D6AA9DB1B9 /* CoreBotsRuntime.swift */,
+				DD80C5FADB6DB9EFCA84052E /* GbotEngine.swift */,
+				8CB52CB3A71BAEFD94612190 /* Info.plist */,
+				C57CF42A1E97192B644F61B7 /* KeychainHelper.swift */,
+				DB3A9EC54DA6853D92D8C223 /* MetalPlayerView.swift */,
+				CC6DB3E6271F034FDB78E939 /* MobileFeatures.swift */,
+				31995AF5D41429BB7B4F7662 /* PlayerBridge.swift */,
+				F546894546729694158259A8 /* ScriptEngine.swift */,
+				0BE77D80C953116646037220 /* SkadiGbotViews.swift */,
+				E6270193BD197AA8D75B2368 /* SkuaBotAPI.swift */,
+			);
+			name = "ios-app";
+			path = .;
+			sourceTree = "<group>";
+		};
+		D427A577750B33FCFEE0B66C /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				73FF4A795D2A267B4DFC64CC /* AQMS.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		96A8A94C9D9855DF8C91641E /* AQMS */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = EEDFB633ECE1FD2027AD5164 /* Build configuration list for PBXNativeTarget "AQMS" */;
+			buildPhases = (
+				2B4B2E8754C27FB054CC0169 /* Sources */,
+				DF8D96B11584CA1C2D14CCD8 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = AQMS;
+			packageProductDependencies = (
+			);
+			productName = AQMS;
+			productReference = 73FF4A795D2A267B4DFC64CC /* AQMS.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		5FD3A6B05A00FDEB9B4A5F4B /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+				};
+			};
+			buildConfigurationList = 64D2C23998475FE42C41C8F9 /* Build configuration list for PBXProject "AQMS" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 373A417E1408C618C0039446;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = D427A577750B33FCFEE0B66C /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				96A8A94C9D9855DF8C91641E /* AQMS */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		DF8D96B11584CA1C2D14CCD8 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C99ED344237E8E83417506C0 /* AppIcon60x60@2x.png in Resources */,
+				38564CDE7BC0584AB3448650 /* AppIcon60x60@3x.png in Resources */,
+				28A64354A058D7228A8181E6 /* AppIcon76x76@2x~ipad.png in Resources */,
+				732841CE3DA7AA3B956C0BF7 /* AppIcon83.5x83.5@2x~ipad.png in Resources */,
+				13CCD2E254226B6F10B5947A /* gbots-bundle in Resources */,
+				CF169333BBB7A722285835A2 /* scripts-bundle in Resources */,
+				DFBBD21E647B94A71998BBF4 /* skua.swf in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		2B4B2E8754C27FB054CC0169 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8146D4A508FEB639C06B7D02 /* AQMSApp.swift in Sources */,
+				DD091CB1F1A5B586B6B7AECB /* BotBackendProtocol.swift in Sources */,
+				57359123DD513A71CFC17FAF /* BotMenuViews.swift in Sources */,
+				3B0B2BDED0BF77A19F3E875C /* ContentView.swift in Sources */,
+				93509DA629B1589CFA65BD04 /* CoreBotsRuntime.swift in Sources */,
+				45BCCF7535AD896EBFCFB321 /* GbotEngine.swift in Sources */,
+				1D7AAFCA3816A978C345B9FE /* KeychainHelper.swift in Sources */,
+				10C1CE2F4E0BF249173DBAB7 /* MetalPlayerView.swift in Sources */,
+				DDAC94C0BABD4965DAEC0DAA /* MobileFeatures.swift in Sources */,
+				599AC3837BB4E5AA86C1BDF8 /* PlayerBridge.swift in Sources */,
+				399AF8DAAEDC04CDFC4EE584 /* ScriptEngine.swift in Sources */,
+				ADF376C0EF1515DAF43E9B0D /* SkadiGbotViews.swift in Sources */,
+				797B1DCD5A41B584148696DA /* SkadiManager.swift in Sources */,
+				44D8F21A6C2ECF0B23CCD383 /* SkadiProtocol.swift in Sources */,
+				3A5928C1925849E333E4B6B6 /* SkadiSlotSession.swift in Sources */,
+				55E4A457084D796623D444CB /* SkuaBotAPI.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		0F69FA194A4BFDE5963A6A56 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				HEADER_SEARCH_PATHS = (
+					"$(SRCROOT)/../rust-core/include",
+				);
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LIBRARY_SEARCH_PATHS = (
+					"$(SRCROOT)/../rust-core/target/aarch64-apple-ios/release",
+				);
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				OTHER_LDFLAGS = (
+					"-laqms_player",
+					"-framework Metal",
+					"-framework QuartzCore",
+					"-framework UIKit",
+					"-framework Foundation",
+					"-framework JavaScriptCore",
+					"-framework Network",
+					"-framework Security",
+					"-framework SystemConfiguration",
+					"-framework CoreGraphics",
+					"-framework CoreFoundation",
+					"-framework IOKit",
+					"-lc++",
+					"-lz",
+					"-lresolv",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.wstratos.aqms;
+				PRODUCT_NAME = AQMS;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OBJC_BRIDGING_HEADER = "AQMS-Bridging-Header.h";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.9;
+			};
+			name = Debug;
+		};
+		8048AEFC7DB2702DA1CF1C64 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				HEADER_SEARCH_PATHS = (
+					"$(SRCROOT)/../rust-core/include",
+				);
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LIBRARY_SEARCH_PATHS = (
+					"$(SRCROOT)/../rust-core/target/aarch64-apple-ios/release",
+				);
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				OTHER_LDFLAGS = (
+					"-laqms_player",
+					"-framework Metal",
+					"-framework QuartzCore",
+					"-framework UIKit",
+					"-framework Foundation",
+					"-framework JavaScriptCore",
+					"-framework Network",
+					"-framework Security",
+					"-framework SystemConfiguration",
+					"-framework CoreGraphics",
+					"-framework CoreFoundation",
+					"-framework IOKit",
+					"-lc++",
+					"-lz",
+					"-lresolv",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.wstratos.aqms;
+				PRODUCT_NAME = AQMS;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OBJC_BRIDGING_HEADER = "AQMS-Bridging-Header.h";
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.9;
+			};
+			name = Release;
+		};
+		A2F2161ED309C5B5D9D85866 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGNING_ALLOWED = NO;
+				CODE_SIGNING_REQUIRED = NO;
+				CODE_SIGN_IDENTITY = "";
+				ENABLE_BITCODE = NO;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		CBF51EFBFD312690C115AD6D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGNING_ALLOWED = NO;
+				CODE_SIGNING_REQUIRED = NO;
+				CODE_SIGN_IDENTITY = "";
+				ENABLE_BITCODE = NO;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		64D2C23998475FE42C41C8F9 /* Build configuration list for PBXProject "AQMS" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				0F69FA194A4BFDE5963A6A56 /* Debug */,
+				8048AEFC7DB2702DA1CF1C64 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		EEDFB633ECE1FD2027AD5164 /* Build configuration list for PBXNativeTarget "AQMS" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				CBF51EFBFD312690C115AD6D /* Debug */,
+				A2F2161ED309C5B5D9D85866 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 5FD3A6B05A00FDEB9B4A5F4B /* Project object */;
+}

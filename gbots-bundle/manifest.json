@@ -1,0 +1,1454 @@
+{
+  "count": 207,
+  "gbots": [
+    {
+      "id": "AoR/AoRbegin_all.gbot",
+      "name": "AoRbegin_all",
+      "category": "AoR",
+      "commands": 1250,
+      "file": "AoR/AoRbegin_all.gbot"
+    },
+    {
+      "id": "AoR/AoRbegin_part1_Sur-gion Token_for_v1_ashray.gbot",
+      "name": "AoRbegin_part1_Sur-gion Token_for_v1_ashray",
+      "category": "AoR",
+      "commands": 311,
+      "file": "AoR/AoRbegin_part1_Sur-gion Token_for_v1_ashray.gbot"
+    },
+    {
+      "id": "AoR/AoRbegin_part2_Sun Zone Chit vs Undine Base Scrip_for_v1_sunlightzone.gbot",
+      "name": "AoRbegin_part2_Sun Zone Chit vs Undine Base Scrip_for_v1_sunlightzone",
+      "category": "AoR",
+      "commands": 320,
+      "file": "AoR/AoRbegin_part2_Sun Zone Chit vs Undine Base Scrip_for_v1_sunlightzone.gbot"
+    },
+    {
+      "id": "AoR/AoRbegin_part3_Sea Base House Merge_for_v1_twilightzone - Copy.gbot",
+      "name": "AoRbegin_part3_Sea Base House Merge_for_v1_twilightzone - Copy",
+      "category": "AoR",
+      "commands": 367,
+      "file": "AoR/AoRbegin_part3_Sea Base House Merge_for_v1_twilightzone - Copy.gbot"
+    },
+    {
+      "id": "AoR/AoRbegin_part3_Twilight Zone Merge_Sundered Tentacle_for_v1_twilightzone.gbot",
+      "name": "AoRbegin_part3_Twilight Zone Merge_Sundered Tentacle_for_v1_twilightzone",
+      "category": "AoR",
+      "commands": 359,
+      "file": "AoR/AoRbegin_part3_Twilight Zone Merge_Sundered Tentacle_for_v1_twilightzone.gbot"
+    },
+    {
+      "id": "AoR/AoRbegin_part4_Midnight Zone Merge_Water Elf Pearl_for_v1_midnightzone.gbot",
+      "name": "AoRbegin_part4_Midnight Zone Merge_Water Elf Pearl_for_v1_midnightzone",
+      "category": "AoR",
+      "commands": 318,
+      "file": "AoR/AoRbegin_part4_Midnight Zone Merge_Water Elf Pearl_for_v1_midnightzone.gbot"
+    },
+    {
+      "id": "AoR/AoRbegin_part5_Abyssal Zone Merge_Water Elf Antler_for_v1_abyssalzone.gbot",
+      "name": "AoRbegin_part5_Abyssal Zone Merge_Water Elf Antler_for_v1_abyssalzone",
+      "category": "AoR",
+      "commands": 319,
+      "file": "AoR/AoRbegin_part5_Abyssal Zone Merge_Water Elf Antler_for_v1_abyssalzone.gbot"
+    },
+    {
+      "id": "AoR/AoRbegin_part6_Trench Observation Merge_Dark Elf Pearl_for_v1_trenchobserve.gbot",
+      "name": "AoRbegin_part6_Trench Observation Merge_Dark Elf Pearl_for_v1_trenchobserve",
+      "category": "AoR",
+      "commands": 319,
+      "file": "AoR/AoRbegin_part6_Trench Observation Merge_Dark Elf Pearl_for_v1_trenchobserve.gbot"
+    },
+    {
+      "id": "AoR/Corrupted Hieroglyph_Slithering Chaos Q_lotustomb_BD2024.gbot",
+      "name": "Corrupted Hieroglyph_Slithering Chaos Q_lotustomb_BD2024",
+      "category": "AoR",
+      "commands": 268,
+      "file": "AoR/Corrupted Hieroglyph_Slithering Chaos Q_lotustomb_BD2024.gbot"
+    },
+    {
+      "id": "AoR/Crown of Chaos_Whims of Man and Beast_SoD Part 5.gbot",
+      "name": "Crown of Chaos_Whims of Man and Beast_SoD Part 5",
+      "category": "AoR",
+      "commands": 267,
+      "file": "AoR/Crown of Chaos_Whims of Man and Beast_SoD Part 5.gbot"
+    },
+    {
+      "id": "AoR/EP Cell_Q Stomach Flush_carcossacabins_DoomTriad 3_P2.gbot",
+      "name": "EP Cell_Q Stomach Flush_carcossacabins_DoomTriad 3_P2",
+      "category": "AoR",
+      "commands": 303,
+      "file": "AoR/EP Cell_Q Stomach Flush_carcossacabins_DoomTriad 3_P2.gbot"
+    },
+    {
+      "id": "AoR/FotB_Part1_thelimacity.gbot",
+      "name": "FotB_Part1_thelimacity",
+      "category": "AoR",
+      "commands": 332,
+      "file": "AoR/FotB_Part1_thelimacity.gbot"
+    },
+    {
+      "id": "AoR/FotB_Part2_mountmaleno.gbot",
+      "name": "FotB_Part2_mountmaleno",
+      "category": "AoR",
+      "commands": 611,
+      "file": "AoR/FotB_Part2_mountmaleno.gbot"
+    },
+    {
+      "id": "AoR/FotB_Part3_sanctuaryaiwass.gbot",
+      "name": "FotB_Part3_sanctuaryaiwass",
+      "category": "AoR",
+      "commands": 571,
+      "file": "AoR/FotB_Part3_sanctuaryaiwass.gbot"
+    },
+    {
+      "id": "AoR/FotB_Part4_forgealbedo.gbot",
+      "name": "FotB_Part4_forgealbedo",
+      "category": "AoR",
+      "commands": 547,
+      "file": "AoR/FotB_Part4_forgealbedo.gbot"
+    },
+    {
+      "id": "AoR/FotB_Part5_fortluma.gbot",
+      "name": "FotB_Part5_fortluma",
+      "category": "AoR",
+      "commands": 431,
+      "file": "AoR/FotB_Part5_fortluma.gbot"
+    },
+    {
+      "id": "AoR/FotB_Part6_warwickforest.gbot",
+      "name": "FotB_Part6_warwickforest",
+      "category": "AoR",
+      "commands": 371,
+      "file": "AoR/FotB_Part6_warwickforest.gbot"
+    },
+    {
+      "id": "AoR/Nova Gemstone_Q Silica Spring_forgecitrinitas_DoomTriad 3_P1.gbot",
+      "name": "Nova Gemstone_Q Silica Spring_forgecitrinitas_DoomTriad 3_P1",
+      "category": "AoR",
+      "commands": 305,
+      "file": "AoR/Nova Gemstone_Q Silica Spring_forgecitrinitas_DoomTriad 3_P1.gbot"
+    },
+    {
+      "id": "AoR/Ouroboros Scale_Q_Cocooned Gold_SoD_part2.gbot",
+      "name": "Ouroboros Scale_Q_Cocooned Gold_SoD_part2",
+      "category": "AoR",
+      "commands": 383,
+      "file": "AoR/Ouroboros Scale_Q_Cocooned Gold_SoD_part2.gbot"
+    },
+    {
+      "id": "AoR/RoCT_Part2_castleeblana.gbot",
+      "name": "RoCT_Part2_castleeblana",
+      "category": "AoR",
+      "commands": 305,
+      "file": "AoR/RoCT_Part2_castleeblana.gbot"
+    },
+    {
+      "id": "AoR/RoCT_Part3_loughshine.gbot",
+      "name": "RoCT_Part3_loughshine",
+      "category": "AoR",
+      "commands": 402,
+      "file": "AoR/RoCT_Part3_loughshine.gbot"
+    },
+    {
+      "id": "AoR/RoCT_Part4_naoisegrave.gbot",
+      "name": "RoCT_Part4_naoisegrave",
+      "category": "AoR",
+      "commands": 304,
+      "file": "AoR/RoCT_Part4_naoisegrave.gbot"
+    },
+    {
+      "id": "AoR/RoCT_Part5_liatarahill.gbot",
+      "name": "RoCT_Part5_liatarahill",
+      "category": "AoR",
+      "commands": 337,
+      "file": "AoR/RoCT_Part5_liatarahill.gbot"
+    },
+    {
+      "id": "AoR/RoCT_Part6_castlegaheris.gbot",
+      "name": "RoCT_Part6_castlegaheris",
+      "category": "AoR",
+      "commands": 449,
+      "file": "AoR/RoCT_Part6_castlegaheris.gbot"
+    },
+    {
+      "id": "DoY/Dragon Yokai Part1_Tengu Feather_King Sojobo_Q_hakuvillage.gbot",
+      "name": "Dragon Yokai Part1_Tengu Feather_King Sojobo_Q_hakuvillage",
+      "category": "DoY",
+      "commands": 268,
+      "file": "DoY/Dragon Yokai Part1_Tengu Feather_King Sojobo_Q_hakuvillage.gbot"
+    },
+    {
+      "id": "DoY/Dragon Yokai Part2_Village's Grace_Haku Metal_Q_hakuwar.gbot",
+      "name": "Dragon Yokai Part2_Village's Grace_Haku Metal_Q_hakuwar",
+      "category": "DoY",
+      "commands": 230,
+      "file": "DoY/Dragon Yokai Part2_Village's Grace_Haku Metal_Q_hakuwar.gbot"
+    },
+    {
+      "id": "DoY/Dragon Yokai Part3_Shikigami String_Strings of Fate_Q_yokaiportal.gbot",
+      "name": "Dragon Yokai Part3_Shikigami String_Strings of Fate_Q_yokaiportal",
+      "category": "DoY",
+      "commands": 411,
+      "file": "DoY/Dragon Yokai Part3_Shikigami String_Strings of Fate_Q_yokaiportal.gbot"
+    },
+    {
+      "id": "DoY/Dragon Yokai Part4_Finale_yokairealm.gbot",
+      "name": "Dragon Yokai Part4_Finale_yokairealm",
+      "category": "DoY",
+      "commands": 304,
+      "file": "DoY/Dragon Yokai Part4_Finale_yokairealm.gbot"
+    },
+    {
+      "id": "DoY/Prologue P1_Dragon Yokai_Pirate's Rag_Kabuki Rehearsal_yokaipirate.gbot",
+      "name": "Prologue P1_Dragon Yokai_Pirate's Rag_Kabuki Rehearsal_yokaipirate",
+      "category": "DoY",
+      "commands": 273,
+      "file": "DoY/Prologue P1_Dragon Yokai_Pirate's Rag_Kabuki Rehearsal_yokaipirate.gbot"
+    },
+    {
+      "id": "DoY/Prologue P2_Dragon Yokai_Wuji Steel_Dream of the Mists_yokaitreasure.gbot",
+      "name": "Prologue P2_Dragon Yokai_Wuji Steel_Dream of the Mists_yokaitreasure",
+      "category": "DoY",
+      "commands": 273,
+      "file": "DoY/Prologue P2_Dragon Yokai_Wuji Steel_Dream of the Mists_yokaitreasure.gbot"
+    },
+    {
+      "id": "Events/1111.gbot",
+      "name": "1111",
+      "category": "Events",
+      "commands": 303,
+      "file": "Events/1111.gbot"
+    },
+    {
+      "id": "Events/Abyssal Fang_Boredom Eating Q_tercesarchive_Nulgath 2026 P1.gbot",
+      "name": "Abyssal Fang_Boredom Eating Q_tercesarchive_Nulgath 2026 P1",
+      "category": "Events",
+      "commands": 307,
+      "file": "Events/Abyssal Fang_Boredom Eating Q_tercesarchive_Nulgath 2026 P1.gbot"
+    },
+    {
+      "id": "Events/ArchFiend Bone_Stomach Pump Q_fiendvoid_Nulgath 2026 P2.gbot",
+      "name": "ArchFiend Bone_Stomach Pump Q_fiendvoid_Nulgath 2026 P2",
+      "category": "Events",
+      "commands": 308,
+      "file": "Events/ArchFiend Bone_Stomach Pump Q_fiendvoid_Nulgath 2026 P2.gbot"
+    },
+    {
+      "id": "Events/Atlas Lion Pelt_DageBirthday2025_part2.gbot",
+      "name": "Atlas Lion Pelt_DageBirthday2025_part2",
+      "category": "Events",
+      "commands": 333,
+      "file": "Events/Atlas Lion Pelt_DageBirthday2025_part2.gbot"
+    },
+    {
+      "id": "Events/Blood From the Void_Obey Yourself Q_tercesinvasion_Nulgath 2026 P3.gbot",
+      "name": "Blood From the Void_Obey Yourself Q_tercesinvasion_Nulgath 2026 P3",
+      "category": "Events",
+      "commands": 307,
+      "file": "Events/Blood From the Void_Obey Yourself Q_tercesinvasion_Nulgath 2026 P3.gbot"
+    },
+    {
+      "id": "Events/Bocklin Ornament_Lynaria_s_Saga P2.gbot",
+      "name": "Bocklin Ornament_Lynaria_s_Saga P2",
+      "category": "Events",
+      "commands": 651,
+      "file": "Events/Bocklin Ornament_Lynaria_s_Saga P2.gbot"
+    },
+    {
+      "id": "Events/Broken Chain_DageBirthday2025_part1.gbot",
+      "name": "Broken Chain_DageBirthday2025_part1",
+      "category": "Events",
+      "commands": 691,
+      "file": "Events/Broken Chain_DageBirthday2025_part1.gbot"
+    },
+    {
+      "id": "Events/Celestial Final_Part 1.gbot",
+      "name": "Celestial Final_Part 1",
+      "category": "Events",
+      "commands": 777,
+      "file": "Events/Celestial Final_Part 1.gbot"
+    },
+    {
+      "id": "Events/Celestial Final_Part 2.gbot",
+      "name": "Celestial Final_Part 2",
+      "category": "Events",
+      "commands": 334,
+      "file": "Events/Celestial Final_Part 2.gbot"
+    },
+    {
+      "id": "Events/Concerto Music Sheet_Decrescendo Q_mythsongoutskirts.gbot",
+      "name": "Concerto Music Sheet_Decrescendo Q_mythsongoutskirts",
+      "category": "Events",
+      "commands": 257,
+      "file": "Events/Concerto Music Sheet_Decrescendo Q_mythsongoutskirts.gbot"
+    },
+    {
+      "id": "Events/Enthralling Gem Shard_Lynaria_s_Saga P1.gbot",
+      "name": "Enthralling Gem Shard_Lynaria_s_Saga P1",
+      "category": "Events",
+      "commands": 434,
+      "file": "Events/Enthralling Gem Shard_Lynaria_s_Saga P1.gbot"
+    },
+    {
+      "id": "Events/Fame Token_superdeath.gbot",
+      "name": "Fame Token_superdeath",
+      "category": "Events",
+      "commands": 303,
+      "file": "Events/Fame Token_superdeath.gbot"
+    },
+    {
+      "id": "Events/Geode of Oblivion_NulgathBirthday2025.gbot",
+      "name": "Geode of Oblivion_NulgathBirthday2025",
+      "category": "Events",
+      "commands": 303,
+      "file": "Events/Geode of Oblivion_NulgathBirthday2025.gbot"
+    },
+    {
+      "id": "Events/Hit List_Diabolical ShadowHunter_HikariBD_2025.gbot",
+      "name": "Hit List_Diabolical ShadowHunter_HikariBD_2025",
+      "category": "Events",
+      "commands": 367,
+      "file": "Events/Hit List_Diabolical ShadowHunter_HikariBD_2025.gbot"
+    },
+    {
+      "id": "Events/Lemon_DominikBD_2025.gbot",
+      "name": "Lemon_DominikBD_2025",
+      "category": "Events",
+      "commands": 273,
+      "file": "Events/Lemon_DominikBD_2025.gbot"
+    },
+    {
+      "id": "Events/Lemon_DominikBD_2025_army.gbot",
+      "name": "Lemon_DominikBD_2025_army",
+      "category": "Events",
+      "commands": 273,
+      "file": "Events/Lemon_DominikBD_2025_army.gbot"
+    },
+    {
+      "id": "Events/Null Contract_NulgathBirthday2025.gbot",
+      "name": "Null Contract_NulgathBirthday2025",
+      "category": "Events",
+      "commands": 303,
+      "file": "Events/Null Contract_NulgathBirthday2025.gbot"
+    },
+    {
+      "id": "Grim/1111.gbot",
+      "name": "1111",
+      "category": "Grim",
+      "commands": 303,
+      "file": "Grim/1111.gbot"
+    },
+    {
+      "id": "Grim/Abyssal Fang_Boredom Eating Q_tercesarchive_Nulgath 2026 P1.gbot",
+      "name": "Abyssal Fang_Boredom Eating Q_tercesarchive_Nulgath 2026 P1",
+      "category": "Grim",
+      "commands": 307,
+      "file": "Grim/Abyssal Fang_Boredom Eating Q_tercesarchive_Nulgath 2026 P1.gbot"
+    },
+    {
+      "id": "Grim/Acromegalia Seed_Q_Prey for the Weak_eldritchbattletown_Mogloween2025.gbot",
+      "name": "Acromegalia Seed_Q_Prey for the Weak_eldritchbattletown_Mogloween2025",
+      "category": "Grim",
+      "commands": 306,
+      "file": "Grim/Acromegalia Seed_Q_Prey for the Weak_eldritchbattletown_Mogloween2025.gbot"
+    },
+    {
+      "id": "Grim/AoRbegin_all.gbot",
+      "name": "AoRbegin_all",
+      "category": "Grim",
+      "commands": 1250,
+      "file": "Grim/AoRbegin_all.gbot"
+    },
+    {
+      "id": "Grim/AoRbegin_part1_Sur-gion Token_for_v1_ashray.gbot",
+      "name": "AoRbegin_part1_Sur-gion Token_for_v1_ashray",
+      "category": "Grim",
+      "commands": 311,
+      "file": "Grim/AoRbegin_part1_Sur-gion Token_for_v1_ashray.gbot"
+    },
+    {
+      "id": "Grim/AoRbegin_part2_Sun Zone Chit vs Undine Base Scrip_for_v1_sunlightzone.gbot",
+      "name": "AoRbegin_part2_Sun Zone Chit vs Undine Base Scrip_for_v1_sunlightzone",
+      "category": "Grim",
+      "commands": 320,
+      "file": "Grim/AoRbegin_part2_Sun Zone Chit vs Undine Base Scrip_for_v1_sunlightzone.gbot"
+    },
+    {
+      "id": "Grim/AoRbegin_part3_Sea Base House Merge_for_v1_twilightzone - Copy.gbot",
+      "name": "AoRbegin_part3_Sea Base House Merge_for_v1_twilightzone - Copy",
+      "category": "Grim",
+      "commands": 367,
+      "file": "Grim/AoRbegin_part3_Sea Base House Merge_for_v1_twilightzone - Copy.gbot"
+    },
+    {
+      "id": "Grim/AoRbegin_part3_Twilight Zone Merge_Sundered Tentacle_for_v1_twilightzone.gbot",
+      "name": "AoRbegin_part3_Twilight Zone Merge_Sundered Tentacle_for_v1_twilightzone",
+      "category": "Grim",
+      "commands": 359,
+      "file": "Grim/AoRbegin_part3_Twilight Zone Merge_Sundered Tentacle_for_v1_twilightzone.gbot"
+    },
+    {
+      "id": "Grim/AoRbegin_part4_Midnight Zone Merge_Water Elf Pearl_for_v1_midnightzone.gbot",
+      "name": "AoRbegin_part4_Midnight Zone Merge_Water Elf Pearl_for_v1_midnightzone",
+      "category": "Grim",
+      "commands": 318,
+      "file": "Grim/AoRbegin_part4_Midnight Zone Merge_Water Elf Pearl_for_v1_midnightzone.gbot"
+    },
+    {
+      "id": "Grim/AoRbegin_part5_Abyssal Zone Merge_Water Elf Antler_for_v1_abyssalzone.gbot",
+      "name": "AoRbegin_part5_Abyssal Zone Merge_Water Elf Antler_for_v1_abyssalzone",
+      "category": "Grim",
+      "commands": 319,
+      "file": "Grim/AoRbegin_part5_Abyssal Zone Merge_Water Elf Antler_for_v1_abyssalzone.gbot"
+    },
+    {
+      "id": "Grim/AoRbegin_part6_Trench Observation Merge_Dark Elf Pearl_for_v1_trenchobserve.gbot",
+      "name": "AoRbegin_part6_Trench Observation Merge_Dark Elf Pearl_for_v1_trenchobserve",
+      "category": "Grim",
+      "commands": 319,
+      "file": "Grim/AoRbegin_part6_Trench Observation Merge_Dark Elf Pearl_for_v1_trenchobserve.gbot"
+    },
+    {
+      "id": "Grim/ArchFiend Bone_Stomach Pump Q_fiendvoid_Nulgath 2026 P2.gbot",
+      "name": "ArchFiend Bone_Stomach Pump Q_fiendvoid_Nulgath 2026 P2",
+      "category": "Grim",
+      "commands": 308,
+      "file": "Grim/ArchFiend Bone_Stomach Pump Q_fiendvoid_Nulgath 2026 P2.gbot"
+    },
+    {
+      "id": "Grim/Atlas Lion Pelt_DageBirthday2025_part2.gbot",
+      "name": "Atlas Lion Pelt_DageBirthday2025_part2",
+      "category": "Grim",
+      "commands": 333,
+      "file": "Grim/Atlas Lion Pelt_DageBirthday2025_part2.gbot"
+    },
+    {
+      "id": "Grim/Betrayal Blade of Nulgath_Onlyfarm_Q_Kiss_the_Void.gbot",
+      "name": "Betrayal Blade of Nulgath_Onlyfarm_Q_Kiss_the_Void",
+      "category": "Grim",
+      "commands": 275,
+      "file": "Grim/Betrayal Blade of Nulgath_Onlyfarm_Q_Kiss_the_Void.gbot"
+    },
+    {
+      "id": "Grim/Bido_Birthday_akiba_Seasonal.gbot",
+      "name": "Bido_Birthday_akiba_Seasonal",
+      "category": "Grim",
+      "commands": 424,
+      "file": "Grim/Bido_Birthday_akiba_Seasonal.gbot"
+    },
+    {
+      "id": "Grim/Bido_s_Birthday_Celestial Coin_Lucky Button.gbot",
+      "name": "Bido_s_Birthday_Celestial Coin_Lucky Button",
+      "category": "Grim",
+      "commands": 377,
+      "file": "Grim/Bido_s_Birthday_Celestial Coin_Lucky Button.gbot"
+    },
+    {
+      "id": "Grim/Blight Bone_Q_A Fowl Feast_Harvest Day 2023.gbot",
+      "name": "Blight Bone_Q_A Fowl Feast_Harvest Day 2023",
+      "category": "Grim",
+      "commands": 386,
+      "file": "Grim/Blight Bone_Q_A Fowl Feast_Harvest Day 2023.gbot"
+    },
+    {
+      "id": "Grim/Blood From the Void_Obey Yourself Q_tercesinvasion_Nulgath 2026 P3.gbot",
+      "name": "Blood From the Void_Obey Yourself Q_tercesinvasion_Nulgath 2026 P3",
+      "category": "Grim",
+      "commands": 307,
+      "file": "Grim/Blood From the Void_Obey Yourself Q_tercesinvasion_Nulgath 2026 P3.gbot"
+    },
+    {
+      "id": "Grim/Blood Isle Booty_Q Pretty Proposition_bloodisles_TLAPD 2024.gbot",
+      "name": "Blood Isle Booty_Q Pretty Proposition_bloodisles_TLAPD 2024",
+      "category": "Grim",
+      "commands": 343,
+      "file": "Grim/Blood Isle Booty_Q Pretty Proposition_bloodisles_TLAPD 2024.gbot"
+    },
+    {
+      "id": "Grim/Bloodstained Doubloon_ Q Cold Water for Red Stains_TLAPD 2025.gbot",
+      "name": "Bloodstained Doubloon_ Q Cold Water for Red Stains_TLAPD 2025",
+      "category": "Grim",
+      "commands": 379,
+      "file": "Grim/Bloodstained Doubloon_ Q Cold Water for Red Stains_TLAPD 2025.gbot"
+    },
+    {
+      "id": "Grim/Bocklin Ornament_Lynaria_s_Saga P2.gbot",
+      "name": "Bocklin Ornament_Lynaria_s_Saga P2",
+      "category": "Grim",
+      "commands": 651,
+      "file": "Grim/Bocklin Ornament_Lynaria_s_Saga P2.gbot"
+    },
+    {
+      "id": "Grim/Broken Chain_DageBirthday2025_part1.gbot",
+      "name": "Broken Chain_DageBirthday2025_part1",
+      "category": "Grim",
+      "commands": 691,
+      "file": "Grim/Broken Chain_DageBirthday2025_part1.gbot"
+    },
+    {
+      "id": "Grim/Broken RAM Stick_Close the Loop Q_ebilcorpib_Black Friday 2026.gbot",
+      "name": "Broken RAM Stick_Close the Loop Q_ebilcorpib_Black Friday 2026",
+      "category": "Grim",
+      "commands": 254,
+      "file": "Grim/Broken RAM Stick_Close the Loop Q_ebilcorpib_Black Friday 2026.gbot"
+    },
+    {
+      "id": "Grim/Bubble Quests_candyshop_Mogloween.gbot",
+      "name": "Bubble Quests_candyshop_Mogloween",
+      "category": "Grim",
+      "commands": 415,
+      "file": "Grim/Bubble Quests_candyshop_Mogloween.gbot"
+    },
+    {
+      "id": "Grim/Candy Dragon Egg_Q_Host of Honor_cursedcastle_Mogloween2023.gbot",
+      "name": "Candy Dragon Egg_Q_Host of Honor_cursedcastle_Mogloween2023",
+      "category": "Grim",
+      "commands": 349,
+      "file": "Grim/Candy Dragon Egg_Q_Host of Honor_cursedcastle_Mogloween2023.gbot"
+    },
+    {
+      "id": "Grim/Caroling Merge_Frostval_Seasonal.gbot",
+      "name": "Caroling Merge_Frostval_Seasonal",
+      "category": "Grim",
+      "commands": 646,
+      "file": "Grim/Caroling Merge_Frostval_Seasonal.gbot"
+    },
+    {
+      "id": "Grim/Celestial Final_Part 1.gbot",
+      "name": "Celestial Final_Part 1",
+      "category": "Grim",
+      "commands": 777,
+      "file": "Grim/Celestial Final_Part 1.gbot"
+    },
+    {
+      "id": "Grim/Celestial Final_Part 2.gbot",
+      "name": "Celestial Final_Part 2",
+      "category": "Grim",
+      "commands": 334,
+      "file": "Grim/Celestial Final_Part 2.gbot"
+    },
+    {
+      "id": "Grim/Coin For the Dead_Q_River Run_Dage2024.gbot",
+      "name": "Coin For the Dead_Q_River Run_Dage2024",
+      "category": "Grim",
+      "commands": 269,
+      "file": "Grim/Coin For the Dead_Q_River Run_Dage2024.gbot"
+    },
+    {
+      "id": "Grim/Concerto Music Sheet_Decrescendo Q_mythsongoutskirts.gbot",
+      "name": "Concerto Music Sheet_Decrescendo Q_mythsongoutskirts",
+      "category": "Grim",
+      "commands": 257,
+      "file": "Grim/Concerto Music Sheet_Decrescendo Q_mythsongoutskirts.gbot"
+    },
+    {
+      "id": "Grim/Corrupted Hieroglyph_Slithering Chaos Q_lotustomb_BD2024.gbot",
+      "name": "Corrupted Hieroglyph_Slithering Chaos Q_lotustomb_BD2024",
+      "category": "Grim",
+      "commands": 268,
+      "file": "Grim/Corrupted Hieroglyph_Slithering Chaos Q_lotustomb_BD2024.gbot"
+    },
+    {
+      "id": "Grim/Cosmic Dust_Cosmic Aura_Eclipce Seasonal Event.gbot",
+      "name": "Cosmic Dust_Cosmic Aura_Eclipce Seasonal Event",
+      "category": "Grim",
+      "commands": 324,
+      "file": "Grim/Cosmic Dust_Cosmic Aura_Eclipce Seasonal Event.gbot"
+    },
+    {
+      "id": "Grim/Costume Piece_vs_Ceremonial Standard_Carnaval Event 2023_Feb_forGv1.gbot",
+      "name": "Costume Piece_vs_Ceremonial Standard_Carnaval Event 2023_Feb_forGv1",
+      "category": "Grim",
+      "commands": 392,
+      "file": "Grim/Costume Piece_vs_Ceremonial Standard_Carnaval Event 2023_Feb_forGv1.gbot"
+    },
+    {
+      "id": "Grim/Crown of Chaos_Whims of Man and Beast_SoD Part 5.gbot",
+      "name": "Crown of Chaos_Whims of Man and Beast_SoD Part 5",
+      "category": "Grim",
+      "commands": 267,
+      "file": "Grim/Crown of Chaos_Whims of Man and Beast_SoD Part 5.gbot"
+    },
+    {
+      "id": "Grim/Crulon Wedding Farming Bot.gbot",
+      "name": "Crulon Wedding Farming Bot",
+      "category": "Grim",
+      "commands": 475,
+      "file": "Grim/Crulon Wedding Farming Bot.gbot"
+    },
+    {
+      "id": "Grim/Darkon_Farm_Items_part_1-5_v6_2023-05-27.gbot",
+      "name": "Darkon_Farm_Items_part_1-5_v6_2023-05-27",
+      "category": "Grim",
+      "commands": 591,
+      "file": "Grim/Darkon_Farm_Items_part_1-5_v6_2023-05-27.gbot"
+    },
+    {
+      "id": "Grim/Darkon_Farm_Items_part_6-10_v6_2023-05-27.gbot",
+      "name": "Darkon_Farm_Items_part_6-10_v6_2023-05-27",
+      "category": "Grim",
+      "commands": 622,
+      "file": "Grim/Darkon_Farm_Items_part_6-10_v6_2023-05-27.gbot"
+    },
+    {
+      "id": "Grim/Doomed Extract_NulgathBirthday2023_forGv1.gbot",
+      "name": "Doomed Extract_NulgathBirthday2023_forGv1",
+      "category": "Grim",
+      "commands": 318,
+      "file": "Grim/Doomed Extract_NulgathBirthday2023_forGv1.gbot"
+    },
+    {
+      "id": "Grim/Dragon Yokai Part1_Tengu Feather_King Sojobo_Q_hakuvillage.gbot",
+      "name": "Dragon Yokai Part1_Tengu Feather_King Sojobo_Q_hakuvillage",
+      "category": "Grim",
+      "commands": 268,
+      "file": "Grim/Dragon Yokai Part1_Tengu Feather_King Sojobo_Q_hakuvillage.gbot"
+    },
+    {
+      "id": "Grim/Dragon Yokai Part2_Village's Grace_Haku Metal_Q_hakuwar.gbot",
+      "name": "Dragon Yokai Part2_Village's Grace_Haku Metal_Q_hakuwar",
+      "category": "Grim",
+      "commands": 230,
+      "file": "Grim/Dragon Yokai Part2_Village's Grace_Haku Metal_Q_hakuwar.gbot"
+    },
+    {
+      "id": "Grim/Dragon Yokai Part3_Shikigami String_Strings of Fate_Q_yokaiportal.gbot",
+      "name": "Dragon Yokai Part3_Shikigami String_Strings of Fate_Q_yokaiportal",
+      "category": "Grim",
+      "commands": 411,
+      "file": "Grim/Dragon Yokai Part3_Shikigami String_Strings of Fate_Q_yokaiportal.gbot"
+    },
+    {
+      "id": "Grim/Dragon Yokai Part4_Finale_yokairealm.gbot",
+      "name": "Dragon Yokai Part4_Finale_yokairealm",
+      "category": "Grim",
+      "commands": 304,
+      "file": "Grim/Dragon Yokai Part4_Finale_yokairealm.gbot"
+    },
+    {
+      "id": "Grim/Emergency Rations_Harvest Day 2024.gbot",
+      "name": "Emergency Rations_Harvest Day 2024",
+      "category": "Grim",
+      "commands": 320,
+      "file": "Grim/Emergency Rations_Harvest Day 2024.gbot"
+    },
+    {
+      "id": "Grim/Enthralling Gem Shard_Lynaria_s_Saga P1.gbot",
+      "name": "Enthralling Gem Shard_Lynaria_s_Saga P1",
+      "category": "Grim",
+      "commands": 434,
+      "file": "Grim/Enthralling Gem Shard_Lynaria_s_Saga P1.gbot"
+    },
+    {
+      "id": "Grim/EP Cell_Q Stomach Flush_carcossacabins_DoomTriad 3_P2.gbot",
+      "name": "EP Cell_Q Stomach Flush_carcossacabins_DoomTriad 3_P2",
+      "category": "Grim",
+      "commands": 303,
+      "file": "Grim/EP Cell_Q Stomach Flush_carcossacabins_DoomTriad 3_P2.gbot"
+    },
+    {
+      "id": "Grim/Epic Item Name_Q_Gathering Evidence_AprilFool2024.gbot",
+      "name": "Epic Item Name_Q_Gathering Evidence_AprilFool2024",
+      "category": "Grim",
+      "commands": 269,
+      "file": "Grim/Epic Item Name_Q_Gathering Evidence_AprilFool2024.gbot"
+    },
+    {
+      "id": "Grim/Eternal Scale_herooftimeset_timeinn.gbot",
+      "name": "Eternal Scale_herooftimeset_timeinn",
+      "category": "Grim",
+      "commands": 251,
+      "file": "Grim/Eternal Scale_herooftimeset_timeinn.gbot"
+    },
+    {
+      "id": "Grim/Faded Pigment__Gather the Goods_Battleodium_Heroes Heart Day.gbot",
+      "name": "Faded Pigment__Gather the Goods_Battleodium_Heroes Heart Day",
+      "category": "Grim",
+      "commands": 280,
+      "file": "Grim/Faded Pigment__Gather the Goods_Battleodium_Heroes Heart Day.gbot"
+    },
+    {
+      "id": "Grim/Fame Token_superdeath.gbot",
+      "name": "Fame Token_superdeath",
+      "category": "Grim",
+      "commands": 303,
+      "file": "Grim/Fame Token_superdeath.gbot"
+    },
+    {
+      "id": "Grim/Fiendish Remains_Q_Carnage Delenda Est_voidrefuge_NulgathBirthday2024.gbot",
+      "name": "Fiendish Remains_Q_Carnage Delenda Est_voidrefuge_NulgathBirthday2024",
+      "category": "Grim",
+      "commands": 430,
+      "file": "Grim/Fiendish Remains_Q_Carnage Delenda Est_voidrefuge_NulgathBirthday2024.gbot"
+    },
+    {
+      "id": "Grim/Fimbul's Crystal_Clean Sweep_Frostval2023_part2.gbot",
+      "name": "Fimbul's Crystal_Clean Sweep_Frostval2023_part2",
+      "category": "Grim",
+      "commands": 363,
+      "file": "Grim/Fimbul's Crystal_Clean Sweep_Frostval2023_part2.gbot"
+    },
+    {
+      "id": "Grim/Fimbul's Frost_Still Peace_Frostval2023_part1.gbot",
+      "name": "Fimbul's Frost_Still Peace_Frostval2023_part1",
+      "category": "Grim",
+      "commands": 386,
+      "file": "Grim/Fimbul's Frost_Still Peace_Frostval2023_part1.gbot"
+    },
+    {
+      "id": "Grim/Fire Starting Kit_Snowview_Seasonal12_v1.gbot",
+      "name": "Fire Starting Kit_Snowview_Seasonal12_v1",
+      "category": "Grim",
+      "commands": 220,
+      "file": "Grim/Fire Starting Kit_Snowview_Seasonal12_v1.gbot"
+    },
+    {
+      "id": "Grim/First_Class_Entertainment_Public.gbot",
+      "name": "First_Class_Entertainment_Public",
+      "category": "Grim",
+      "commands": 31,
+      "file": "Grim/First_Class_Entertainment_Public.gbot"
+    },
+    {
+      "id": "Grim/FotB_Part1_thelimacity.gbot",
+      "name": "FotB_Part1_thelimacity",
+      "category": "Grim",
+      "commands": 332,
+      "file": "Grim/FotB_Part1_thelimacity.gbot"
+    },
+    {
+      "id": "Grim/FotB_Part2_mountmaleno.gbot",
+      "name": "FotB_Part2_mountmaleno",
+      "category": "Grim",
+      "commands": 611,
+      "file": "Grim/FotB_Part2_mountmaleno.gbot"
+    },
+    {
+      "id": "Grim/FotB_Part3_sanctuaryaiwass.gbot",
+      "name": "FotB_Part3_sanctuaryaiwass",
+      "category": "Grim",
+      "commands": 571,
+      "file": "Grim/FotB_Part3_sanctuaryaiwass.gbot"
+    },
+    {
+      "id": "Grim/FotB_Part4_forgealbedo.gbot",
+      "name": "FotB_Part4_forgealbedo",
+      "category": "Grim",
+      "commands": 547,
+      "file": "Grim/FotB_Part4_forgealbedo.gbot"
+    },
+    {
+      "id": "Grim/FotB_Part5_fortluma.gbot",
+      "name": "FotB_Part5_fortluma",
+      "category": "Grim",
+      "commands": 431,
+      "file": "Grim/FotB_Part5_fortluma.gbot"
+    },
+    {
+      "id": "Grim/FotB_Part6_warwickforest.gbot",
+      "name": "FotB_Part6_warwickforest",
+      "category": "Grim",
+      "commands": 371,
+      "file": "Grim/FotB_Part6_warwickforest.gbot"
+    },
+    {
+      "id": "Grim/FOTIA-Legion-Token-All_Pets-Quests_2022-10-26.gbot",
+      "name": "FOTIA-Legion-Token-All_Pets-Quests_2022-10-26",
+      "category": "Grim",
+      "commands": 423,
+      "file": "Grim/FOTIA-Legion-Token-All_Pets-Quests_2022-10-26.gbot"
+    },
+    {
+      "id": "Grim/Gemstone_of_Nulgath_bot_MEM_only_2022-10-26.gbot",
+      "name": "Gemstone_of_Nulgath_bot_MEM_only_2022-10-26",
+      "category": "Grim",
+      "commands": 250,
+      "file": "Grim/Gemstone_of_Nulgath_bot_MEM_only_2022-10-26.gbot"
+    },
+    {
+      "id": "Grim/Geode of Oblivion_NulgathBirthday2025.gbot",
+      "name": "Geode of Oblivion_NulgathBirthday2025",
+      "category": "Grim",
+      "commands": 303,
+      "file": "Grim/Geode of Oblivion_NulgathBirthday2025.gbot"
+    },
+    {
+      "id": "Grim/Gifts of the Cryomancer_Aciel_Birthday.gbot",
+      "name": "Gifts of the Cryomancer_Aciel_Birthday",
+      "category": "Grim",
+      "commands": 383,
+      "file": "Grim/Gifts of the Cryomancer_Aciel_Birthday.gbot"
+    },
+    {
+      "id": "Grim/Golden and Silver Pisces Set.gbot",
+      "name": "Golden and Silver Pisces Set",
+      "category": "Grim",
+      "commands": 546,
+      "file": "Grim/Golden and Silver Pisces Set.gbot"
+    },
+    {
+      "id": "Grim/Golden and Silver Pisces Set_Seasonal.gbot",
+      "name": "Golden and Silver Pisces Set_Seasonal",
+      "category": "Grim",
+      "commands": 545,
+      "file": "Grim/Golden and Silver Pisces Set_Seasonal.gbot"
+    },
+    {
+      "id": "Grim/Golden Leaves_moglinfeast_Harvest Day 2025.gbot",
+      "name": "Golden Leaves_moglinfeast_Harvest Day 2025",
+      "category": "Grim",
+      "commands": 303,
+      "file": "Grim/Golden Leaves_moglinfeast_Harvest Day 2025.gbot"
+    },
+    {
+      "id": "Grim/Hans' Chore Voucher_United Unseelie Q_charityfeast_Harvest Fest 2026_P1.gbot",
+      "name": "Hans' Chore Voucher_United Unseelie Q_charityfeast_Harvest Fest 2026_P1",
+      "category": "Grim",
+      "commands": 286,
+      "file": "Grim/Hans' Chore Voucher_United Unseelie Q_charityfeast_Harvest Fest 2026_P1.gbot"
+    },
+    {
+      "id": "Grim/Heart of Steel_Q_Return to Sender_heartsdaygrave_Hero Heart Day 2026.gbot",
+      "name": "Heart of Steel_Q_Return to Sender_heartsdaygrave_Hero Heart Day 2026",
+      "category": "Grim",
+      "commands": 361,
+      "file": "Grim/Heart of Steel_Q_Return to Sender_heartsdaygrave_Hero Heart Day 2026.gbot"
+    },
+    {
+      "id": "Grim/Hit List_Diabolical ShadowHunter_HikariBD_2025.gbot",
+      "name": "Hit List_Diabolical ShadowHunter_HikariBD_2025",
+      "category": "Grim",
+      "commands": 367,
+      "file": "Grim/Hit List_Diabolical ShadowHunter_HikariBD_2025.gbot"
+    },
+    {
+      "id": "Grim/holidayhorror_Frostval 2024_Part 2.gbot",
+      "name": "holidayhorror_Frostval 2024_Part 2",
+      "category": "Grim",
+      "commands": 330,
+      "file": "Grim/holidayhorror_Frostval 2024_Part 2.gbot"
+    },
+    {
+      "id": "Grim/Hollow Soul.gbot",
+      "name": "Hollow Soul",
+      "category": "Grim",
+      "commands": 305,
+      "file": "Grim/Hollow Soul.gbot"
+    },
+    {
+      "id": "Grim/Hollowborn Saga_Part 1.gbot",
+      "name": "Hollowborn Saga_Part 1",
+      "category": "Grim",
+      "commands": 405,
+      "file": "Grim/Hollowborn Saga_Part 1.gbot"
+    },
+    {
+      "id": "Grim/Hollowborn Saga_Part 3.gbot",
+      "name": "Hollowborn Saga_Part 3",
+      "category": "Grim",
+      "commands": 368,
+      "file": "Grim/Hollowborn Saga_Part 3.gbot"
+    },
+    {
+      "id": "Grim/Hollowborn Saga_Part 3.1.gbot",
+      "name": "Hollowborn Saga_Part 3.1",
+      "category": "Grim",
+      "commands": 374,
+      "file": "Grim/Hollowborn Saga_Part 3.1.gbot"
+    },
+    {
+      "id": "Grim/Hollowborn Saga_Part 3.5.gbot",
+      "name": "Hollowborn Saga_Part 3.5",
+      "category": "Grim",
+      "commands": 402,
+      "file": "Grim/Hollowborn Saga_Part 3.5.gbot"
+    },
+    {
+      "id": "Grim/Hollowborn Vindicator class.gbot",
+      "name": "Hollowborn Vindicator class",
+      "category": "Grim",
+      "commands": 720,
+      "file": "Grim/Hollowborn Vindicator class.gbot"
+    },
+    {
+      "id": "Grim/Hollowborn_DoomKnight_Part1_Dark_Fragment_Lae_Hardcore_Contract_2022-10-26.gbot",
+      "name": "Hollowborn_DoomKnight_Part1_Dark_Fragment_Lae_Hardcore_Contract_2022-10-26",
+      "category": "Grim",
+      "commands": 436,
+      "file": "Grim/Hollowborn_DoomKnight_Part1_Dark_Fragment_Lae_Hardcore_Contract_2022-10-26.gbot"
+    },
+    {
+      "id": "Grim/Hollowborn_DoomKnight_Part2_Doom_Fragment_Full_Options_2022-10-26.gbot",
+      "name": "Hollowborn_DoomKnight_Part2_Doom_Fragment_Full_Options_2022-10-26",
+      "category": "Grim",
+      "commands": 202,
+      "file": "Grim/Hollowborn_DoomKnight_Part2_Doom_Fragment_Full_Options_2022-10-26.gbot"
+    },
+    {
+      "id": "Grim/Hollowborn_DoomKnight_Part3_and_4_FULL_PRO_2022-10-26.gbot",
+      "name": "Hollowborn_DoomKnight_Part3_and_4_FULL_PRO_2022-10-26",
+      "category": "Grim",
+      "commands": 3468,
+      "file": "Grim/Hollowborn_DoomKnight_Part3_and_4_FULL_PRO_2022-10-26.gbot"
+    },
+    {
+      "id": "Grim/Hollowborn_paladin_full_2022-10-26.gbot",
+      "name": "Hollowborn_paladin_full_2022-10-26",
+      "category": "Grim",
+      "commands": 3418,
+      "file": "Grim/Hollowborn_paladin_full_2022-10-26.gbot"
+    },
+    {
+      "id": "Grim/Isthmian Seashell_Isthmian Fare Q_deadlyseas_TLAPD 2026_P1.gbot",
+      "name": "Isthmian Seashell_Isthmian Fare Q_deadlyseas_TLAPD 2026_P1",
+      "category": "Grim",
+      "commands": 353,
+      "file": "Grim/Isthmian Seashell_Isthmian Fare Q_deadlyseas_TLAPD 2026_P1.gbot"
+    },
+    {
+      "id": "Grim/Kiss_the_Void_vs_Voucher_Item_for_BG_ToN_GoN.gbot",
+      "name": "Kiss_the_Void_vs_Voucher_Item_for_BG_ToN_GoN",
+      "category": "Grim",
+      "commands": 529,
+      "file": "Grim/Kiss_the_Void_vs_Voucher_Item_for_BG_ToN_GoN.gbot"
+    },
+    {
+      "id": "Grim/Lae_ArchFiend_Warlord_Merge_shop_FULL_2022-10-26.gbot",
+      "name": "Lae_ArchFiend_Warlord_Merge_shop_FULL_2022-10-26",
+      "category": "Grim",
+      "commands": 2375,
+      "file": "Grim/Lae_ArchFiend_Warlord_Merge_shop_FULL_2022-10-26.gbot"
+    },
+    {
+      "id": "Grim/Lae_Wedding.gbot",
+      "name": "Lae_Wedding",
+      "category": "Grim",
+      "commands": 268,
+      "file": "Grim/Lae_Wedding.gbot"
+    },
+    {
+      "id": "Grim/Lemon_DominikBD_2025.gbot",
+      "name": "Lemon_DominikBD_2025",
+      "category": "Grim",
+      "commands": 273,
+      "file": "Grim/Lemon_DominikBD_2025.gbot"
+    },
+    {
+      "id": "Grim/Lemon_DominikBD_2025_army.gbot",
+      "name": "Lemon_DominikBD_2025_army",
+      "category": "Grim",
+      "commands": 273,
+      "file": "Grim/Lemon_DominikBD_2025_army.gbot"
+    },
+    {
+      "id": "Grim/Lovely Laurel_Ce N'est Rien!_Heroe's Heart Day 2025.gbot",
+      "name": "Lovely Laurel_Ce N'est Rien!_Heroe's Heart Day 2025",
+      "category": "Grim",
+      "commands": 419,
+      "file": "Grim/Lovely Laurel_Ce N'est Rien!_Heroe's Heart Day 2025.gbot"
+    },
+    {
+      "id": "Grim/Lovely Silk_Waterfall Promenade_Carnaval of LOVE_Seasonal2024.gbot",
+      "name": "Lovely Silk_Waterfall Promenade_Carnaval of LOVE_Seasonal2024",
+      "category": "Grim",
+      "commands": 293,
+      "file": "Grim/Lovely Silk_Waterfall Promenade_Carnaval of LOVE_Seasonal2024.gbot"
+    },
+    {
+      "id": "Grim/Luna Dial_Sires of Darkovia Q_walpurgisnacht_Mogloween2026.gbot",
+      "name": "Luna Dial_Sires of Darkovia Q_walpurgisnacht_Mogloween2026",
+      "category": "Grim",
+      "commands": 305,
+      "file": "Grim/Luna Dial_Sires of Darkovia Q_walpurgisnacht_Mogloween2026.gbot"
+    },
+    {
+      "id": "Grim/Lunar Fragment vs Etokoun Residue_akibany_seasonal_forGv1_yokaihunt.gbot",
+      "name": "Lunar Fragment vs Etokoun Residue_akibany_seasonal_forGv1_yokaihunt",
+      "category": "Grim",
+      "commands": 300,
+      "file": "Grim/Lunar Fragment vs Etokoun Residue_akibany_seasonal_forGv1_yokaihunt.gbot"
+    },
+    {
+      "id": "Grim/Lunate Sigil_badmoon_ShadowslayerK.gbot",
+      "name": "Lunate Sigil_badmoon_ShadowslayerK",
+      "category": "Grim",
+      "commands": 465,
+      "file": "Grim/Lunate Sigil_badmoon_ShadowslayerK.gbot"
+    },
+    {
+      "id": "Grim/Nova Gemstone_Q Silica Spring_forgecitrinitas_DoomTriad 3_P1.gbot",
+      "name": "Nova Gemstone_Q Silica Spring_forgecitrinitas_DoomTriad 3_P1",
+      "category": "Grim",
+      "commands": 305,
+      "file": "Grim/Nova Gemstone_Q Silica Spring_forgecitrinitas_DoomTriad 3_P1.gbot"
+    },
+    {
+      "id": "Grim/Nulgath's Roulette of Misfortune_DrudgentheSalesman_VoucherItem_COMBO.gbot",
+      "name": "Nulgath's Roulette of Misfortune_DrudgentheSalesman_VoucherItem_COMBO",
+      "category": "Grim",
+      "commands": 621,
+      "file": "Grim/Nulgath's Roulette of Misfortune_DrudgentheSalesman_VoucherItem_COMBO.gbot"
+    },
+    {
+      "id": "Grim/NulgathKlunk_Salesman_VoucherItem_Uni13_COMBO_for_F2P.gbot",
+      "name": "NulgathKlunk_Salesman_VoucherItem_Uni13_COMBO_for_F2P",
+      "category": "Grim",
+      "commands": 599,
+      "file": "Grim/NulgathKlunk_Salesman_VoucherItem_Uni13_COMBO_for_F2P.gbot"
+    },
+    {
+      "id": "Grim/Null Contract_NulgathBirthday2025.gbot",
+      "name": "Null Contract_NulgathBirthday2025",
+      "category": "Grim",
+      "commands": 303,
+      "file": "Grim/Null Contract_NulgathBirthday2025.gbot"
+    },
+    {
+      "id": "Grim/NWNO v1_Bounty Hunter Drone_BHD.gbot",
+      "name": "NWNO v1_Bounty Hunter Drone_BHD",
+      "category": "Grim",
+      "commands": 132,
+      "file": "Grim/NWNO v1_Bounty Hunter Drone_BHD.gbot"
+    },
+    {
+      "id": "Grim/NWNO v1_Nulgath Birthday Gift_NBG.gbot",
+      "name": "NWNO v1_Nulgath Birthday Gift_NBG",
+      "category": "Grim",
+      "commands": 133,
+      "file": "Grim/NWNO v1_Nulgath Birthday Gift_NBG.gbot"
+    },
+    {
+      "id": "Grim/Oishii's Autumn Merge_Spirit of Autumn_Harvest Day_Nov2023.gbot",
+      "name": "Oishii's Autumn Merge_Spirit of Autumn_Harvest Day_Nov2023",
+      "category": "Grim",
+      "commands": 241,
+      "file": "Grim/Oishii's Autumn Merge_Spirit of Autumn_Harvest Day_Nov2023.gbot"
+    },
+    {
+      "id": "Grim/Ouroboros Scale_Q_Cocooned Gold_SoD_part2.gbot",
+      "name": "Ouroboros Scale_Q_Cocooned Gold_SoD_part2",
+      "category": "Grim",
+      "commands": 383,
+      "file": "Grim/Ouroboros Scale_Q_Cocooned Gold_SoD_part2.gbot"
+    },
+    {
+      "id": "Grim/Penance_Bot_Best_with_armies_2022-10-26.gbot",
+      "name": "Penance_Bot_Best_with_armies_2022-10-26",
+      "category": "Grim",
+      "commands": 359,
+      "file": "Grim/Penance_Bot_Best_with_armies_2022-10-26.gbot"
+    },
+    {
+      "id": "Grim/Pickle Pullover Set_The Green WeaponSnack_Q_AprilFool 2024.gbot",
+      "name": "Pickle Pullover Set_The Green WeaponSnack_Q_AprilFool 2024",
+      "category": "Grim",
+      "commands": 273,
+      "file": "Grim/Pickle Pullover Set_The Green WeaponSnack_Q_AprilFool 2024.gbot"
+    },
+    {
+      "id": "Grim/Prologue P1_Dragon Yokai_Pirate's Rag_Kabuki Rehearsal_yokaipirate.gbot",
+      "name": "Prologue P1_Dragon Yokai_Pirate's Rag_Kabuki Rehearsal_yokaipirate",
+      "category": "Grim",
+      "commands": 273,
+      "file": "Grim/Prologue P1_Dragon Yokai_Pirate's Rag_Kabuki Rehearsal_yokaipirate.gbot"
+    },
+    {
+      "id": "Grim/Prologue P2_Dragon Yokai_Wuji Steel_Dream of the Mists_yokaitreasure.gbot",
+      "name": "Prologue P2_Dragon Yokai_Wuji Steel_Dream of the Mists_yokaitreasure",
+      "category": "Grim",
+      "commands": 273,
+      "file": "Grim/Prologue P2_Dragon Yokai_Wuji Steel_Dream of the Mists_yokaitreasure.gbot"
+    },
+    {
+      "id": "Grim/Rand's Approval_DageBirthday2023_forGv1_Seasonal.gbot",
+      "name": "Rand's Approval_DageBirthday2023_forGv1_Seasonal",
+      "category": "Grim",
+      "commands": 349,
+      "file": "Grim/Rand's Approval_DageBirthday2023_forGv1_Seasonal.gbot"
+    },
+    {
+      "id": "Grim/RoCT_Part2_castleeblana.gbot",
+      "name": "RoCT_Part2_castleeblana",
+      "category": "Grim",
+      "commands": 305,
+      "file": "Grim/RoCT_Part2_castleeblana.gbot"
+    },
+    {
+      "id": "Grim/RoCT_Part3_loughshine.gbot",
+      "name": "RoCT_Part3_loughshine",
+      "category": "Grim",
+      "commands": 402,
+      "file": "Grim/RoCT_Part3_loughshine.gbot"
+    },
+    {
+      "id": "Grim/RoCT_Part4_naoisegrave.gbot",
+      "name": "RoCT_Part4_naoisegrave",
+      "category": "Grim",
+      "commands": 304,
+      "file": "Grim/RoCT_Part4_naoisegrave.gbot"
+    },
+    {
+      "id": "Grim/RoCT_Part5_liatarahill.gbot",
+      "name": "RoCT_Part5_liatarahill",
+      "category": "Grim",
+      "commands": 337,
+      "file": "Grim/RoCT_Part5_liatarahill.gbot"
+    },
+    {
+      "id": "Grim/RoCT_Part6_castlegaheris.gbot",
+      "name": "RoCT_Part6_castlegaheris",
+      "category": "Grim",
+      "commands": 449,
+      "file": "Grim/RoCT_Part6_castlegaheris.gbot"
+    },
+    {
+      "id": "Grim/Rune of Doom_DageBirthday2023_forGv1.gbot",
+      "name": "Rune of Doom_DageBirthday2023_forGv1",
+      "category": "Grim",
+      "commands": 344,
+      "file": "Grim/Rune of Doom_DageBirthday2023_forGv1.gbot"
+    },
+    {
+      "id": "Grim/Rune of Radiance_DageBirthday2023_forGv1.gbot",
+      "name": "Rune of Radiance_DageBirthday2023_forGv1",
+      "category": "Grim",
+      "commands": 269,
+      "file": "Grim/Rune of Radiance_DageBirthday2023_forGv1.gbot"
+    },
+    {
+      "id": "Grim/Samba_Harvest_Merge_v1-SS11.gbot",
+      "name": "Samba_Harvest_Merge_v1-SS11",
+      "category": "Grim",
+      "commands": 493,
+      "file": "Grim/Samba_Harvest_Merge_v1-SS11.gbot"
+    },
+    {
+      "id": "Grim/Scroll_of_Enrage_MAX_STACK_2022-10-26.gbot",
+      "name": "Scroll_of_Enrage_MAX_STACK_2022-10-26",
+      "category": "Grim",
+      "commands": 100,
+      "file": "Grim/Scroll_of_Enrage_MAX_STACK_2022-10-26.gbot"
+    },
+    {
+      "id": "Grim/Shadow Extract_NulgathBirthday2023_forGv1.gbot",
+      "name": "Shadow Extract_NulgathBirthday2023_forGv1",
+      "category": "Grim",
+      "commands": 268,
+      "file": "Grim/Shadow Extract_NulgathBirthday2023_forGv1.gbot"
+    },
+    {
+      "id": "Grim/Sobekemsaph Hieroglyph and Scale_Djeba Quests_crocriver_Crulon Bday.gbot",
+      "name": "Sobekemsaph Hieroglyph and Scale_Djeba Quests_crocriver_Crulon Bday",
+      "category": "Grim",
+      "commands": 355,
+      "file": "Grim/Sobekemsaph Hieroglyph and Scale_Djeba Quests_crocriver_Crulon Bday.gbot"
+    },
+    {
+      "id": "Grim/SoW_Finale_Full_part1-6_mergeShop.gbot",
+      "name": "SoW_Finale_Full_part1-6_mergeShop",
+      "category": "Grim",
+      "commands": 1043,
+      "file": "Grim/SoW_Finale_Full_part1-6_mergeShop.gbot"
+    },
+    {
+      "id": "Grim/SoW_Finale_part1_Willpower_for_v1_ruinedcrown.gbot",
+      "name": "SoW_Finale_part1_Willpower_for_v1_ruinedcrown",
+      "category": "Grim",
+      "commands": 426,
+      "file": "Grim/SoW_Finale_part1_Willpower_for_v1_ruinedcrown.gbot"
+    },
+    {
+      "id": "Grim/SoW_Finale_part2_Garish Remnant_for_v1_timekeepmap.gbot",
+      "name": "SoW_Finale_part2_Garish Remnant_for_v1_timekeepmap",
+      "category": "Grim",
+      "commands": 259,
+      "file": "Grim/SoW_Finale_part2_Garish Remnant_for_v1_timekeepmap.gbot"
+    },
+    {
+      "id": "Grim/SoW_Finale_part3-5_mergeShop_for_v1.gbot",
+      "name": "SoW_Finale_part3-5_mergeShop_for_v1",
+      "category": "Grim",
+      "commands": 486,
+      "file": "Grim/SoW_Finale_part3-5_mergeShop_for_v1.gbot"
+    },
+    {
+      "id": "Grim/SoW_Finale_part6_Elemental Core_for_v1_manacradle.gbot",
+      "name": "SoW_Finale_part6_Elemental Core_for_v1_manacradle",
+      "category": "Grim",
+      "commands": 346,
+      "file": "Grim/SoW_Finale_part6_Elemental Core_for_v1_manacradle.gbot"
+    },
+    {
+      "id": "Grim/Supplies_ReturnPolicy_Salesman_for_Crag_Swindle_OBoN_MEGABOT2026.gbot",
+      "name": "Supplies_ReturnPolicy_Salesman_for_Crag_Swindle_OBoN_MEGABOT2026",
+      "category": "Grim",
+      "commands": 1231,
+      "file": "Grim/Supplies_ReturnPolicy_Salesman_for_Crag_Swindle_OBoN_MEGABOT2026.gbot"
+    },
+    {
+      "id": "Grim/Supplies_ReturnPolicy_Salesman_for_F2P_MEGABOT2024.gbot",
+      "name": "Supplies_ReturnPolicy_Salesman_for_F2P_MEGABOT2024",
+      "category": "Grim",
+      "commands": 1023,
+      "file": "Grim/Supplies_ReturnPolicy_Salesman_for_F2P_MEGABOT2024.gbot"
+    },
+    {
+      "id": "Grim/Suzaku's Stardust_Garnet Fireworks Q_vermillioncliffs.gbot",
+      "name": "Suzaku's Stardust_Garnet Fireworks Q_vermillioncliffs",
+      "category": "Grim",
+      "commands": 285,
+      "file": "Grim/Suzaku's Stardust_Garnet Fireworks Q_vermillioncliffs.gbot"
+    },
+    {
+      "id": "Grim/Sword and Scroll Badge_Studying the Mage_Q_classhall.gbot",
+      "name": "Sword and Scroll Badge_Studying the Mage_Q_classhall",
+      "category": "Grim",
+      "commands": 249,
+      "file": "Grim/Sword and Scroll Badge_Studying the Mage_Q_classhall.gbot"
+    },
+    {
+      "id": "Grim/Treats_Town_Ghastly_Gummy_Mogloween2022_v1.1.gbot",
+      "name": "Treats_Town_Ghastly_Gummy_Mogloween2022_v1.1",
+      "category": "Grim",
+      "commands": 319,
+      "file": "Grim/Treats_Town_Ghastly_Gummy_Mogloween2022_v1.1.gbot"
+    },
+    {
+      "id": "Grim/Turkey_Alternative_Turkey_Lag_Gv1_Seasonal.gbot",
+      "name": "Turkey_Alternative_Turkey_Lag_Gv1_Seasonal",
+      "category": "Grim",
+      "commands": 268,
+      "file": "Grim/Turkey_Alternative_Turkey_Lag_Gv1_Seasonal.gbot"
+    },
+    {
+      "id": "Grim/Underworld Drachma_Q_Wolf Cub's Footprints_Dage2024.gbot",
+      "name": "Underworld Drachma_Q_Wolf Cub's Footprints_Dage2024",
+      "category": "Grim",
+      "commands": 268,
+      "file": "Grim/Underworld Drachma_Q_Wolf Cub's Footprints_Dage2024.gbot"
+    },
+    {
+      "id": "Grim/Va[]tr[][]h Bones_Fairy Ring Q_cryptfeast_Harvest Fest 2026_P2.gbot",
+      "name": "Va[]tr[][]h Bones_Fairy Ring Q_cryptfeast_Harvest Fest 2026_P2",
+      "category": "Grim",
+      "commands": 304,
+      "file": "Grim/Va[]tr[][]h Bones_Fairy Ring Q_cryptfeast_Harvest Fest 2026_P2.gbot"
+    },
+    {
+      "id": "Grim/Void Remnant_Q_Uprooted Veins_voidchasm_NulgathBirthday2024.gbot",
+      "name": "Void Remnant_Q_Uprooted Veins_voidchasm_NulgathBirthday2024",
+      "category": "Grim",
+      "commands": 268,
+      "file": "Grim/Void Remnant_Q_Uprooted Veins_voidchasm_NulgathBirthday2024.gbot"
+    },
+    {
+      "id": "Grim/WarForge Coal_The Third Sign Q_legiontournament_Dage Birthday 2026_P1.gbot",
+      "name": "WarForge Coal_The Third Sign Q_legiontournament_Dage Birthday 2026_P1",
+      "category": "Grim",
+      "commands": 355,
+      "file": "Grim/WarForge Coal_The Third Sign Q_legiontournament_Dage Birthday 2026_P1.gbot"
+    },
+    {
+      "id": "Grim/Whistler Bullion_Lost the Bookmark_frostvalgala_Frostval2025_part1.gbot",
+      "name": "Whistler Bullion_Lost the Bookmark_frostvalgala_Frostval2025_part1",
+      "category": "Grim",
+      "commands": 426,
+      "file": "Grim/Whistler Bullion_Lost the Bookmark_frostvalgala_Frostval2025_part1.gbot"
+    },
+    {
+      "id": "Grim/Yang's Favor_BattleMaster Tharr set_for_Gv1.gbot",
+      "name": "Yang's Favor_BattleMaster Tharr set_for_Gv1",
+      "category": "Grim",
+      "commands": 264,
+      "file": "Grim/Yang's Favor_BattleMaster Tharr set_for_Gv1.gbot"
+    },
+    {
+      "id": "Grim/Zenobias Moglinberry Juice_Fri13th_blackmaze_Gv1.gbot",
+      "name": "Zenobias Moglinberry Juice_Fri13th_blackmaze_Gv1",
+      "category": "Grim",
+      "commands": 268,
+      "file": "Grim/Zenobias Moglinberry Juice_Fri13th_blackmaze_Gv1.gbot"
+    },
+    {
+      "id": "Hollowborn/Hollow Soul.gbot",
+      "name": "Hollow Soul",
+      "category": "Hollowborn",
+      "commands": 305,
+      "file": "Hollowborn/Hollow Soul.gbot"
+    },
+    {
+      "id": "Hollowborn/Hollowborn Saga_Part 1.gbot",
+      "name": "Hollowborn Saga_Part 1",
+      "category": "Hollowborn",
+      "commands": 405,
+      "file": "Hollowborn/Hollowborn Saga_Part 1.gbot"
+    },
+    {
+      "id": "Hollowborn/Hollowborn Saga_Part 3.gbot",
+      "name": "Hollowborn Saga_Part 3",
+      "category": "Hollowborn",
+      "commands": 368,
+      "file": "Hollowborn/Hollowborn Saga_Part 3.gbot"
+    },
+    {
+      "id": "Hollowborn/Hollowborn Saga_Part 3.1.gbot",
+      "name": "Hollowborn Saga_Part 3.1",
+      "category": "Hollowborn",
+      "commands": 374,
+      "file": "Hollowborn/Hollowborn Saga_Part 3.1.gbot"
+    },
+    {
+      "id": "Hollowborn/Hollowborn Saga_Part 3.5.gbot",
+      "name": "Hollowborn Saga_Part 3.5",
+      "category": "Hollowborn",
+      "commands": 402,
+      "file": "Hollowborn/Hollowborn Saga_Part 3.5.gbot"
+    },
+    {
+      "id": "Hollowborn/Hollowborn Vindicator class.gbot",
+      "name": "Hollowborn Vindicator class",
+      "category": "Hollowborn",
+      "commands": 720,
+      "file": "Hollowborn/Hollowborn Vindicator class.gbot"
+    },
+    {
+      "id": "Hollowborn/Hollowborn_DoomKnight_Part1_Dark_Fragment_Lae_Hardcore_Contract_2022-10-26.gbot",
+      "name": "Hollowborn_DoomKnight_Part1_Dark_Fragment_Lae_Hardcore_Contract_2022-10-26",
+      "category": "Hollowborn",
+      "commands": 436,
+      "file": "Hollowborn/Hollowborn_DoomKnight_Part1_Dark_Fragment_Lae_Hardcore_Contract_2022-10-26.gbot"
+    },
+    {
+      "id": "Hollowborn/Hollowborn_DoomKnight_Part2_Doom_Fragment_Full_Options_2022-10-26.gbot",
+      "name": "Hollowborn_DoomKnight_Part2_Doom_Fragment_Full_Options_2022-10-26",
+      "category": "Hollowborn",
+      "commands": 202,
+      "file": "Hollowborn/Hollowborn_DoomKnight_Part2_Doom_Fragment_Full_Options_2022-10-26.gbot"
+    },
+    {
+      "id": "Hollowborn/Hollowborn_DoomKnight_Part3_and_4_FULL_PRO_2022-10-26.gbot",
+      "name": "Hollowborn_DoomKnight_Part3_and_4_FULL_PRO_2022-10-26",
+      "category": "Hollowborn",
+      "commands": 3468,
+      "file": "Hollowborn/Hollowborn_DoomKnight_Part3_and_4_FULL_PRO_2022-10-26.gbot"
+    },
+    {
+      "id": "Hollowborn/Hollowborn_paladin_full_2022-10-26.gbot",
+      "name": "Hollowborn_paladin_full_2022-10-26",
+      "category": "Hollowborn",
+      "commands": 3418,
+      "file": "Hollowborn/Hollowborn_paladin_full_2022-10-26.gbot"
+    },
+    {
+      "id": "Hollowborn/Lae_Wedding.gbot",
+      "name": "Lae_Wedding",
+      "category": "Hollowborn",
+      "commands": 268,
+      "file": "Hollowborn/Lae_Wedding.gbot"
+    },
+    {
+      "id": "Lovely Laurel/Acromegalia Seed_Q_Prey for the Weak_eldritchbattletown_Mogloween2025.gbot",
+      "name": "Acromegalia Seed_Q_Prey for the Weak_eldritchbattletown_Mogloween2025",
+      "category": "Lovely Laurel",
+      "commands": 306,
+      "file": "Lovely Laurel/Acromegalia Seed_Q_Prey for the Weak_eldritchbattletown_Mogloween2025.gbot"
+    },
+    {
+      "id": "Lovely Laurel/Bido_Birthday_akiba_Seasonal.gbot",
+      "name": "Bido_Birthday_akiba_Seasonal",
+      "category": "Lovely Laurel",
+      "commands": 424,
+      "file": "Lovely Laurel/Bido_Birthday_akiba_Seasonal.gbot"
+    },
+    {
+      "id": "Lovely Laurel/Bloodstained Doubloon_ Q Cold Water for Red Stains_TLAPD 2025.gbot",
+      "name": "Bloodstained Doubloon_ Q Cold Water for Red Stains_TLAPD 2025",
+      "category": "Lovely Laurel",
+      "commands": 379,
+      "file": "Lovely Laurel/Bloodstained Doubloon_ Q Cold Water for Red Stains_TLAPD 2025.gbot"
+    },
+    {
+      "id": "Lovely Laurel/Broken RAM Stick_Close the Loop Q_ebilcorpib_Black Friday 2026.gbot",
+      "name": "Broken RAM Stick_Close the Loop Q_ebilcorpib_Black Friday 2026",
+      "category": "Lovely Laurel",
+      "commands": 254,
+      "file": "Lovely Laurel/Broken RAM Stick_Close the Loop Q_ebilcorpib_Black Friday 2026.gbot"
+    },
+    {
+      "id": "Lovely Laurel/Bubble Quests_candyshop_Mogloween.gbot",
+      "name": "Bubble Quests_candyshop_Mogloween",
+      "category": "Lovely Laurel",
+      "commands": 415,
+      "file": "Lovely Laurel/Bubble Quests_candyshop_Mogloween.gbot"
+    },
+    {
+      "id": "Lovely Laurel/Golden Leaves_moglinfeast_Harvest Day 2025.gbot",
+      "name": "Golden Leaves_moglinfeast_Harvest Day 2025",
+      "category": "Lovely Laurel",
+      "commands": 303,
+      "file": "Lovely Laurel/Golden Leaves_moglinfeast_Harvest Day 2025.gbot"
+    },
+    {
+      "id": "Lovely Laurel/Hans' Chore Voucher_United Unseelie Q_charityfeast_Harvest Fest 2026_P1.gbot",
+      "name": "Hans' Chore Voucher_United Unseelie Q_charityfeast_Harvest Fest 2026_P1",
+      "category": "Lovely Laurel",
+      "commands": 286,
+      "file": "Lovely Laurel/Hans' Chore Voucher_United Unseelie Q_charityfeast_Harvest Fest 2026_P1.gbot"
+    },
+    {
+      "id": "Lovely Laurel/Heart of Steel_Q_Return to Sender_heartsdaygrave_Hero Heart Day 2026.gbot",
+      "name": "Heart of Steel_Q_Return to Sender_heartsdaygrave_Hero Heart Day 2026",
+      "category": "Lovely Laurel",
+      "commands": 361,
+      "file": "Lovely Laurel/Heart of Steel_Q_Return to Sender_heartsdaygrave_Hero Heart Day 2026.gbot"
+    },
+    {
+      "id": "Lovely Laurel/Isthmian Seashell_Isthmian Fare Q_deadlyseas_TLAPD 2026_P1.gbot",
+      "name": "Isthmian Seashell_Isthmian Fare Q_deadlyseas_TLAPD 2026_P1",
+      "category": "Lovely Laurel",
+      "commands": 353,
+      "file": "Lovely Laurel/Isthmian Seashell_Isthmian Fare Q_deadlyseas_TLAPD 2026_P1.gbot"
+    },
+    {
+      "id": "Lovely Laurel/Lovely Laurel_Ce N'est Rien!_Heroe's Heart Day 2025.gbot",
+      "name": "Lovely Laurel_Ce N'est Rien!_Heroe's Heart Day 2025",
+      "category": "Lovely Laurel",
+      "commands": 419,
+      "file": "Lovely Laurel/Lovely Laurel_Ce N'est Rien!_Heroe's Heart Day 2025.gbot"
+    },
+    {
+      "id": "Lovely Laurel/Luna Dial_Sires of Darkovia Q_walpurgisnacht_Mogloween2026.gbot",
+      "name": "Luna Dial_Sires of Darkovia Q_walpurgisnacht_Mogloween2026",
+      "category": "Lovely Laurel",
+      "commands": 305,
+      "file": "Lovely Laurel/Luna Dial_Sires of Darkovia Q_walpurgisnacht_Mogloween2026.gbot"
+    },
+    {
+      "id": "Lovely Laurel/Suzaku's Stardust_Garnet Fireworks Q_vermillioncliffs.gbot",
+      "name": "Suzaku's Stardust_Garnet Fireworks Q_vermillioncliffs",
+      "category": "Lovely Laurel",
+      "commands": 285,
+      "file": "Lovely Laurel/Suzaku's Stardust_Garnet Fireworks Q_vermillioncliffs.gbot"
+    },
+    {
+      "id": "Lovely Laurel/Va[]tr[][]h Bones_Fairy Ring Q_cryptfeast_Harvest Fest 2026_P2.gbot",
+      "name": "Va[]tr[][]h Bones_Fairy Ring Q_cryptfeast_Harvest Fest 2026_P2",
+      "category": "Lovely Laurel",
+      "commands": 304,
+      "file": "Lovely Laurel/Va[]tr[][]h Bones_Fairy Ring Q_cryptfeast_Harvest Fest 2026_P2.gbot"
+    },
+    {
+      "id": "Lovely Laurel/WarForge Coal_The Third Sign Q_legiontournament_Dage Birthday 2026_P1.gbot",
+      "name": "WarForge Coal_The Third Sign Q_legiontournament_Dage Birthday 2026_P1",
+      "category": "Lovely Laurel",
+      "commands": 355,
+      "file": "Lovely Laurel/WarForge Coal_The Third Sign Q_legiontournament_Dage Birthday 2026_P1.gbot"
+    },
+    {
+      "id": "Lovely Laurel/Whistler Bullion_Lost the Bookmark_frostvalgala_Frostval2025_part1.gbot",
+      "name": "Whistler Bullion_Lost the Bookmark_frostvalgala_Frostval2025_part1",
+      "category": "Lovely Laurel",
+      "commands": 426,
+      "file": "Lovely Laurel/Whistler Bullion_Lost the Bookmark_frostvalgala_Frostval2025_part1.gbot"
+    }
+  ]
+}

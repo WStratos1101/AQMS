@@ -1,0 +1,21 @@
+# macOS & OS artifacts
+.DS_Store
+._*
+
+# Local reference inputs (never commit)
+*.apk
+MVS-2.5.0/
+Gbot/
+
+# Build outputs & caches
+out/
+rust-core/target/
+transpiler/RoslynTranspiler/bin/
+transpiler/RoslynTranspiler/obj/
+transpiler/RoslynTranspiler/.local/
+**/xcuserdata/
+*.xcscmblueprint
+*.xccheckout
+__pycache__/
+*.pyc
+*.log

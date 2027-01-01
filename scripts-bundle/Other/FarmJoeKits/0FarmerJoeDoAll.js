@@ -1,0 +1,178 @@
+﻿// Transpiled by AQMS Roslyn AST Transpiler from Other/FarmJoeKits/0FarmerJoeDoAll.cs
+if (typeof Include === "function") Include("CoreAdvanced.js");
+if (typeof Include === "function") Include("CoreDailies.js");
+if (typeof Include === "function") Include("CoreFarms.js");
+if (typeof Include === "function") Include("CoreStory.js");
+if (typeof Include === "function") Include("Dailies/0AllDailies.js");
+if (typeof Include === "function") Include("Dailies/LordOfOrder.js");
+if (typeof Include === "function") Include("Enhancement/InventoryEnhancer.js");
+if (typeof Include === "function") Include("Good/ArchPaladin.js");
+if (typeof Include === "function") Include("Good/BLoD/CoreBLOD.js");
+if (typeof Include === "function") Include("Good/GearOfAwe/CapeOfAwe.js");
+if (typeof Include === "function") Include("Good/GearOfAwe/CoreAwe.js");
+if (typeof Include === "function") Include("Good/Paladin.js");
+if (typeof Include === "function") Include("Hollowborn/MergeShops/ShadowrealmMerge.js");
+if (typeof Include === "function") Include("Dailies/MineCrafting.js");
+if (typeof Include === "function") Include("Enhancement/UnlockForgeEnhancements.js");
+if (typeof Include === "function") Include("Nation/AFDL/EnoughDOOMforanArchfiend.js");
+if (typeof Include === "function") Include("Nation/AssistingCragAndBamboozle[Mem].js");
+if (typeof Include === "function") Include("Nation/CoreNation.js");
+if (typeof Include === "function") Include("Nation/VHL/CoreVHL.js");
+if (typeof Include === "function") Include("Other/Classes/DragonShinobi.js");
+if (typeof Include === "function") Include("Other/Classes/REP-based/EternalInversionist.js");
+if (typeof Include === "function") Include("Other/Classes/REP-based/GlacialBerserker.js");
+if (typeof Include === "function") Include("Other/Classes/REP-based/Shaman.js");
+if (typeof Include === "function") Include("Other/Classes/REP-based/StoneCrusher.js");
+if (typeof Include === "function") Include("Other/Classes/ScarletSorceress.js");
+if (typeof Include === "function") Include("Other/Classes/BloodSorceress.js");
+if (typeof Include === "function") Include("Other/FreeBoosts/FreeBoostsQuest(10mns)[Rng].js");
+if (typeof Include === "function") Include("Other/Weapons/BurningBladeOfAbezeth.js");
+if (typeof Include === "function") Include("Other/Weapons/BurningBlade.js");
+if (typeof Include === "function") Include("Other/Weapons/DualChainSawKatanas.js");
+if (typeof Include === "function") Include("Other/Weapons/EnchantedVictoryBladeWeapons.js");
+if (typeof Include === "function") Include("Story/BattleUnder.js");
+if (typeof Include === "function") Include("Story/DragonFableOrigins.js");
+if (typeof Include === "function") Include("Story/Glacera.js");
+if (typeof Include === "function") Include("Story/LordsofChaos/Core13LoC.js");
+if (typeof Include === "function") Include("Story/Nation/CitadelRuins.js");
+if (typeof Include === "function") Include("Story/QueenofMonsters/Extra/BrightOak.js");
+if (typeof Include === "function") Include("Story/ThroneofDarkness/CoreToD.js");
+if (typeof Include === "function") Include("Story/Tutorial.js");
+if (typeof Include === "function") Include("Story/XansLair.js");
+if (typeof Include === "function") Include("Story/Lair.js");
+if (typeof Include === "function") Include("Story/Yokai.js");
+if (typeof Include === "function") Include("Other/FarmJoeKits/CoreFarmerJoe.js");
+if (typeof Include === "function") Include("Tools/BankAllItems.js");
+if (typeof Include === "function") Include("Story/Friendship.js");
+if (typeof Include === "function") Include("Other/Classes/REP-based/MasterRanger.js");
+if (typeof Include === "function") Include("Evil/SDKA/CoreSDKA.js");
+if (typeof Include === "function") Include("Legion/SwordMaster.js");
+if (typeof Include === "function") Include("Legion/YamiNoRonin/CoreYnR.js");
+if (typeof Include === "function") Include("Legion/CoreLegion.js");
+if (typeof Include === "function") Include("Story/ShadowsOfWar/CoreSoW.js");
+if (typeof Include === "function") Include("Other/MergeShops/SynderesMerge.js");
+if (typeof Include === "function") Include("Other/Classes/REP-based/DarkbloodStormKing.js");
+if (typeof Include === "function") Include("Nation/Various/ArchfiendDeathLord.js");
+if (typeof Include === "function") Include("Story/Nation/Originul.js");
+if (typeof Include === "function") Include("Story/Nation/Fiendshard.js");
+if (typeof Include === "function") Include("Nation/AFDL/WillpowerExtraction.js");
+if (typeof Include === "function") Include("Darkon/CoreDarkon.js");
+if (typeof Include === "function") Include("Other/Weapons/GoldenBladeOfFate.js");
+if (typeof Include === "function") Include("Other/Weapons/PinkBladeofDestruction.js");
+if (typeof Include === "function") Include("Story/Doomwood/CoreDoomwood.js");
+if (typeof Include === "function") Include("Story/QueenofMonsters/CoreQoM.js");
+if (typeof Include === "function") Include("Story/7DeadlyDragons/Core7DD.js");
+if (typeof Include === "function") Include("Other/MysteriousEgg.js");
+if (typeof Include === "function") Include("Story/Summer2015AdventureMap/CoreSummer.js");
+if (typeof Include === "function") Include("Story/Borgars.js");
+if (typeof Include === "function") Include("Story/ElegyofMadness(Darkon)/CoreAstravia.js");
+if (typeof Include === "function") Include("Other/Classes/DragonOfTime.js");
+if (typeof Include === "function") Include("Story/AgeofRuin/CoreAOR.js");
+if (typeof Include === "function") Include("Other/MergeShops/YulgarsUndineMerge.js");
+if (typeof Include === "function") Include("Hollowborn/MergeShops/DawnFortressMerge.js");
+if (typeof Include === "function") Include("Story/Hollowborn/CoreHollowbornStory.js");
+if (typeof Include === "function") Include("Other/MergeShops/CelestialChampMerge.js");
+if (typeof Include === "function") Include("Story/QueenofMonsters/Extra/CelestialArena.js");
+if (typeof Include === "function") Include("Other/Classes/Daily-Classes/BlazeBinder.js");
+if (typeof Include === "function") Include("Nation/Various/Archfiend.js");
+if (typeof Include === "function") Include("Evil/NSoD/CoreNSOD.js");
+if (typeof Include === "function") Include("Other/Classes/Necromancer.js");
+if (typeof Include === "function") Include("Dailies/Cryomancer.js");
+if (typeof Include === "function") Include("ShadowsOfWar/CoreSoWMats.js");
+if (typeof Include === "function") Include("Story/SepulchureSaga/CoreSepulchure.js");
+if (typeof Include === "function") Include("Other/Armor/FireChampionsArmor.js");
+if (typeof Include === "function") Include("Chaos/EternalDrakathSet.js");
+if (typeof Include === "function") Include("Evil/SepulchuresOriginalHelm.js");
+if (typeof Include === "function") Include("Darkon/Various/PrinceDarkonsPoleaxePreReqs.js");
+if (typeof Include === "function") Include("Legion/HeadOfTheLegionBeast.js");
+if (typeof Include === "function") Include("Good/GearOfAwe/Awescended.js");
+if (typeof Include === "function") Include("Nation/AFDL/NulgathDemandsWork.js");
+if (typeof Include === "function") Include("Story/ThirdSpell.js");
+if (typeof Include === "function") Include("Story/Legion/SevenCircles(War).js");
+if (typeof Include === "function") Include("Nation/Various/PrimeFiendShard.js");
+if (typeof Include === "function") Include("Other/Armor/MalgorsArmorSet.js");
+if (typeof Include === "function") Include("Good/GearOfAwe/ArmorOfAwe.js");
+if (typeof Include === "function") Include("Story/StarSinc.js");
+if (typeof Include === "function") Include("Nation/Various/VoidPaladin.js");
+if (typeof Include === "function") Include("Good/GearOfAwe/HelmOfAwe.js");
+if (typeof Include === "function") Include("Seasonal/StaffBirthdays/Nulgath/TempleDelveMerge.js");
+if (typeof Include === "function") Include("Story/Nation/VoidRefuge.js");
+if (typeof Include === "function") Include("Nation/MergeShops/VoidRefugeMerge.js");
+if (typeof Include === "function") Include("Seasonal/StaffBirthdays/Nulgath/TempleDelve.js");
+if (typeof Include === "function") Include("Seasonal/StaffBirthdays/Nulgath/TempleSiege.js");
+if (typeof Include === "function") Include("Nation/Various/TheLeeryContract[Member].js");
+if (typeof Include === "function") Include("Nation/Various/JuggernautItems.js");
+if (typeof Include === "function") Include("Nation/MergeShops/NulgathDiamondMerge.js");
+if (typeof Include === "function") Include("Nation/Various/DragonBlade[mem].js");
+if (typeof Include === "function") Include("Nation/Various/TarosManslayer.js");
+if (typeof Include === "function") Include("Nation/Various/PurifiedClaymoreOfDestiny.js");
+if (typeof Include === "function") Include("Nation/Various/VoidSpartan.js");
+if (typeof Include === "function") Include("Nation/Various/SwirlingTheAbyss.js");
+if (typeof Include === "function") Include("Hollowborn/TradingandStuff(single).js");
+if (typeof Include === "function") Include("Nation/EmpoweringItems.js");
+if (typeof Include === "function") Include("Other/Weapons/VoidAvengerScythe.js");
+if (typeof Include === "function") Include("Nation/Various/GoldenHanzoVoid.js");
+if (typeof Include === "function") Include("Nation/MergeShops/DilligasMerge.js");
+if (typeof Include === "function") Include("Nation/MergeShops/DirtlickersMerge.js");
+if (typeof Include === "function") Include("Other/Weapons/WrathofNulgath.js");
+if (typeof Include === "function") Include("Nation/MergeShops/VoidChasmMerge.js");
+if (typeof Include === "function") Include("Story/Nation/VoidChasm.js");
+if (typeof Include === "function") Include("Nation/MergeShops/NationMerge.js");
+if (typeof Include === "function") Include("Nation/NationLoyaltyRewarded.js");
+if (typeof Include === "function") Include("Story/Legion/DarkWarLegionandNation.js");
+if (typeof Include === "function") Include("Hollowborn/CoreHollowborn.js");
+if (typeof Include === "function") Include("Other/Classes/DragonslayerGeneral.js");
+if (typeof Include === "function") Include("ShadowsOfWar/MergeShops/DeadLinesMerge.js");
+if (typeof Include === "function") Include("Other/WarFuryEmblem.js");
+if (typeof Include === "function") Include("ShadowsOfWar/MergeShops/ShadowflameFinaleMerge.js");
+if (typeof Include === "function") Include("ShadowsOfWar/MergeShops/TimekeepMerge.js");
+if (typeof Include === "function") Include("Chaos/DrakathsArmor.js");
+if (typeof Include === "function") Include("ShadowsOfWar/MergeShops/StreamwarMerge.js");
+if (typeof Include === "function") Include("ShadowsOfWar/MergeShops/WorldsCoreMerge.js");
+if (typeof Include === "function") Include("ShadowsOfWar/MergeShops/ManaCradleMerge.js");
+if (typeof Include === "function") Include("Other/ShadowDragonDefender.js");
+if (typeof Include === "function") Include("Other/Weapons/ShadowReaperOfDoom.js");
+if (typeof Include === "function") Include("Story/J6Saga.js");
+if (typeof Include === "function") Include("Evil/ADK.js");
+if (typeof Include === "function") Include("Good/SilverExaltedPaladin.js");
+if (typeof Include === "function") Include("Story/7DeadlyDragons/Extra/HatchTheEgg.js");
+if (typeof Include === "function") Include("Story/Nation/Bamboozle.js");
+if (typeof Include === "function") Include("Story/DjinnGate.js");
+if (typeof Include === "function") Include("Other/Weapons/FortitudeAndHubris.js");
+if (typeof Include === "function") Include("Other/Weapons/ExaltedApotheosisPreReqs.js");
+if (typeof Include === "function") Include("Story/Mazumi.js");
+if (typeof Include === "function") Include("Other/Classes/Dragonslayer.js");
+if (typeof Include === "function") Include("Other/Classes/FrostSpiritReaver.js");
+if (typeof Include === "function") Include("Seasonal/Frostvale/NorthlandsMonk.js");
+if (typeof Include === "function") Include("Story/Lynaria/CoreLynaria.js");
+if (typeof Include === "function") Include("Other/MergeShops/BocklinGroveMerge.js");
+if (typeof Include === "function") Include("Other/MergeShops/BocklinTreasuryMerge.js");
+if (typeof Include === "function") Include("Other/MergeShops/BocklinArmoryMerge.js");
+if (typeof Include === "function") Include("Other/Classes/KingsEcho.js");
+
+var FarmerJoeKit0DoAll = globalThis.FarmerJoeKit0DoAll = class FarmerJoeKit0DoAll {
+  constructor() {
+    this.OptionsStorage = this.CFJ.OptionsStorage;
+    this.Options = this.CFJ.Options;
+    this.DontPreconfigure = true;
+    this.Bot = Bot;
+    this.Core = Core;
+  }
+  get CFJ() { return __singleton("CoreFarmerJoe"); }
+  set CFJ(_v) {}
+  get BAI() { return __singleton("BankAllItems"); }
+  set BAI(_v) {}
+  ScriptMain(Bot) {
+    Core.SetOptions();
+    this.FJDoAll();
+    Core.SetOptions(false);
+  }
+  FJDoAll() {
+    this.CFJ.DoAll();
+  }
+};
+
+if (typeof __AQMS_INCLUDED__ === "undefined" || !__AQMS_INCLUDED__) {
+  const __inst = new FarmerJoeKit0DoAll();
+  if (typeof __inst.ScriptMain === "function") __inst.ScriptMain(Bot);
+}

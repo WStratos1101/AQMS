@@ -1,0 +1,97 @@
+name: AQMS
+options:
+  bundleIdPrefix: com.wstratos
+  deploymentTarget:
+    iOS: "16.0"
+settings:
+  base:
+    PRODUCT_NAME: AQMS
+    PRODUCT_BUNDLE_IDENTIFIER: com.wstratos.aqms
+    SWIFT_VERSION: "5.9"
+    SWIFT_OBJC_BRIDGING_HEADER: AQMS-Bridging-Header.h
+    HEADER_SEARCH_PATHS:
+      - $(SRCROOT)/../rust-core/include
+    LIBRARY_SEARCH_PATHS:
+      - $(SRCROOT)/../rust-core/target/aarch64-apple-ios/release
+    OTHER_LDFLAGS:
+      - -laqms_player
+      - -framework Metal
+      - -framework QuartzCore
+      - -framework UIKit
+      - -framework Foundation
+      - -framework JavaScriptCore
+      - -framework Network
+      - -framework Security
+      - -framework SystemConfiguration
+      - -framework CoreGraphics
+      - -framework CoreFoundation
+      - -framework IOKit
+      - -lc++
+      - -lz
+      - -lresolv
+targets:
+  AQMS:
+    type: application
+    platform: iOS
+    deploymentTarget: "16.0"
+    sources:
+      - path: .
+        excludes:
+          - project.yml
+          - AQMS.xcodeproj
+      - path: ../skadi-ios
+        excludes:
+          - COPYRIGHT-SKADI.md
+      - path: ../Assets/skua.swf
+        buildPhase: resources
+      - path: ../Assets/Icons/AppIcon60x60@2x.png
+        buildPhase: resources
+      - path: ../Assets/Icons/AppIcon60x60@3x.png
+        buildPhase: resources
+      - path: ../Assets/Icons/AppIcon76x76@2x~ipad.png
+        buildPhase: resources
+      - path: ../Assets/Icons/AppIcon83.5x83.5@2x~ipad.png
+        buildPhase: resources
+      - path: ../scripts-bundle
+        type: folder
+        buildPhase: resources
+      - path: ../gbots-bundle
+        type: folder
+        buildPhase: resources
+    info:
+      path: Info.plist
+      properties:
+        CFBundleDisplayName: AQMS
+        CFBundleShortVersionString: "1.0.0"
+        CFBundleVersion: "1"
+        CFBundleIcons:
+          CFBundlePrimaryIcon:
+            CFBundleIconFiles:
+              - AppIcon60x60
+        CFBundleIcons~ipad:
+          CFBundlePrimaryIcon:
+            CFBundleIconFiles:
+              - AppIcon60x60
+              - AppIcon76x76
+              - AppIcon83.5x83.5
+        LSRequiresIPhoneOS: true
+        UIRequiresFullScreen: true
+        UIStatusBarHidden: true
+        UIViewControllerBasedStatusBarAppearance: false
+        UILaunchScreen: {}
+        NSAppTransportSecurity:
+          NSAllowsArbitraryLoads: true
+        UIRequiredDeviceCapabilities:
+          - arm64
+          - metal
+        UISupportedInterfaceOrientations:
+          - UIInterfaceOrientationLandscapeLeft
+          - UIInterfaceOrientationLandscapeRight
+    settings:
+      base:
+        INFOPLIST_FILE: Info.plist
+        GENERATE_INFOPLIST_FILE: NO
+        CODE_SIGNING_ALLOWED: NO
+        CODE_SIGNING_REQUIRED: NO
+        CODE_SIGN_IDENTITY: ""
+        ENABLE_BITCODE: NO

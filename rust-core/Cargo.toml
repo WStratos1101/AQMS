@@ -1,0 +1,40 @@
+[workspace]
+
+[package]
+name = "aqms_player"
+version = "1.0.0"
+edition = "2024"
+license = "GPL-3.0-only"
+description = "In-process iOS Ruffle/Metal static library for AQMS (Mugetsu 3.0.0-skua.1 + Abyssal)"
+
+[lib]
+name = "aqms_player"
+crate-type = ["staticlib"]
+
+[dependencies]
+ruffle_core = { path = "../../.local/mugetsu-3.0.0/source/build/ruffle/core", features = ["lzma", "default_compatibility_rules", "default_font"] }
+ruffle_common = { path = "../../.local/mugetsu-3.0.0/source/build/ruffle/core/common" }
+ruffle_render = { path = "../../.local/mugetsu-3.0.0/source/build/ruffle/render", features = ["wgpu", "tessellator"] }
+ruffle_render_wgpu = { path = "../../.local/mugetsu-3.0.0/source/build/ruffle/render/wgpu" }
+ruffle_frontend_utils = { path = "../../.local/mugetsu-3.0.0/source/build/ruffle/frontend-utils", default-features = false, features = ["fs", "navigator", "native-tls"] }
+wgpu = { version = "30.0.1", default-features = false, features = ["metal", "wgsl", "naga-ir"] }
+futures = "0.3"
+serde_json = "1"
+tokio = { version = "1", features = ["rt-multi-thread", "macros", "fs", "net"] }
+url = "2"
+raw-window-handle = "0.6"
+tracing = "0.1"
+
+[patch.crates-io]
+wgpu-core = { path = "../../.local/mugetsu-3.0.0/source/build/ruffle/patches/wgpu-core" }
+wgpu-hal = { path = "../../.local/mugetsu-3.0.0/source/build/ruffle/patches/wgpu-hal" }
+gpu-allocator = { path = "../../.local/mugetsu-3.0.0/source/build/ruffle/patches/gpu-allocator" }
+gc-arena = { path = "../../.local/mugetsu-3.0.0/source/build/ruffle/patches/gc-arena" }
+lyon_path = { path = "../../.local/mugetsu-3.0.0/source/build/ruffle/patches/lyon_path" }
+lyon_algorithms = { path = "../../.local/mugetsu-3.0.0/source/build/ruffle/patches/lyon_algorithms" }
+
+[profile.release]
+opt-level = "s"
+lto = false
+codegen-units = 1
+panic = "abort"
