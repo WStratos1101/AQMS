@@ -1,7 +1,7 @@
 {
   "version": "2027.01.02",
-  "totalFiles": 1951,
-  "runnableCount": 1926,
+  "totalFiles": 1949,
+  "runnableCount": 1924,
   "scripts": [
     {
       "id": "Army/ArmyFarmVoidAuras.js",
@@ -1554,14 +1554,6 @@
       "description": "Good/BlindingBroadswordofDestiny",
       "file": "Good/BLoD/IndividualBlindingWeapons/BlindingBroadswordofDestiny.js",
       "hash": "ab9e61ca38bcfdb0"
-    },
-    {
-      "id": "Good/BLoD/IndividualBlindingWeapons/BlindingDaggersofDestiny.js",
-      "name": "BlindingDaggersofDestiny",
-      "category": "Good",
-      "description": "Good/BlindingDaggersofDestiny",
-      "file": "Good/BLoD/IndividualBlindingWeapons/BlindingDaggersofDestiny.js",
-      "hash": "d2d833420e2c82af"
     },
     {
       "id": "Good/BLoD/IndividualBlindingWeapons/BlindingMaceofDestiny.js",
@@ -7410,14 +7402,6 @@
       "description": "Other/WrathofNulgath",
       "file": "Other/Weapons/WrathofNulgath.js",
       "hash": "b61dcb92b9091bba"
-    },
-    {
-      "id": "Other/WOOOOOOOOOOOOOO.js",
-      "name": "WOOOOOOOOOOOOOO",
-      "category": "Other",
-      "description": "Other/WOOOOOOOOOOOOOO",
-      "file": "Other/WOOOOOOOOOOOOOO.js",
-      "hash": "9fcdd85d5c9a05ae"
     },
     {
       "id": "Other/WorldBoss/WorldBoss[Template].js",
