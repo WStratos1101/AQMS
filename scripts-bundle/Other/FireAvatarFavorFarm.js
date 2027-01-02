@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Other/FireAvatarFavorFarm.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Other/FireAvatarFavorFarm.cs
 
 var FireAvatarFavorFarm = globalThis.FireAvatarFavorFarm = class FireAvatarFavorFarm {
   constructor() {

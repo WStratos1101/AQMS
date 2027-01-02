@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/NewYear/YearBall.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/NewYear/YearBall.cs
 
 var YearBall = globalThis.YearBall = class YearBall {
   constructor() {

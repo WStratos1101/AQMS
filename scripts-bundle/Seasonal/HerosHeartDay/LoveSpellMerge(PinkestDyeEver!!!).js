@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/HerosHeartDay/LoveSpellMerge(PinkestDyeEver!!!).cs
+// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/HerosHeartDay/LoveSpellMerge(PinkestDyeEver!!!).cs
 if (typeof Include === "function") Include("CoreStory.js");
 if (typeof Include === "function") Include("Seasonal/HerosHeartDay/LoveSpellStory.js");
 

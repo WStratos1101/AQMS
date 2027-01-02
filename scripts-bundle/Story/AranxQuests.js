@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Story/AranxQuests.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Story/AranxQuests.cs
 if (typeof Include === "function") Include("CoreStory.js");
 
 var AranxQuests = globalThis.AranxQuests = class AranxQuests {

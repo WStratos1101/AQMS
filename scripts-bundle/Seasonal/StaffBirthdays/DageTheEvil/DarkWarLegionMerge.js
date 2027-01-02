@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/StaffBirthdays/DageTheEvil/DarkWarLegionMerge.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/StaffBirthdays/DageTheEvil/DarkWarLegionMerge.cs
 if (typeof Include === "function") Include("CoreFarms.js");
 if (typeof Include === "function") Include("CoreAdvanced.js");
 

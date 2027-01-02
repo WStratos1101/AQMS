@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Story/DracoCon.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Story/DracoCon.cs
 if (typeof Include === "function") Include("CoreStory.js");
 
 var DracoCon = globalThis.DracoCon = class DracoCon {

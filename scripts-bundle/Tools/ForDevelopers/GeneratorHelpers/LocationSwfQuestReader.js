@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Tools/ForDevelopers/GeneratorHelpers/LocationSwfQuestReader.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Tools/ForDevelopers/GeneratorHelpers/LocationSwfQuestReader.cs
 if (typeof Include === "function") Include("Tools/ForDevelopers/GeneratorHelpers/GenerateSupportUtils.js");
 
 var LocationSwfQuestReader = globalThis.LocationSwfQuestReader = class LocationSwfQuestReader {

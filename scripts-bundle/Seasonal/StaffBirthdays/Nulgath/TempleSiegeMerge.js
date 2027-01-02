@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/StaffBirthdays/Nulgath/TempleSiegeMerge.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/StaffBirthdays/Nulgath/TempleSiegeMerge.cs
 if (typeof Include === "function") Include("CoreStory.js");
 if (typeof Include === "function") Include("CoreFarms.js");
 if (typeof Include === "function") Include("CoreAdvanced.js");

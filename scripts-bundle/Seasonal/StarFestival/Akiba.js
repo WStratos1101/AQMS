@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/StarFestival/Akiba.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/StarFestival/Akiba.cs
 if (typeof Include === "function") Include("CoreStory.js");
 
 var Akiba = globalThis.Akiba = class Akiba {

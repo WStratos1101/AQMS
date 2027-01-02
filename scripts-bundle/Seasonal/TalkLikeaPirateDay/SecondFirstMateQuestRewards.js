@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/TalkLikeaPirateDay/SecondFirstMateQuestRewards.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/TalkLikeaPirateDay/SecondFirstMateQuestRewards.cs
 
 var SecondFirstMate = globalThis.SecondFirstMate = class SecondFirstMate {
   constructor() {

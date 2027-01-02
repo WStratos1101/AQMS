@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/Friday13th/PurgatorioCharade.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/Friday13th/PurgatorioCharade.cs
 
 var PurgatorioCharade = globalThis.PurgatorioCharade = class PurgatorioCharade {
   constructor() {

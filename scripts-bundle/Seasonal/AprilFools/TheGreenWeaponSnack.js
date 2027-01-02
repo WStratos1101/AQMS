@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/AprilFools/TheGreenWeaponSnack.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/AprilFools/TheGreenWeaponSnack.cs
 if (typeof Include === "function") Include("CoreFarms.js");
 
 var TheGreenWeaponSnack = globalThis.TheGreenWeaponSnack = class TheGreenWeaponSnack {

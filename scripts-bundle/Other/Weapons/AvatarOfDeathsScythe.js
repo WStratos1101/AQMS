@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Other/Weapons/AvatarOfDeathsScythe.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Other/Weapons/AvatarOfDeathsScythe.cs
 
 var AvatarOfDeathsScythe = globalThis.AvatarOfDeathsScythe = class AvatarOfDeathsScythe {
   constructor() {

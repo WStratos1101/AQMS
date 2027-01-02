@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/StaffBirthdays/DageTheEvil/ParagonGreatsword.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/StaffBirthdays/DageTheEvil/ParagonGreatsword.cs
 
 var ParagonGS = globalThis.ParagonGS = class ParagonGS {
   constructor() {

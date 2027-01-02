@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Story/Tower[mem].cs
+// Transpiled by AQMS Roslyn AST Transpiler from Story/Tower[mem].cs
 if (typeof Include === "function") Include("CoreStory.js");
 
 var Tower = globalThis.Tower = class Tower {

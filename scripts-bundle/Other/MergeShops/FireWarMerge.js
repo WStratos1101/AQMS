@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Other/MergeShops/FireWarMerge.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Other/MergeShops/FireWarMerge.cs
 if (typeof Include === "function") Include("CoreFarms.js");
 if (typeof Include === "function") Include("CoreStory.js");
 if (typeof Include === "function") Include("Story/DragonFableOrigins.js");

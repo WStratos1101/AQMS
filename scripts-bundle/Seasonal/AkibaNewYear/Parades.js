@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/AkibaNewYear/Parades.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/AkibaNewYear/Parades.cs
 if (typeof Include === "function") Include("CoreStory.js");
 
 var Parades = globalThis.Parades = class Parades {

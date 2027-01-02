@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Story/QueenofMonsters/6TheDestroyer.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Story/QueenofMonsters/6TheDestroyer.cs
 if (typeof Include === "function") Include("CoreStory.js");
 if (typeof Include === "function") Include("CoreFarms.js");
 if (typeof Include === "function") Include("Story/QueenofMonsters/CoreQoM.js");

@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Story/MemetsRealm/7ZorbasPalace.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Story/MemetsRealm/7ZorbasPalace.cs
 if (typeof Include === "function") Include("CoreStory.js");
 if (typeof Include === "function") Include("Story/MemetsRealm/CoreMemet.js");
 

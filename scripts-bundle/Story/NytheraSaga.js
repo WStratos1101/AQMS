@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Story/NytheraSaga.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Story/NytheraSaga.cs
 if (typeof Include === "function") Include("CoreStory.js");
 
 var NytheraSaga = globalThis.NytheraSaga = class NytheraSaga {

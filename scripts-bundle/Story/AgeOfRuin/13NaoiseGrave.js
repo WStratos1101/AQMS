@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Story/AgeOfRuin/13NaoiseGrave.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Story/AgeOfRuin/13NaoiseGrave.cs
 if (typeof Include === "function") Include("CoreStory.js");
 if (typeof Include === "function") Include("CoreFarms.js");
 if (typeof Include === "function") Include("CoreAdvanced.js");

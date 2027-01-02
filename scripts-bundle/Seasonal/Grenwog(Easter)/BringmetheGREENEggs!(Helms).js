@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/Grenwog(Easter)/BringmetheGREENEggs!(Helms).cs
+// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/Grenwog(Easter)/BringmetheGREENEggs!(Helms).cs
 
 var GreenEggs = globalThis.GreenEggs = class GreenEggs {
   constructor() {

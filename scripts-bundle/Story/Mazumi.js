@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Story/Mazumi.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Story/Mazumi.cs
 if (typeof Include === "function") Include("CoreFarms.js");
 if (typeof Include === "function") Include("CoreStory.js");
 

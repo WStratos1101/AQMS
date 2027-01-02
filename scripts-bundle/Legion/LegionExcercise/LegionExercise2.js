@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Legion/LegionExcercise/LegionExercise2.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Legion/LegionExcercise/LegionExercise2.cs
 if (typeof Include === "function") Include("CoreFarms.js");
 if (typeof Include === "function") Include("CoreAdvanced.js");
 if (typeof Include === "function") Include("CoreStory.js");

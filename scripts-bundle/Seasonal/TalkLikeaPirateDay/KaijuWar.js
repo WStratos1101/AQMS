@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/TalkLikeaPirateDay/KaijuWar.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/TalkLikeaPirateDay/KaijuWar.cs
 if (typeof Include === "function") Include("CoreFarms.js");
 
 var KaijuWar = globalThis.KaijuWar = class KaijuWar {

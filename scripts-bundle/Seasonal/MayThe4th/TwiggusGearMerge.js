@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/MayThe4th/TwiggusGearMerge.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/MayThe4th/TwiggusGearMerge.cs
 if (typeof Include === "function") Include("CoreFarms.js");
 if (typeof Include === "function") Include("CoreAdvanced.js");
 

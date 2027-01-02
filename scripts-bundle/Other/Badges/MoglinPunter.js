@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Other/Badges/MoglinPunter.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Other/Badges/MoglinPunter.cs
 if (typeof Include === "function") Include("CoreFarms.js");
 
 var MoglinPunt = globalThis.MoglinPunt = class MoglinPunt {

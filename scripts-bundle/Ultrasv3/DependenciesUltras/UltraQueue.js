@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Ultrasv3/DependenciesUltras/UltraQueue.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Ultrasv3/DependenciesUltras/UltraQueue.cs
 if (typeof Include === "function") Include("Ultrasv3/DependenciesUltras/UltraGeneral.js");
 
 var UltraQueue = globalThis.UltraQueue = class UltraQueue {

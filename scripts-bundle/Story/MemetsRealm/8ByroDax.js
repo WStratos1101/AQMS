@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Story/MemetsRealm/8ByroDax.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Story/MemetsRealm/8ByroDax.cs
 if (typeof Include === "function") Include("CoreStory.js");
 if (typeof Include === "function") Include("Story/MemetsRealm/CoreMemet.js");
 

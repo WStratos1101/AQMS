@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/SummerBreak/BurningBeach.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/SummerBreak/BurningBeach.cs
 if (typeof Include === "function") Include("CoreStory.js");
 
 var BurningBeachStory = globalThis.BurningBeachStory = class BurningBeachStory {

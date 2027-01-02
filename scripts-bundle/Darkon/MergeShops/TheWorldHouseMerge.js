@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Darkon/MergeShops/TheWorldHouseMerge.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Darkon/MergeShops/TheWorldHouseMerge.cs
 if (typeof Include === "function") Include("CoreFarms.js");
 if (typeof Include === "function") Include("CoreStory.js");
 if (typeof Include === "function") Include("CoreAdvanced.js");

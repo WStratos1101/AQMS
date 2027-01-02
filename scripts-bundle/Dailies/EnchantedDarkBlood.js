@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Dailies/EnchantedDarkBlood.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Dailies/EnchantedDarkBlood.cs
 if (typeof Include === "function") Include("CoreDailies.js");
 
 var EnchantedDarkBlood = globalThis.EnchantedDarkBlood = class EnchantedDarkBlood {

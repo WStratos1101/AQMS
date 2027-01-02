@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/Grenwog(Easter)/UltraMoglinQuests.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/Grenwog(Easter)/UltraMoglinQuests.cs
 
 var UltraMoglinPets = globalThis.UltraMoglinPets = class UltraMoglinPets {
   constructor() {

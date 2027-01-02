@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Nation/Materials/FiendEmblem.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Nation/Materials/FiendEmblem.cs
 
 var FiendEmblem = globalThis.FiendEmblem = class FiendEmblem {
   constructor() {

@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Other/FreeBoosts/RepBoost.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Other/FreeBoosts/RepBoost.cs
 if (typeof Include === "function") Include("CoreFarms.js");
 
 var RepBoost = globalThis.RepBoost = class RepBoost {

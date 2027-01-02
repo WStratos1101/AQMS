@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Story/DragonsOfYokai/04HakuWar.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Story/DragonsOfYokai/04HakuWar.cs
 if (typeof Include === "function") Include("CoreStory.js");
 if (typeof Include === "function") Include("Story/DragonsOfYokai/CoreDOY.js");
 

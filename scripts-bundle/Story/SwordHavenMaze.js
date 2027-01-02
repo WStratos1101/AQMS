@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Story/SwordHavenMaze.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Story/SwordHavenMaze.cs
 if (typeof Include === "function") Include("CoreStory.js");
 
 var SwordHavenMaze = globalThis.SwordHavenMaze = class SwordHavenMaze {

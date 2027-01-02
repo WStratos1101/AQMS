@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Story/Concert[MEM].cs
+// Transpiled by AQMS Roslyn AST Transpiler from Story/Concert[MEM].cs
 if (typeof Include === "function") Include("CoreStory.js");
 
 var Concert = globalThis.Concert = class Concert {

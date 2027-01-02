@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/StaffBirthdays/DageTheEvil/UnderVoidBadgesAll.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/StaffBirthdays/DageTheEvil/UnderVoidBadgesAll.cs
 if (typeof Include === "function") Include("CoreStory.js");
 if (typeof Include === "function") Include("CoreDailies.js");
 if (typeof Include === "function") Include("CoreFarms.js");

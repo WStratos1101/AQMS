@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from CoreAdvanced.cs
+// Transpiled by AQMS Roslyn AST Transpiler from CoreAdvanced.cs
 if (typeof Include === "function") Include("CoreFarms.js");
 
 var Auras = globalThis.Auras = { Shapeshifted: 0, stuff2: 1 };

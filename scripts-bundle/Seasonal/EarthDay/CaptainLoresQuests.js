@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/EarthDay/CaptainLoresQuests.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/EarthDay/CaptainLoresQuests.cs
 if (typeof Include === "function") Include("CoreStory.js");
 
 var CaptainLoresQuests = globalThis.CaptainLoresQuests = class CaptainLoresQuests {

@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Ultrasv3/DependenciesUltras/PrerequisitesChecker.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Ultrasv3/DependenciesUltras/PrerequisitesChecker.cs
 if (typeof Include === "function") Include("CoreAdvanced.js");
 if (typeof Include === "function") Include("Ultrasv3/DependenciesUltras/CoreEnginev3.js");
 if (typeof Include === "function") Include("Ultrasv3/DependenciesUltras/CoreUltrav3.js");

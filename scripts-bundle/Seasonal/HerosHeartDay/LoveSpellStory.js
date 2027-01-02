@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/HerosHeartDay/LoveSpellStory.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/HerosHeartDay/LoveSpellStory.cs
 if (typeof Include === "function") Include("CoreStory.js");
 
 var LoveSpell = globalThis.LoveSpell = class LoveSpell {

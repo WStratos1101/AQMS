@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Other/Badges/VoidHighlordBadge.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Other/Badges/VoidHighlordBadge.cs
 if (typeof Include === "function") Include("CoreStory.js");
 
 var VoidHighlordBadge = globalThis.VoidHighlordBadge = class VoidHighlordBadge {

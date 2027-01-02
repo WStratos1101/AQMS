@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Chaos/EternalDrakathSet.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Chaos/EternalDrakathSet.cs
 if (typeof Include === "function") Include("CoreFarms.js");
 if (typeof Include === "function") Include("CoreDailies.js");
 if (typeof Include === "function") Include("CoreStory.js");

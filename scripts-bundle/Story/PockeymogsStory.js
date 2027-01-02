@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Story/PockeymogsStory.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Story/PockeymogsStory.cs
 if (typeof Include === "function") Include("CoreStory.js");
 
 var PockeyMogsStory = globalThis.PockeyMogsStory = class PockeyMogsStory {

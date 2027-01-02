@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Good/GearOfAwe/BladeOfAwe.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Good/GearOfAwe/BladeOfAwe.cs
 if (typeof Include === "function") Include("CoreFarms.js");
 
 var BladeOfAwe = globalThis.BladeOfAwe = class BladeOfAwe {

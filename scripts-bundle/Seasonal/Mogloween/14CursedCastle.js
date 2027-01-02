@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/Mogloween/14CursedCastle.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/Mogloween/14CursedCastle.cs
 if (typeof Include === "function") Include("CoreStory.js");
 if (typeof Include === "function") Include("Seasonal/Mogloween/CoreMogloween.js");
 

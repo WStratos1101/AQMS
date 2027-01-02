@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Story/LordsofChaos/ChoasFinaleBonus[Mem]/PyramidofPain[Mem].cs
+// Transpiled by AQMS Roslyn AST Transpiler from Story/LordsofChaos/ChoasFinaleBonus[Mem]/PyramidofPain[Mem].cs
 if (typeof Include === "function") Include("CoreStory.js");
 
 var PyramidofPain = globalThis.PyramidofPain = class PyramidofPain {

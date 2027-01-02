@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Legion/MergeShops/SevenCirclesMerge.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Legion/MergeShops/SevenCirclesMerge.cs
 if (typeof Include === "function") Include("CoreFarms.js");
 if (typeof Include === "function") Include("CoreAdvanced.js");
 if (typeof Include === "function") Include("CoreStory.js");

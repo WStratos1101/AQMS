@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Story/Extinction.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Story/Extinction.cs
 if (typeof Include === "function") Include("CoreStory.js");
 
 var Extinction = globalThis.Extinction = class Extinction {

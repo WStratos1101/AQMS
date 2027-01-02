@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/Carnaval/TerraDeFesta.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/Carnaval/TerraDeFesta.cs
 if (typeof Include === "function") Include("CoreStory.js");
 if (typeof Include === "function") Include("Seasonal/Carnaval/Batista.js");
 

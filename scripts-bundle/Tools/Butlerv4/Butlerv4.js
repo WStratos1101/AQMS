@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Tools/Butlerv4/Butlerv4.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Tools/Butlerv4/Butlerv4.cs
 if (typeof Include === "function") Include("CoreAdvanced.js");
 
 var Butlerv4 = globalThis.Butlerv4 = class Butlerv4 {

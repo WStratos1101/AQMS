@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/MayThe4th/Zoda.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/MayThe4th/Zoda.cs
 if (typeof Include === "function") Include("CoreStory.js");
 if (typeof Include === "function") Include("CoreFarms.js");
 

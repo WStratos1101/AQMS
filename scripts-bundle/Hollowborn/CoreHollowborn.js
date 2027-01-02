@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Hollowborn/CoreHollowborn.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Hollowborn/CoreHollowborn.cs
 if (typeof Include === "function") Include("CoreFarms.js");
 
 var CoreHollowborn = globalThis.CoreHollowborn = class CoreHollowborn {

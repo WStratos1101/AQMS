@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Story/Legion/WorldSoul.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Story/Legion/WorldSoul.cs
 if (typeof Include === "function") Include("CoreStory.js");
 
 var WorldSoul = globalThis.WorldSoul = class WorldSoul {

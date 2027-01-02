@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Other/BloodGuardianSet.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Other/BloodGuardianSet.cs
 if (typeof Include === "function") Include("CoreStory.js");
 if (typeof Include === "function") Include("Story/BloodMoon.js");
 

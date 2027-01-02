@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Other/Various/GenerosityCoin.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Other/Various/GenerosityCoin.cs
 
 var GenerosityCoinDonation = globalThis.GenerosityCoinDonation = class GenerosityCoinDonation {
   constructor() {

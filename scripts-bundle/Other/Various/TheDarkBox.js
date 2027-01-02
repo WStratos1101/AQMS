@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Other/Various/TheDarkBox.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Other/Various/TheDarkBox.cs
 if (typeof Include === "function") Include("CoreFarms.js");
 
 var TheDarkBox = globalThis.TheDarkBox = class TheDarkBox {

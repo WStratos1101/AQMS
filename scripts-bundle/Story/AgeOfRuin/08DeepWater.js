@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Story/AgeOfRuin/08DeepWater.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Story/AgeOfRuin/08DeepWater.cs
 if (typeof Include === "function") Include("CoreStory.js");
 if (typeof Include === "function") Include("CoreFarms.js");
 if (typeof Include === "function") Include("CoreAdvanced.js");

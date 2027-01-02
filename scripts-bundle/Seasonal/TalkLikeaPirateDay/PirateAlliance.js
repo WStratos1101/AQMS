@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/TalkLikeaPirateDay/PirateAlliance.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/TalkLikeaPirateDay/PirateAlliance.cs
 if (typeof Include === "function") Include("CoreStory.js");
 if (typeof Include === "function") Include("Seasonal/TalkLikeaPirateDay/PirateHunt.js");
 

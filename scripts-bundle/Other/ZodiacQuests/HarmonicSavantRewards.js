@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Other/ZodiacQuests/HarmonicSavantRewards.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Other/ZodiacQuests/HarmonicSavantRewards.cs
 if (typeof Include === "function") Include("CoreFarms.js");
 
 var HarmonicSavant = globalThis.HarmonicSavant = class HarmonicSavant {

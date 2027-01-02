@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Story/GiantTaleStory.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Story/GiantTaleStory.cs
 if (typeof Include === "function") Include("CoreStory.js");
 
 var GiantTaleStory = globalThis.GiantTaleStory = class GiantTaleStory {

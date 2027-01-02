@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Story/CastleTunnels.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Story/CastleTunnels.cs
 if (typeof Include === "function") Include("CoreStory.js");
 
 var CastleTunnels = globalThis.CastleTunnels = class CastleTunnels {

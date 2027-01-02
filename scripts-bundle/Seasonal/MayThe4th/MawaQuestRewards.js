@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/MayThe4th/MawaQuestRewards.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/MayThe4th/MawaQuestRewards.cs
 
 var MawaQuestRewards = globalThis.MawaQuestRewards = class MawaQuestRewards {
   constructor() {

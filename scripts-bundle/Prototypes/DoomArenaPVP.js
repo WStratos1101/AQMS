@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Prototypes/DoomArenaPVP.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Prototypes/DoomArenaPVP.cs
 
 var PvPArmy = globalThis.PvPArmy = class PvPArmy {
   constructor() {

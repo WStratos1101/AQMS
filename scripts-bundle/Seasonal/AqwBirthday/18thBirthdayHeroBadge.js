@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/AqwBirthday/18thBirthdayHeroBadge.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/AqwBirthday/18thBirthdayHeroBadge.cs
 if (typeof Include === "function") Include("CoreStory.js");
 
 var BirthdayHeroBadge = globalThis.BirthdayHeroBadge = class BirthdayHeroBadge {

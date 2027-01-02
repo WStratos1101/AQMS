@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/TalkLikeaPirateDay/LowTideStory.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/TalkLikeaPirateDay/LowTideStory.cs
 if (typeof Include === "function") Include("CoreStory.js");
 
 var LowTideStory = globalThis.LowTideStory = class LowTideStory {

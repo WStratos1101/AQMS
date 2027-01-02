@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/StaffBirthdays/Nulgath/TempleSiege.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/StaffBirthdays/Nulgath/TempleSiege.cs
 if (typeof Include === "function") Include("CoreStory.js");
 
 var TempleSiege = globalThis.TempleSiege = class TempleSiege {

@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Other/MysteriousEgg.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Other/MysteriousEgg.cs
 if (typeof Include === "function") Include("CoreStory.js");
 if (typeof Include === "function") Include("Story/7DeadlyDragons/Core7DD.js");
 

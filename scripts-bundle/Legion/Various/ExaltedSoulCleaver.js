@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Legion/Various/ExaltedSoulCleaver.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Legion/Various/ExaltedSoulCleaver.cs
 if (typeof Include === "function") Include("CoreFarms.js");
 if (typeof Include === "function") Include("CoreStory.js");
 if (typeof Include === "function") Include("CoreAdvanced.js");

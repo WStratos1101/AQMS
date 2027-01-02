@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Other/Badges/LordOfTheWeddingRing.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Other/Badges/LordOfTheWeddingRing.cs
 if (typeof Include === "function") Include("CoreStory.js");
 if (typeof Include === "function") Include("Story/ArtixWedding.js");
 

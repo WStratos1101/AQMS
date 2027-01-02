@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Story/Tutorial.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Story/Tutorial.cs
 
 var Tutorial = globalThis.Tutorial = class Tutorial {
   constructor() {

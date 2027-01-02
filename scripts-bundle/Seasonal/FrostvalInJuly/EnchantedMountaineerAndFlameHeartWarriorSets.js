@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/FrostvalInJuly/EnchantedMountaineerAndFlameHeartWarriorSets.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/FrostvalInJuly/EnchantedMountaineerAndFlameHeartWarriorSets.cs
 if (typeof Include === "function") Include("CoreFarms.js");
 if (typeof Include === "function") Include("CoreStory.js");
 if (typeof Include === "function") Include("Seasonal/FrostvalInJuly/IceStorm.js");

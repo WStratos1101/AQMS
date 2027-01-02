@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Hollowborn/Materials/HollowSoul.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Hollowborn/Materials/HollowSoul.cs
 
 var HollowSoul = globalThis.HollowSoul = class HollowSoul {
   constructor() {

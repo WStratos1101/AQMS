@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Other/Badges/RgrowBadge.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Other/Badges/RgrowBadge.cs
 
 var RGRoWBadge = globalThis.RGRoWBadge = class RGRoWBadge {
   constructor() {

@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Story/Nation/CitadelRuins.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Story/Nation/CitadelRuins.cs
 if (typeof Include === "function") Include("CoreFarms.js");
 if (typeof Include === "function") Include("CoreStory.js");
 if (typeof Include === "function") Include("Nation/CoreNation.js");

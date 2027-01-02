@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/AprilFools/Mmmm,Meaty(or)(MeatyShard).cs
+// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/AprilFools/Mmmm,Meaty(or)(MeatyShard).cs
 if (typeof Include === "function") Include("CoreStory.js");
 
 var MmmmMeatyQuest = globalThis.MmmmMeatyQuest = class MmmmMeatyQuest {

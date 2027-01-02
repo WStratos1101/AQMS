@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/HarvestDay/PineAppleSlayerSet.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/HarvestDay/PineAppleSlayerSet.cs
 if (typeof Include === "function") Include("CoreStory.js");
 
 var PineappleSlayerSet = globalThis.PineappleSlayerSet = class PineappleSlayerSet {

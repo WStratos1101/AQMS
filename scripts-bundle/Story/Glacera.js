@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Story/Glacera.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Story/Glacera.cs
 if (typeof Include === "function") Include("CoreStory.js");
 
 var GlaceraStory = globalThis.GlaceraStory = class GlaceraStory {

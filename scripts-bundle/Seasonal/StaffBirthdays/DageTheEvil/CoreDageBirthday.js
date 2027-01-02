@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/StaffBirthdays/DageTheEvil/CoreDageBirthday.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/StaffBirthdays/DageTheEvil/CoreDageBirthday.cs
 if (typeof Include === "function") Include("CoreStory.js");
 
 var CoreDageBirthday = globalThis.CoreDageBirthday = class CoreDageBirthday {

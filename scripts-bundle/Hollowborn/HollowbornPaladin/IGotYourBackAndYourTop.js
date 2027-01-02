@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Hollowborn/HollowbornPaladin/IGotYourBackAndYourTop.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Hollowborn/HollowbornPaladin/IGotYourBackAndYourTop.cs
 if (typeof Include === "function") Include("CoreFarms.js");
 if (typeof Include === "function") Include("CoreAdvanced.js");
 if (typeof Include === "function") Include("CoreDailies.js");

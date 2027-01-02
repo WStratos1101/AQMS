@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Story/ElegyofMadness(Darkon)/CoreAstravia.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Story/ElegyofMadness(Darkon)/CoreAstravia.cs
 if (typeof Include === "function") Include("CoreStory.js");
 
 var CoreAstravia = globalThis.CoreAstravia = class CoreAstravia {

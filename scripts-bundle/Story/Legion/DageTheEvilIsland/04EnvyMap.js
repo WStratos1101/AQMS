@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Story/Legion/DageTheEvilIsland/04EnvyMap.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Story/Legion/DageTheEvilIsland/04EnvyMap.cs
 if (typeof Include === "function") Include("CoreStory.js");
 if (typeof Include === "function") Include("Story/Legion/DageTheEvilIsland/CoreDageTheEvilIsland.js");
 

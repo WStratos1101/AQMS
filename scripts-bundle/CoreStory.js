@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from CoreStory.cs
+// Transpiled by AQMS Roslyn AST Transpiler from CoreStory.cs
 
 var CoreStory = globalThis.CoreStory = class CoreStory {
   constructor() {

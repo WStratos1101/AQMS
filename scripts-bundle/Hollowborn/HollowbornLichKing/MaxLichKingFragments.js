@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Hollowborn/HollowbornLichKing/MaxLichKingFragments.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Hollowborn/HollowbornLichKing/MaxLichKingFragments.cs
 if (typeof Include === "function") Include("Hollowborn/HollowbornLichKing/CoreHollowbornLichKing.js");
 if (typeof Include === "function") Include("CoreAdvanced.js");
 if (typeof Include === "function") Include("CoreDailies.js");

@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Hollowborn/HollowbornChaosEnvoy/6PesistingMayhem.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Hollowborn/HollowbornChaosEnvoy/6PesistingMayhem.cs
 if (typeof Include === "function") Include("Chaos/ChaosAvengerPreReqs.js");
 if (typeof Include === "function") Include("Chaos/DrakathsArmor.js");
 if (typeof Include === "function") Include("CoreAdvanced.js");

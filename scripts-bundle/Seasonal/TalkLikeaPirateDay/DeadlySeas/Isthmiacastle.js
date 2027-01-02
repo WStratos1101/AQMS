@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/TalkLikeaPirateDay/DeadlySeas/Isthmiacastle.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/TalkLikeaPirateDay/DeadlySeas/Isthmiacastle.cs
 if (typeof Include === "function") Include("CoreStory.js");
 if (typeof Include === "function") Include("Seasonal/TalkLikeaPirateDay/DeadlySeas/Deadlyseas.js");
 

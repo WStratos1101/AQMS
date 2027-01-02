@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Other/Badges/ZorbakPunter.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Other/Badges/ZorbakPunter.cs
 if (typeof Include === "function") Include("CoreFarms.js");
 
 var ZorbakPunt = globalThis.ZorbakPunt = class ZorbakPunt {

@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/MayThe4th/GL24KsLootMerge.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/MayThe4th/GL24KsLootMerge.cs
 if (typeof Include === "function") Include("CoreFarms.js");
 if (typeof Include === "function") Include("CoreStory.js");
 if (typeof Include === "function") Include("CoreAdvanced.js");

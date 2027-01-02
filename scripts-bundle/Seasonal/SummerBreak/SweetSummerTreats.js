@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/SummerBreak/SweetSummerTreats.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/SummerBreak/SweetSummerTreats.cs
 
 var SweetSummerTreats = globalThis.SweetSummerTreats = class SweetSummerTreats {
   constructor() {

@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Other/SecurityPlushiesQuestReward.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Other/SecurityPlushiesQuestReward.cs
 if (typeof Include === "function") Include("CoreFarms.js");
 
 var SecurityPlushiesQuestRewards = globalThis.SecurityPlushiesQuestRewards = class SecurityPlushiesQuestRewards {

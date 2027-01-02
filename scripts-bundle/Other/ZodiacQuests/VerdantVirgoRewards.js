@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Other/ZodiacQuests/VerdantVirgoRewards.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Other/ZodiacQuests/VerdantVirgoRewards.cs
 if (typeof Include === "function") Include("CoreFarms.js");
 
 var VerdantVirgo = globalThis.VerdantVirgo = class VerdantVirgo {

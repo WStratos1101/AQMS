@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Army/OneClient/WheelOfDoom.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Army/OneClient/WheelOfDoom.cs
 if (typeof Include === "function") Include("CoreDailies.js");
 if (typeof Include === "function") Include("Army/CoreArmyLite.js");
 if (typeof Include === "function") Include("CoreFarms.js");

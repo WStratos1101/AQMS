@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Ultrasv3/Entwined Eclipse/CoreUltra.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Ultrasv3/Entwined Eclipse/CoreUltra.cs
 if (typeof Include === "function") Include("Ultrasv3/Entwined Eclipse/CoreEngine.js");
 if (typeof Include === "function") Include("CoreStory.js");
 if (typeof Include === "function") Include("CoreFarms.js");

@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/NewYear/Story/06TimeRitualStory.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/NewYear/Story/06TimeRitualStory.cs
 if (typeof Include === "function") Include("CoreStory.js");
 if (typeof Include === "function") Include("Seasonal/NewYear/CoreNewYear.js");
 

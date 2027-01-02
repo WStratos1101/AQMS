@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/Grenwog(Easter)/BringmetheMULTICOLOREDEggs!(House).cs
+// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/Grenwog(Easter)/BringmetheMULTICOLOREDEggs!(House).cs
 
 var EasterEggHouse = globalThis.EasterEggHouse = class EasterEggHouse {
   constructor() {

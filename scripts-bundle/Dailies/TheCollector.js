@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Dailies/TheCollector.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Dailies/TheCollector.cs
 if (typeof Include === "function") Include("CoreDailies.js");
 
 var CollectorClass = globalThis.CollectorClass = class CollectorClass {

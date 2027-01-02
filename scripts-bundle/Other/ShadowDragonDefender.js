@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Other/ShadowDragonDefender.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Other/ShadowDragonDefender.cs
 if (typeof Include === "function") Include("CoreStory.js");
 if (typeof Include === "function") Include("Story/7DeadlyDragons/Core7DD.js");
 if (typeof Include === "function") Include("Story/7DeadlyDragons/Extra/HatchTheEgg.js");

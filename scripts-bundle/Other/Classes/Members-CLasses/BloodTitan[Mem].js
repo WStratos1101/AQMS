@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Other/Classes/Members-CLasses/BloodTitan[Mem].cs
+// Transpiled by AQMS Roslyn AST Transpiler from Other/Classes/Members-CLasses/BloodTitan[Mem].cs
 if (typeof Include === "function") Include("CoreFarms.js");
 if (typeof Include === "function") Include("CoreAdvanced.js");
 if (typeof Include === "function") Include("Other/MergeShops/BloodTitanMerge[mem].js");

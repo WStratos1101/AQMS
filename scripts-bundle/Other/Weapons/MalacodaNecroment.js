@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Other/Weapons/MalacodaNecroment.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Other/Weapons/MalacodaNecroment.cs
 
 var MalacodaNecroment = globalThis.MalacodaNecroment = class MalacodaNecroment {
   constructor() {

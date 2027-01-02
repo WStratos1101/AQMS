@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/HerosHeartDay/ArcadiaMerge(PaintedButterfly).cs
+// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/HerosHeartDay/ArcadiaMerge(PaintedButterfly).cs
 
 var FarmPaintedButterfly = globalThis.FarmPaintedButterfly = class FarmPaintedButterfly {
   constructor() {

@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Story/Fireisland/05Fireforge.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Story/Fireisland/05Fireforge.cs
 if (typeof Include === "function") Include("CoreStory.js");
 if (typeof Include === "function") Include("Story/FireIsland/CoreFireIsland.js");
 

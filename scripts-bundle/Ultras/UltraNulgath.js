@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Ultras/UltraNulgath.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Ultras/UltraNulgath.cs
 if (typeof Include === "function") Include("Ultras/CoreEngine.js");
 if (typeof Include === "function") Include("Ultras/CoreUltra.js");
 if (typeof Include === "function") Include("CoreFarms.js");

@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Other/MergeShops/UndineCommissaryMerge.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Other/MergeShops/UndineCommissaryMerge.cs
 if (typeof Include === "function") Include("CoreStory.js");
 if (typeof Include === "function") Include("Story/AgeofRuin/CoreAOR.js");
 if (typeof Include === "function") Include("Story/ShadowsOfWar/CoreSoW.js");

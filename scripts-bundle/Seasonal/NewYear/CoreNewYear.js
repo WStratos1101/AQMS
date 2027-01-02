@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/NewYear/CoreNewYear.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/NewYear/CoreNewYear.cs
 if (typeof Include === "function") Include("CoreStory.js");
 
 var CoreNewYear = globalThis.CoreNewYear = class CoreNewYear {
@@ -24,6 +24,7 @@ var CoreNewYear = globalThis.CoreNewYear = class CoreNewYear {
     this.ChronoPhoenix();
     this.TimeRitual();
     this.ChronoForge();
+    this.Possibility();
   }
   NewYear() {
     if ((Core.isCompletedBefore(1531) || !Core.isSeasonalMapActive("newyear"))) {
@@ -184,6 +185,14 @@ var CoreNewYear = globalThis.CoreNewYear = class CoreNewYear {
       Core.EquipClass(ClassType.Solo);
       this.Story.KillQuest(9536, "chronogem", "Gem Forgemaster");
     }
+  }
+  Possibility() {
+    if ((Core.isCompletedBefore(11011) || !Core.isSeasonalMapActive("possibility"))) {
+      return;
+    }
+    this.Story.PreLoad(this);
+    Core.EquipClass(ClassType.Solo);
+    this.Story.KillQuest(11011, "possibility", "Calladus, Dragon Master");
   }
 };
 

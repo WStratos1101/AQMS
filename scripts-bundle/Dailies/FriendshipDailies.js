@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Dailies/FriendshipDailies.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Dailies/FriendshipDailies.cs
 if (typeof Include === "function") Include("CoreDailies.js");
 if (typeof Include === "function") Include("CoreStory.js");
 if (typeof Include === "function") Include("Story/Friendship.js");

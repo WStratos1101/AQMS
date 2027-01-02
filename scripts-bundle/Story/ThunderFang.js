@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Story/ThunderFang.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Story/ThunderFang.cs
 if (typeof Include === "function") Include("CoreStory.js");
 
 var ThunderFang = globalThis.ThunderFang = class ThunderFang {

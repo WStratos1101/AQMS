@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/HerosHeartDay/Necromance.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/HerosHeartDay/Necromance.cs
 if (typeof Include === "function") Include("CoreStory.js");
 
 var Necromance = globalThis.Necromance = class Necromance {

@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Story/Lynaria/CoreLynaria.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Story/Lynaria/CoreLynaria.cs
 if (typeof Include === "function") Include("CoreStory.js");
 
 var CoreLynaria = globalThis.CoreLynaria = class CoreLynaria {

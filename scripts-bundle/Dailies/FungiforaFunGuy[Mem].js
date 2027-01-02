@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Dailies/FungiforaFunGuy[Mem].cs
+// Transpiled by AQMS Roslyn AST Transpiler from Dailies/FungiforaFunGuy[Mem].cs
 if (typeof Include === "function") Include("CoreDailies.js");
 
 var FungiforaFunGuy = globalThis.FungiforaFunGuy = class FungiforaFunGuy {

@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Other/Various/BetaBerserkerQuest.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Other/Various/BetaBerserkerQuest.cs
 
 var SecretMapQuest = globalThis.SecretMapQuest = class SecretMapQuest {
   constructor() {

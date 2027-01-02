@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/BlackFriday/ShadowofDoom/CoreShadowofDoom.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/BlackFriday/ShadowofDoom/CoreShadowofDoom.cs
 if (typeof Include === "function") Include("CoreStory.js");
 
 var CoreShadowofDoom = globalThis.CoreShadowofDoom = class CoreShadowofDoom {

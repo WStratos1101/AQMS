@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/IndonesianDay/Kala.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/IndonesianDay/Kala.cs
 if (typeof Include === "function") Include("CoreStory.js");
 if (typeof Include === "function") Include("Seasonal/IndonesianDay/Rangda.js");
 

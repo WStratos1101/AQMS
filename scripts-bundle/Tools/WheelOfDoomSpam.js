@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Tools/WheelOfDoomSpam.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Tools/WheelOfDoomSpam.cs
 
 var WheelOfDoomSpam = globalThis.WheelOfDoomSpam = class WheelOfDoomSpam {
   constructor() {

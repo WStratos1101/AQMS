@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/HarvestDay/MergeShops/HarvestDayMergesDoAll.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/HarvestDay/MergeShops/HarvestDayMergesDoAll.cs
 if (typeof Include === "function") Include("CoreStory.js");
 if (typeof Include === "function") Include("CoreAdvanced.js");
 if (typeof Include === "function") Include("Seasonal/HarvestDay/MergeShops/AutumnMerge.js");

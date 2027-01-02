@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Story/LordsofChaos/ChoasFinaleBonus[Mem]/KillerCatacombs[Mem].cs
+// Transpiled by AQMS Roslyn AST Transpiler from Story/LordsofChaos/ChoasFinaleBonus[Mem]/KillerCatacombs[Mem].cs
 if (typeof Include === "function") Include("CoreStory.js");
 
 var KillerCatacombs = globalThis.KillerCatacombs = class KillerCatacombs {

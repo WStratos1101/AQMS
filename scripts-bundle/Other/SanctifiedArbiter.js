@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Other/SanctifiedArbiter.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Other/SanctifiedArbiter.cs
 if (typeof Include === "function") Include("CoreFarms.js");
 
 var SanctifiedArbiter = globalThis.SanctifiedArbiter = class SanctifiedArbiter {

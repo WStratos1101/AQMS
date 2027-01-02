@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Nation/Various/ArchfiendDragonEgg[Mem].cs
+// Transpiled by AQMS Roslyn AST Transpiler from Nation/Various/ArchfiendDragonEgg[Mem].cs
 if (typeof Include === "function") Include("CoreFarms.js");
 if (typeof Include === "function") Include("Hollowborn/CoreHollowborn.js");
 

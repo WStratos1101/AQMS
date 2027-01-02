@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Story/Summer2015AdventureMap/4Collector.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Story/Summer2015AdventureMap/4Collector.cs
 if (typeof Include === "function") Include("CoreStory.js");
 if (typeof Include === "function") Include("CoreFarms.js");
 if (typeof Include === "function") Include("CoreAdvanced.js");

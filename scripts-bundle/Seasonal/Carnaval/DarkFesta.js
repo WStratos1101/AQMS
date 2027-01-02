@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/Carnaval/DarkFesta.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/Carnaval/DarkFesta.cs
 if (typeof Include === "function") Include("CoreStory.js");
 
 var DarkFesta = globalThis.DarkFesta = class DarkFesta {

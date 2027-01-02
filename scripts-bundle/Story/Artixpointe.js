@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Story/Artixpointe.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Story/Artixpointe.cs
 if (typeof Include === "function") Include("CoreStory.js");
 
 var Artixpointe = globalThis.Artixpointe = class Artixpointe {

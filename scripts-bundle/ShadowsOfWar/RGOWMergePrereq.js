@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from ShadowsOfWar/RGOWMergePrereq.cs
+// Transpiled by AQMS Roslyn AST Transpiler from ShadowsOfWar/RGOWMergePrereq.cs
 if (typeof Include === "function") Include("CoreAdvanced.js");
 if (typeof Include === "function") Include("CoreDailies.js");
 if (typeof Include === "function") Include("CoreFarms.js");

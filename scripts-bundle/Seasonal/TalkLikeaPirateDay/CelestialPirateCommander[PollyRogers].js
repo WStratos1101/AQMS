@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/TalkLikeaPirateDay/CelestialPirateCommander[PollyRogers].cs
+// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/TalkLikeaPirateDay/CelestialPirateCommander[PollyRogers].cs
 if (typeof Include === "function") Include("CoreFarms.js");
 
 var CPCReward = globalThis.CPCReward = { All: 0, PollyRoger: 56776, CelestialPirateCommander: 56588, CommandersHat: 56589, CommandersLocks: 56590, LocksAndHat: 56591, Wings: 56592, BackBlade: 56593, WingsAndBlade: 56594, Sword: 56595, HatAndMorph: 56596, MorphAndLocks: 56597, Plank: 56619 };

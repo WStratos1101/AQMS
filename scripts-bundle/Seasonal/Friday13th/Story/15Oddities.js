@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/Friday13th/Story/15Oddities.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/Friday13th/Story/15Oddities.cs
 if (typeof Include === "function") Include("CoreStory.js");
 if (typeof Include === "function") Include("Seasonal/Friday13th/Story/CoreFriday13th.js");
 

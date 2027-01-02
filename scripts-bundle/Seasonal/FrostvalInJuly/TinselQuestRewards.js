@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/FrostvalInJuly/TinselQuestRewards.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/FrostvalInJuly/TinselQuestRewards.cs
 
 var TinselQuestRewards = globalThis.TinselQuestRewards = class TinselQuestRewards {
   constructor() {

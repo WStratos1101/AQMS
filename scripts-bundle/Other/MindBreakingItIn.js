@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Other/MindBreakingItIn.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Other/MindBreakingItIn.cs
 if (typeof Include === "function") Include("CoreFarms.js");
 if (typeof Include === "function") Include("CoreAdvanced.js");
 

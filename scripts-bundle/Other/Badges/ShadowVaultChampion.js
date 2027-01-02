@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Other/Badges/ShadowVaultChampion.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Other/Badges/ShadowVaultChampion.cs
 if (typeof Include === "function") Include("CoreStory.js");
 if (typeof Include === "function") Include("Story/ShadowVault.js");
 

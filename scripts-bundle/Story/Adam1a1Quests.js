@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Story/Adam1a1Quests.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Story/Adam1a1Quests.cs
 if (typeof Include === "function") Include("CoreStory.js");
 
 var Adam1a1Quest = globalThis.Adam1a1Quest = class Adam1a1Quest {

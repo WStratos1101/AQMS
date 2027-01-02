@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Story/DreamPalace.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Story/DreamPalace.cs
 if (typeof Include === "function") Include("CoreStory.js");
 
 var DreamPalace = globalThis.DreamPalace = class DreamPalace {

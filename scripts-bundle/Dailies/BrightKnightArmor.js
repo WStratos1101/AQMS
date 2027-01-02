@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Dailies/BrightKnightArmor.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Dailies/BrightKnightArmor.cs
 if (typeof Include === "function") Include("CoreDailies.js");
 
 var BrightKnightArmor = globalThis.BrightKnightArmor = class BrightKnightArmor {

@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Ultras/AstralEmpyrean.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Ultras/AstralEmpyrean.cs
 if (typeof Include === "function") Include("Ultras/CoreEngine.js");
 if (typeof Include === "function") Include("Ultras/CoreUltra.js");
 if (typeof Include === "function") Include("CoreStory.js");

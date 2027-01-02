@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Prototypes/FourHarbingers/Halosis.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Prototypes/FourHarbingers/Halosis.cs
 if (typeof Include === "function") Include("CoreAdvanced.js");
 if (typeof Include === "function") Include("Prototypes/FourHarbingers/CoreFourHarbingers.js");
 

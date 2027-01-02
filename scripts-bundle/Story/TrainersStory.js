@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Story/TrainersStory.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Story/TrainersStory.cs
 if (typeof Include === "function") Include("CoreStory.js");
 
 var WarMonger = globalThis.WarMonger = class WarMonger {

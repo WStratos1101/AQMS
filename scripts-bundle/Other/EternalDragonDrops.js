@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Other/EternalDragonDrops.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Other/EternalDragonDrops.cs
 
 var EternalDragonDrops = globalThis.EternalDragonDrops = class EternalDragonDrops {
   constructor() {

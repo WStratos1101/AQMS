@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Story/Nation/Originul.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Story/Nation/Originul.cs
 if (typeof Include === "function") Include("CoreStory.js");
 
 var Originul_Story = globalThis.Originul_Story = class Originul_Story {

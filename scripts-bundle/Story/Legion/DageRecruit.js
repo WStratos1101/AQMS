@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Story/Legion/DageRecruit.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Story/Legion/DageRecruit.cs
 if (typeof Include === "function") Include("CoreStory.js");
 
 var DageRecruitStory = globalThis.DageRecruitStory = class DageRecruitStory {

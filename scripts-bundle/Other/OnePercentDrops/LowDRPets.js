@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Other/OnePercentDrops/LowDRPets.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Other/OnePercentDrops/LowDRPets.cs
 if (typeof Include === "function") Include("CoreFarms.js");
 
 var Pets = globalThis.Pets = { Akriloth_Pet: 0, All: 1, None: 2 };

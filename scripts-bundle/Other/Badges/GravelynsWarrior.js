@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Other/Badges/GravelynsWarrior.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Other/Badges/GravelynsWarrior.cs
 
 var GravelynsWarrior = globalThis.GravelynsWarrior = class GravelynsWarrior {
   constructor() {

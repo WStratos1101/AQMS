@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Other/OnePercentDrops/LowDRWeapons.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Other/OnePercentDrops/LowDRWeapons.cs
 if (typeof Include === "function") Include("CoreFarms.js");
 
 var Weapons = globalThis.Weapons = { Adas_Overcharged_Scythe: 0, Amethyst_Pickaxe: 1, Ancient_Frying_Pan: 2, Blood_of_the_Void_Blade: 3, Blood_of_the_Void_Daggers: 4, Burning_Blade: 5, Deaths_Bright_Blade: 6, Deaths_Scythe: 7, Diamonds_Of_Time: 8, Bone_Claws_of_Turmoil: 9, Underworldly_Dark_Wand: 10, Legion_Chain_Whip: 11, Blood_Scythe_Of_Destruction: 12, Sanctified_Guardian_Blade: 13, Feral_Blade_of_Doom: 14, Feral_DoomBlade: 15, Ruby_Pickaxe: 16, Duel_Swords_of_Vindication: 17, Apocryphal_Blade_Of_The_Truth: 18, Evolved_Agony_Chain: 19, Purified_Void_Blade: 20, Purified_Void_Daggers: 21, TOO_Big_100K: 22, All: 23, None: 24 };

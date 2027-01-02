@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Ultrasv3/ChallengeBosses/DeveloperTools/0ChallengeBossTemplateNoTauntv3DevTools.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Ultrasv3/ChallengeBosses/DeveloperTools/0ChallengeBossTemplateNoTauntv3DevTools.cs
 if (typeof Include === "function") Include("Ultrasv3/DependenciesUltras/CoreEnginev3.js");
 if (typeof Include === "function") Include("Ultrasv3/DependenciesUltras/CoreUltrav3.js");
 if (typeof Include === "function") Include("Ultrasv3/DependenciesUltras/UltraEnhancements.js");

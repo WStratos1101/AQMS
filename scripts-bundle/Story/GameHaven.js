@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Story/GameHaven.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Story/GameHaven.cs
 if (typeof Include === "function") Include("CoreStory.js");
 
 var Gamehaven = globalThis.Gamehaven = class Gamehaven {

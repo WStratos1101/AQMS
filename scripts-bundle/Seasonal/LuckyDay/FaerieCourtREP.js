@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/LuckyDay/FaerieCourtREP.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/LuckyDay/FaerieCourtREP.cs
 if (typeof Include === "function") Include("CoreFarms.js");
 
 var FaerieCourtREP = globalThis.FaerieCourtREP = class FaerieCourtREP {

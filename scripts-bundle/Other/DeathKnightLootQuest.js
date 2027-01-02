@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Other/DeathKnightLootQuest.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Other/DeathKnightLootQuest.cs
 if (typeof Include === "function") Include("CoreStory.js");
 if (typeof Include === "function") Include("CoreAdvanced.js");
 if (typeof Include === "function") Include("CoreFarms.js");

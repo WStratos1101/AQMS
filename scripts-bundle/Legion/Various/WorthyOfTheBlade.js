@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Legion/Various/WorthyOfTheBlade.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Legion/Various/WorthyOfTheBlade.cs
 if (typeof Include === "function") Include("CoreFarms.js");
 if (typeof Include === "function") Include("CoreAdvanced.js");
 if (typeof Include === "function") Include("Nation/CoreNation.js");

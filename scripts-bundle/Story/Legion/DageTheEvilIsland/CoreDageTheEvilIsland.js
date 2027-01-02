@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Story/Legion/DageTheEvilIsland/CoreDageTheEvilIsland.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Story/Legion/DageTheEvilIsland/CoreDageTheEvilIsland.cs
 if (typeof Include === "function") Include("CoreStory.js");
 
 var CoreDageTheEvilIsland = globalThis.CoreDageTheEvilIsland = class CoreDageTheEvilIsland {

@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/HarvestDay/18BlightHarvest.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/HarvestDay/18BlightHarvest.cs
 if (typeof Include === "function") Include("CoreStory.js");
 if (typeof Include === "function") Include("Seasonal/HarvestDay/CoreHarvestDay.js");
 

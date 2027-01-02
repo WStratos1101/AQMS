@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/StarFestival/StarFestivalGift.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/StarFestival/StarFestivalGift.cs
 
 var StarFestivalGift = globalThis.StarFestivalGift = class StarFestivalGift {
   constructor() {

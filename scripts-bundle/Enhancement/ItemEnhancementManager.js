@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Enhancement/ItemEnhancementManager.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Enhancement/ItemEnhancementManager.cs
 if (typeof Include === "function") Include("CoreAdvanced.js");
 
 var WeaponEnhancement = globalThis.WeaponEnhancement = { None: 0, Forge: 1, Lacerate: 2, Smite: 3, Valiance: 4, Arcanas_Concerto: 5, Acheron: 6, Elysium: 7, Praxis: 8, Dauntless: 9, Ravenous: 10, Spiral_Carve: 11, Awe_Blast: 12, Health_Vamp: 13, Mana_Vamp: 14, Powerword_Die: 15, Fighter: 16, Thief: 17, Hybrid: 18, Wizard: 19, Healer: 20, SpellBreaker: 21, Lucky: 22 };

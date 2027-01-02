@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Story/Legion/Ravenscar.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Story/Legion/Ravenscar.cs
 if (typeof Include === "function") Include("CoreStory.js");
 
 var Ravenscar = globalThis.Ravenscar = class Ravenscar {

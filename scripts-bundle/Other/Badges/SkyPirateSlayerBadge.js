@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Other/Badges/SkyPirateSlayerBadge.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Other/Badges/SkyPirateSlayerBadge.cs
 if (typeof Include === "function") Include("CoreFarms.js");
 if (typeof Include === "function") Include("Story/SkyGuardSaga.js");
 if (typeof Include === "function") Include("CoreStory.js");

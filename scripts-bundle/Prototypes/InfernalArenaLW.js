@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Prototypes/InfernalArenaLW.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Prototypes/InfernalArenaLW.cs
 if (typeof Include === "function") Include("CoreFarms.js");
 if (typeof Include === "function") Include("CoreAdvanced.js");
 if (typeof Include === "function") Include("CoreStory.js");

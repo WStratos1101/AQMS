@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/FrostvalInJuly/IceStorm.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/FrostvalInJuly/IceStorm.cs
 if (typeof Include === "function") Include("CoreStory.js");
 
 var IceStorm = globalThis.IceStorm = class IceStorm {

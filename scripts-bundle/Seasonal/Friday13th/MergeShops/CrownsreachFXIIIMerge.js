@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/Friday13th/MergeShops/CrownsreachFXIIIMerge.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/Friday13th/MergeShops/CrownsreachFXIIIMerge.cs
 if (typeof Include === "function") Include("CoreFarms.js");
 if (typeof Include === "function") Include("CoreAdvanced.js");
 

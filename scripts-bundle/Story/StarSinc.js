@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Story/StarSinc.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Story/StarSinc.cs
 if (typeof Include === "function") Include("CoreStory.js");
 
 var StarSinc = globalThis.StarSinc = class StarSinc {

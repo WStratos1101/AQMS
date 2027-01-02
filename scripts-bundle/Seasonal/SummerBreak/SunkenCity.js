@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/SummerBreak/SunkenCity.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/SummerBreak/SunkenCity.cs
 if (typeof Include === "function") Include("CoreStory.js");
 
 var SunkenCity = globalThis.SunkenCity = class SunkenCity {

@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Farm/SwagTokenA.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Farm/SwagTokenA.cs
 if (typeof Include === "function") Include("CoreFarms.js");
 
 var SwagTokenA = globalThis.SwagTokenA = class SwagTokenA {

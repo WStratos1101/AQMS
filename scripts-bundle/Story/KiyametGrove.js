@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Story/KiyametGrove.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Story/KiyametGrove.cs
 if (typeof Include === "function") Include("CoreStory.js");
 
 var KiyametGrove = globalThis.KiyametGrove = class KiyametGrove {

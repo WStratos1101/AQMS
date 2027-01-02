@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Story/IcePlane.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Story/IcePlane.cs
 if (typeof Include === "function") Include("CoreStory.js");
 
 var IcePlane = globalThis.IcePlane = class IcePlane {

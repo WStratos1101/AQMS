@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Story/FableForest.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Story/FableForest.cs
 if (typeof Include === "function") Include("CoreStory.js");
 
 var FableForest = globalThis.FableForest = class FableForest {

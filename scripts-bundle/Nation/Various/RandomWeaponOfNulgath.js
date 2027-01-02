@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Nation/Various/RandomWeaponOfNulgath.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Nation/Various/RandomWeaponOfNulgath.cs
 if (typeof Include === "function") Include("Nation/CoreNation.js");
 if (typeof Include === "function") Include("CoreFarms.js");
 

@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Tools/BankAllItems.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Tools/BankAllItems.cs
 
 var BankAllItems = globalThis.BankAllItems = class BankAllItems {
   constructor() {

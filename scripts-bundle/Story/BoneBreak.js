@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Story/BoneBreak.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Story/BoneBreak.cs
 if (typeof Include === "function") Include("CoreStory.js");
 
 var BoneBreak = globalThis.BoneBreak = class BoneBreak {

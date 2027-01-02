@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Story/ThirdSpell.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Story/ThirdSpell.cs
 if (typeof Include === "function") Include("CoreStory.js");
 
 var ThirdSpell = globalThis.ThirdSpell = class ThirdSpell {

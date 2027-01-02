@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Tools/TreasureChestSpam.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Tools/TreasureChestSpam.cs
 
 var TreasureChestSpam = globalThis.TreasureChestSpam = class TreasureChestSpam {
   constructor() {

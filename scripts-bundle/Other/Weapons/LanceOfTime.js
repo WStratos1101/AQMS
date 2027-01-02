@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Other/Weapons/LanceOfTime.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Other/Weapons/LanceOfTime.cs
 
 var LanceOfTime = globalThis.LanceOfTime = class LanceOfTime {
   constructor() {

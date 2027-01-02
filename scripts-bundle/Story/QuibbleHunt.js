@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Story/QuibbleHunt.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Story/QuibbleHunt.cs
 if (typeof Include === "function") Include("CoreStory.js");
 
 var QuibbleHunt = globalThis.QuibbleHunt = class QuibbleHunt {

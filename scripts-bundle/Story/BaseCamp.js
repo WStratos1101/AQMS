@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Story/BaseCamp.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Story/BaseCamp.cs
 if (typeof Include === "function") Include("CoreStory.js");
 
 var BaseCamp = globalThis.BaseCamp = class BaseCamp {

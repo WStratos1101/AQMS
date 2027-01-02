@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Dailies/MonthlyTreasureChestKeys[Mem].cs
+// Transpiled by AQMS Roslyn AST Transpiler from Dailies/MonthlyTreasureChestKeys[Mem].cs
 if (typeof Include === "function") Include("CoreDailies.js");
 
 var MonthlyTreasureChestKeys = globalThis.MonthlyTreasureChestKeys = class MonthlyTreasureChestKeys {

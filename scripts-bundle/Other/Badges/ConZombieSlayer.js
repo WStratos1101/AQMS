@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Other/Badges/ConZombieSlayer.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Other/Badges/ConZombieSlayer.cs
 if (typeof Include === "function") Include("CoreStory.js");
 
 var ConZombieSlayer = globalThis.ConZombieSlayer = class ConZombieSlayer {

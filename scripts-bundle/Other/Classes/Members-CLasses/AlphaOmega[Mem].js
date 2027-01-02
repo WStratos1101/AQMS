@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Other/Classes/Members-CLasses/AlphaOmega[Mem].cs
+// Transpiled by AQMS Roslyn AST Transpiler from Other/Classes/Members-CLasses/AlphaOmega[Mem].cs
 if (typeof Include === "function") Include("CoreFarms.js");
 if (typeof Include === "function") Include("CoreDailies.js");
 if (typeof Include === "function") Include("CoreStory.js");

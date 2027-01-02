@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Story/ThroneofDarkness/06bScarletta(TowerofMirrors).cs
+// Transpiled by AQMS Roslyn AST Transpiler from Story/ThroneofDarkness/06bScarletta(TowerofMirrors).cs
 if (typeof Include === "function") Include("CoreStory.js");
 if (typeof Include === "function") Include("CoreFarms.js");
 if (typeof Include === "function") Include("Story/ThroneofDarkness/CoreToD.js");

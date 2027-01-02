@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/Carnaval/Batista.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/Carnaval/Batista.cs
 if (typeof Include === "function") Include("CoreStory.js");
 
 var Batista = globalThis.Batista = class Batista {

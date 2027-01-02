@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/Frostvale/Nanurluk.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/Frostvale/Nanurluk.cs
 if (typeof Include === "function") Include("CoreStory.js");
 
 var Nanurluk = globalThis.Nanurluk = class Nanurluk {

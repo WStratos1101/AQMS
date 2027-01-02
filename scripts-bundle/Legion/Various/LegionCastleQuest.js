@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Legion/Various/LegionCastleQuest.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Legion/Various/LegionCastleQuest.cs
 
 var LegionCastleQuest = globalThis.LegionCastleQuest = class LegionCastleQuest {
   constructor() {

@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Story/7DeadlyDragons/Core7DD.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Story/7DeadlyDragons/Core7DD.cs
 if (typeof Include === "function") Include("CoreStory.js");
 
 var Core7DD = globalThis.Core7DD = class Core7DD {

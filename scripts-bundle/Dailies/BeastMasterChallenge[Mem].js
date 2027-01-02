@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Dailies/BeastMasterChallenge[Mem].cs
+// Transpiled by AQMS Roslyn AST Transpiler from Dailies/BeastMasterChallenge[Mem].cs
 if (typeof Include === "function") Include("CoreDailies.js");
 
 var BeastMasterChallenge = globalThis.BeastMasterChallenge = class BeastMasterChallenge {

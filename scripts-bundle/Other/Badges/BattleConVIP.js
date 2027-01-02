@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Other/Badges/BattleConVIP.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Other/Badges/BattleConVIP.cs
 if (typeof Include === "function") Include("CoreStory.js");
 if (typeof Include === "function") Include("Story/UnderGroundLab.js");
 

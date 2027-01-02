@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/HerosHeartDay/SwaggysChateau.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/HerosHeartDay/SwaggysChateau.cs
 if (typeof Include === "function") Include("CoreStory.js");
 
 var SwaggysChateau = globalThis.SwaggysChateau = class SwaggysChateau {

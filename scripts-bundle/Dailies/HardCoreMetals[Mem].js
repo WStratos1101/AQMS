@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Dailies/HardCoreMetals[Mem].cs
+// Transpiled by AQMS Roslyn AST Transpiler from Dailies/HardCoreMetals[Mem].cs
 if (typeof Include === "function") Include("CoreDailies.js");
 
 var HardCoreMetals = globalThis.HardCoreMetals = class HardCoreMetals {

@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Story/Legion/DageTheEvilIsland/01DarkFortress.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Story/Legion/DageTheEvilIsland/01DarkFortress.cs
 if (typeof Include === "function") Include("CoreStory.js");
 if (typeof Include === "function") Include("Story/Legion/DageTheEvilIsland/CoreDageTheEvilIsland.js");
 

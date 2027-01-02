@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Hollowborn/Materials/GramielsEmblem.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Hollowborn/Materials/GramielsEmblem.cs
 
 var GramielsEmblem = globalThis.GramielsEmblem = class GramielsEmblem {
   constructor() {

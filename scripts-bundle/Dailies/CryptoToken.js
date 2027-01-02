@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Dailies/CryptoToken.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Dailies/CryptoToken.cs
 if (typeof Include === "function") Include("CoreDailies.js");
 
 var CryptoToken = globalThis.CryptoToken = class CryptoToken {

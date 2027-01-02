@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Story/LordsofChaos/14Hero(ChaosFinale).cs
+// Transpiled by AQMS Roslyn AST Transpiler from Story/LordsofChaos/14Hero(ChaosFinale).cs
 if (typeof Include === "function") Include("CoreStory.js");
 if (typeof Include === "function") Include("CoreAdvanced.js");
 if (typeof Include === "function") Include("CoreFarms.js");

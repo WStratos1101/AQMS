@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Dailies/Pyromancer.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Dailies/Pyromancer.cs
 if (typeof Include === "function") Include("CoreDailies.js");
 
 var Pyromancer = globalThis.Pyromancer = class Pyromancer {

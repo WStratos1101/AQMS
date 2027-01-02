@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Other/MithrilPVPAmulet.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Other/MithrilPVPAmulet.cs
 if (typeof Include === "function") Include("CoreFarms.js");
 
 var MitrilPvPAmulet = globalThis.MitrilPvPAmulet = class MitrilPvPAmulet {

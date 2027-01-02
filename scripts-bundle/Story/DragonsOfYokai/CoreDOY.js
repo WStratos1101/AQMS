@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Story/DragonsOfYokai/CoreDOY.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Story/DragonsOfYokai/CoreDOY.cs
 if (typeof Include === "function") Include("CoreStory.js");
 
 var CoreDOY = globalThis.CoreDOY = class CoreDOY {

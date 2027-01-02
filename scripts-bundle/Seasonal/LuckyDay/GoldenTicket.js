@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/LuckyDay/GoldenTicket.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/LuckyDay/GoldenTicket.cs
 if (typeof Include === "function") Include("CoreStory.js");
 if (typeof Include === "function") Include("CoreAdvanced.js");
 if (typeof Include === "function") Include("CoreFarms.js");

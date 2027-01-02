@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/LuckyDay/Pooka.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/LuckyDay/Pooka.cs
 if (typeof Include === "function") Include("CoreStory.js");
 
 var PookaStory = globalThis.PookaStory = class PookaStory {

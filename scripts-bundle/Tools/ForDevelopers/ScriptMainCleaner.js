@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Tools/ForDevelopers/ScriptMainCleaner.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Tools/ForDevelopers/ScriptMainCleaner.cs
 
 var ScriptMainCleaner = globalThis.ScriptMainCleaner = class ScriptMainCleaner {
   constructor() {

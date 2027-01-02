@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Other/CelestialStarMageSet.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Other/CelestialStarMageSet.cs
 if (typeof Include === "function") Include("CoreStory.js");
 if (typeof Include === "function") Include("Story/SepulchureSaga/CoreSepulchure.js");
 

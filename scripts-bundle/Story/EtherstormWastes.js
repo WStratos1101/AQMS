@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Story/EtherstormWastes.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Story/EtherstormWastes.cs
 if (typeof Include === "function") Include("CoreStory.js");
 
 var EtherStormWastes = globalThis.EtherStormWastes = class EtherStormWastes {

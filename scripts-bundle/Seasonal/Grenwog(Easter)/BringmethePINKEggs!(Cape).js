@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/Grenwog(Easter)/BringmethePINKEggs!(Cape).cs
+// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/Grenwog(Easter)/BringmethePINKEggs!(Cape).cs
 
 var TheEggcubator = globalThis.TheEggcubator = class TheEggcubator {
   constructor() {

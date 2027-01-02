@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Story/ShadowVoid.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Story/ShadowVoid.cs
 if (typeof Include === "function") Include("CoreStory.js");
 
 var ShadowVoid = globalThis.ShadowVoid = class ShadowVoid {

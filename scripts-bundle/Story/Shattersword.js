@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Story/Shattersword.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Story/Shattersword.cs
 if (typeof Include === "function") Include("CoreStory.js");
 
 var Shattersword = globalThis.Shattersword = class Shattersword {

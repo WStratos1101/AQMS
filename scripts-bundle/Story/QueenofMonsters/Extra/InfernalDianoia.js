@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Story/QueenofMonsters/Extra/InfernalDianoia.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Story/QueenofMonsters/Extra/InfernalDianoia.cs
 if (typeof Include === "function") Include("CoreStory.js");
 if (typeof Include === "function") Include("Story/QueenofMonsters/Extra/CelestialPast.js");
 if (typeof Include === "function") Include("Story/QueenofMonsters/Extra/InfernalParadise.js");

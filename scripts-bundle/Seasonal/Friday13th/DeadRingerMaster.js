@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/Friday13th/DeadRingerMaster.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/Friday13th/DeadRingerMaster.cs
 
 var DeadRingerMaster = globalThis.DeadRingerMaster = class DeadRingerMaster {
   constructor() {

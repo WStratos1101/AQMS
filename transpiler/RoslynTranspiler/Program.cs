@@ -1,6 +1,7 @@
 // © 2026 Wstratos & Nguyen Gia Bao. Built on auqw/skua (MIT).
 
 using System.Diagnostics;
+using System.Security.Cryptography;
 using System.Text;
 using System.Text.Json;
 using Microsoft.CodeAnalysis;
@@ -15,6 +16,7 @@ if (args.Length < 2)
 
 string inputArg = Path.GetFullPath(args[0]);
 string outputDir = Path.GetFullPath(args[1]);
+bool writeReport = args.Any(a => a.Equals("--report", StringComparison.OrdinalIgnoreCase));
 Directory.CreateDirectory(outputDir);
 
 bool isSingleFile = File.Exists(inputArg);
@@ -36,7 +38,7 @@ List<string> csFiles = isSingleFile
         .OrderBy(x => x, StringComparer.OrdinalIgnoreCase)
         .ToList();
 
-var transpiledItems = new List<(string RelCs, string RelJs, string FullJsPath, string Name, string Category, bool HasScriptMain, List<string> Warnings)>();
+var transpiledItems = new List<(string RelCs, string RelJs, string FullJsPath, string Name, string Category, bool HasScriptMain, string Hash, List<string> Warnings)>();
 var reportEntries = new List<object>();
 int skipped = 0;
 
@@ -58,13 +60,16 @@ foreach (string file in csFiles)
 
     string jsPath = Path.Combine(outputDir, relJs);
     Directory.CreateDirectory(Path.GetDirectoryName(jsPath)!);
-    File.WriteAllText(jsPath, result.JsCode, Encoding.UTF8);
-    transpiledItems.Add((relCs, relJs, jsPath, name, category, result.HasScriptMain, result.Warnings));
+    byte[] utf8Bytes = Encoding.UTF8.GetBytes(result.JsCode);
+    File.WriteAllBytes(jsPath, utf8Bytes);
+    string hash = Convert.ToHexStringLower(SHA256.HashData(utf8Bytes))[..16];
+    transpiledItems.Add((relCs, relJs, jsPath, name, category, result.HasScriptMain, hash, result.Warnings));
 }
 
-Dictionary<string, string> syntaxErrors = BatchValidateWithAppleJsc(transpiledItems.Select(x => x.FullJsPath).ToList());
+Dictionary<string, string> syntaxErrors = BatchValidateJsSyntax(transpiledItems.Select(x => x.FullJsPath).ToList());
 
 var manifestScripts = new List<object>();
+var manifestHelpers = new List<object>();
 int passed = 0;
 int syntaxFailed = 0;
 
@@ -88,7 +93,16 @@ foreach (var item in transpiledItems)
             name = item.Name,
             category = item.Category,
             description = $"{item.Category}/{item.Name}",
-            file = item.RelJs
+            file = item.RelJs,
+            hash = item.Hash
+        });
+    }
+    else
+    {
+        manifestHelpers.Add(new
+        {
+            file = item.RelJs,
+            hash = item.Hash
         });
     }
     reportEntries.Add(new { file = item.RelCs, status = "ok", runnable = item.HasScriptMain, warnings = item.Warnings });
@@ -99,73 +113,117 @@ var manifest = new
     version = DateTime.UtcNow.ToString("yyyy.MM.dd"),
     totalFiles = passed,
     runnableCount = manifestScripts.Count,
-    scripts = manifestScripts
+    scripts = manifestScripts,
+    helpers = manifestHelpers
 };
 File.WriteAllText(
     Path.Combine(outputDir, "manifest.json"),
     JsonSerializer.Serialize(manifest, new JsonSerializerOptions { WriteIndented = true }));
 
-var report = new
+if (writeReport)
 {
-    total = csFiles.Count,
-    passed,
-    runnable = manifestScripts.Count,
-    helpers = passed - manifestScripts.Count,
-    skipped,
-    syntaxFailed,
-    entries = reportEntries
-};
-File.WriteAllText(
-    Path.Combine(outputDir, "transpile_report.json"),
-    JsonSerializer.Serialize(report, new JsonSerializerOptions { WriteIndented = true }));
+    var report = new
+    {
+        total = csFiles.Count,
+        passed,
+        runnable = manifestScripts.Count,
+        helpers = passed - manifestScripts.Count,
+        skipped,
+        syntaxFailed,
+        entries = reportEntries
+    };
+    File.WriteAllText(
+        Path.Combine(outputDir, "transpile_report.json"),
+        JsonSerializer.Serialize(report, new JsonSerializerOptions { WriteIndented = true }));
+}
 
-Console.WriteLine($"[AQMS.Transpiler] Passed: {passed}/{csFiles.Count} (Runnable: {manifestScripts.Count}, Helpers: {passed - manifestScripts.Count}), Skipped: {skipped} (SyntaxErr: {syntaxFailed}) -> {outputDir}/manifest.json");
+Console.WriteLine($"[AQMS.Transpiler] Passed: {passed}/{csFiles.Count} (Runnable: {manifestScripts.Count}, Helpers: {manifestHelpers.Count}), Skipped: {skipped} (SyntaxErr: {syntaxFailed}) -> {outputDir}/manifest.json");
 return passed > 0 || csFiles.Count == 0 ? 0 : 2;
 
-static Dictionary<string, string> BatchValidateWithAppleJsc(List<string> jsPaths)
+static Dictionary<string, string> BatchValidateJsSyntax(List<string> jsPaths)
 {
     var errors = new Dictionary<string, string>();
-    const string jsc = "/System/Library/Frameworks/JavaScriptCore.framework/Versions/Current/Helpers/jsc";
-    if (!File.Exists(jsc) || jsPaths.Count == 0)
+    if (jsPaths.Count == 0)
         return errors;
 
-    string listFile = Path.Combine(Path.GetTempPath(), $"aqms_jsc_list_{Environment.ProcessId}.json");
-    string checkerScript = Path.Combine(Path.GetTempPath(), $"aqms_jsc_check_{Environment.ProcessId}.js");
+    const string jsc = "/System/Library/Frameworks/JavaScriptCore.framework/Versions/Current/Helpers/jsc";
+    bool useJsc = File.Exists(jsc);
+    string listFile = Path.Combine(Path.GetTempPath(), $"aqms_js_list_{Environment.ProcessId}.json");
+    string checkerScript = Path.Combine(Path.GetTempPath(), $"aqms_js_check_{Environment.ProcessId}.js");
     try
     {
         File.WriteAllText(listFile, JsonSerializer.Serialize(jsPaths));
-        File.WriteAllText(checkerScript, """
-            const files = JSON.parse(read(arguments[0]));
-            const errs = {};
-            for (let i = 0; i < files.length; i++) {
-                const p = files[i];
-                try {
-                    new Function(read(p));
-                } catch (e) {
-                    errs[p] = String(e);
+        if (useJsc)
+        {
+            File.WriteAllText(checkerScript, """
+                const files = JSON.parse(read(arguments[0]));
+                const errs = {};
+                for (let i = 0; i < files.length; i++) {
+                    const p = files[i];
+                    try {
+                        new Function(read(p));
+                    } catch (e) {
+                        errs[p] = String(e);
+                    }
                 }
+                print(JSON.stringify(errs));
+                """);
+
+            var psi = new ProcessStartInfo(jsc)
+            {
+                RedirectStandardOutput = true,
+                RedirectStandardError = true,
+                UseShellExecute = false
+            };
+            psi.ArgumentList.Add(checkerScript);
+            psi.ArgumentList.Add("--");
+            psi.ArgumentList.Add(listFile);
+
+            using var proc = Process.Start(psi);
+            if (proc is null) return errors;
+            string stdout = proc.StandardOutput.ReadToEnd();
+            proc.WaitForExit(30000);
+            if (!string.IsNullOrWhiteSpace(stdout))
+            {
+                var parsed = JsonSerializer.Deserialize<Dictionary<string, string>>(stdout.Trim());
+                if (parsed is not null) return parsed;
             }
-            print(JSON.stringify(errs));
-            """);
-
-        var psi = new ProcessStartInfo(jsc)
+        }
+        else
         {
-            RedirectStandardOutput = true,
-            RedirectStandardError = true,
-            UseShellExecute = false
-        };
-        psi.ArgumentList.Add(checkerScript);
-        psi.ArgumentList.Add("--");
-        psi.ArgumentList.Add(listFile);
+            File.WriteAllText(checkerScript, """
+                const fs = require("fs");
+                const files = JSON.parse(fs.readFileSync(process.argv[2], "utf8"));
+                const errs = {};
+                for (let i = 0; i < files.length; i++) {
+                    const p = files[i];
+                    try {
+                        new Function(fs.readFileSync(p, "utf8"));
+                    } catch (e) {
+                        errs[p] = String(e);
+                    }
+                }
+                process.stdout.write(JSON.stringify(errs));
+                """);
 
-        using var proc = Process.Start(psi);
-        if (proc is null) return errors;
-        string stdout = proc.StandardOutput.ReadToEnd();
-        proc.WaitForExit(30000);
-        if (!string.IsNullOrWhiteSpace(stdout))
-        {
-            var parsed = JsonSerializer.Deserialize<Dictionary<string, string>>(stdout.Trim());
-            if (parsed is not null) return parsed;
+            var psi = new ProcessStartInfo("node")
+            {
+                RedirectStandardOutput = true,
+                RedirectStandardError = true,
+                UseShellExecute = false
+            };
+            psi.ArgumentList.Add(checkerScript);
+            psi.ArgumentList.Add(listFile);
+
+            using var proc = Process.Start(psi);
+            if (proc is null) return errors;
+            string stdout = proc.StandardOutput.ReadToEnd();
+            proc.WaitForExit(30000);
+            if (!string.IsNullOrWhiteSpace(stdout))
+            {
+                var parsed = JsonSerializer.Deserialize<Dictionary<string, string>>(stdout.Trim());
+                if (parsed is not null) return parsed;
+            }
         }
     }
     catch

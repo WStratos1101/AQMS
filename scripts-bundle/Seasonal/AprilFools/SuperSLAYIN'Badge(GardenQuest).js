@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/AprilFools/SuperSLAYIN'Badge(GardenQuest).cs
+// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/AprilFools/SuperSLAYIN'Badge(GardenQuest).cs
 if (typeof Include === "function") Include("CoreStory.js");
 
 var SuperSLAYINBadge = globalThis.SuperSLAYINBadge = class SuperSLAYINBadge {

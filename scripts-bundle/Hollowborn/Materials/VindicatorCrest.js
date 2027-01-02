@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Hollowborn/Materials/VindicatorCrest.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Hollowborn/Materials/VindicatorCrest.cs
 
 var VindicatorCrest = globalThis.VindicatorCrest = class VindicatorCrest {
   constructor() {

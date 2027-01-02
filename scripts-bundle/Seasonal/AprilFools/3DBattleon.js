@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/AprilFools/3DBattleon.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/AprilFools/3DBattleon.cs
 if (typeof Include === "function") Include("CoreStory.js");
 
 var Battleon3D = globalThis.Battleon3D = class Battleon3D {

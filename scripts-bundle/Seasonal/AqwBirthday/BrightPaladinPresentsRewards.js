@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/AqwBirthday/BrightPaladinPresentsRewards.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/AqwBirthday/BrightPaladinPresentsRewards.cs
 
 var BrightPaladinPresents = globalThis.BrightPaladinPresents = class BrightPaladinPresents {
   constructor() {

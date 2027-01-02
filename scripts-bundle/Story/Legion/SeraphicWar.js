@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Story/Legion/SeraphicWar.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Story/Legion/SeraphicWar.cs
 if (typeof Include === "function") Include("CoreStory.js");
 
 var SeraphicWar_Story = globalThis.SeraphicWar_Story = class SeraphicWar_Story {

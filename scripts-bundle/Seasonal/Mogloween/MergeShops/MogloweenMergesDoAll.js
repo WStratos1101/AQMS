@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/Mogloween/MergeShops/MogloweenMergesDoAll.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/Mogloween/MergeShops/MogloweenMergesDoAll.cs
 if (typeof Include === "function") Include("CoreAdvanced.js");
 if (typeof Include === "function") Include("Seasonal/Mogloween/MergeShops/AlnswickCastleMerge.js");
 if (typeof Include === "function") Include("Seasonal/Mogloween/MergeShops/CandiedCostumesMerge.js");

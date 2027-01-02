@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Story/Nation/VoidRefuge.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Story/Nation/VoidRefuge.cs
 if (typeof Include === "function") Include("CoreStory.js");
 
 var VoidRefuge = globalThis.VoidRefuge = class VoidRefuge {

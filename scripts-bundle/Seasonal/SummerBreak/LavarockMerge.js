@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/SummerBreak/LavarockMerge.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/SummerBreak/LavarockMerge.cs
 if (typeof Include === "function") Include("CoreFarms.js");
 if (typeof Include === "function") Include("CoreAdvanced.js");
 

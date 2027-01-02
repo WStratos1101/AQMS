@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/HerosHeartDay/WheelOfLove.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/HerosHeartDay/WheelOfLove.cs
 if (typeof Include === "function") Include("CoreStory.js");
 
 var WheeleOfLove = globalThis.WheeleOfLove = class WheeleOfLove {

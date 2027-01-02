@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Tools/YandereStalker.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Tools/YandereStalker.cs
 
 var YandereStalker = globalThis.YandereStalker = class YandereStalker {
   constructor() {

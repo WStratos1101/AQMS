@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Hollowborn/Materials/VindicatorBadge.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Hollowborn/Materials/VindicatorBadge.cs
 
 var VindicatorBadge = globalThis.VindicatorBadge = class VindicatorBadge {
   constructor() {

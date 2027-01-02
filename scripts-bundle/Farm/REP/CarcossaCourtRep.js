@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Farm/REP/CarcossaCourtRep.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Farm/REP/CarcossaCourtRep.cs
 if (typeof Include === "function") Include("CoreStory.js");
 if (typeof Include === "function") Include("CoreAdvanced.js");
 if (typeof Include === "function") Include("CoreFarms.js");

@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Dailies/ReadTheDesignNotes.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Dailies/ReadTheDesignNotes.cs
 if (typeof Include === "function") Include("CoreDailies.js");
 
 var DesignNotes = globalThis.DesignNotes = class DesignNotes {

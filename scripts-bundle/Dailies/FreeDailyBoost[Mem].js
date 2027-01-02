@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Dailies/FreeDailyBoost[Mem].cs
+// Transpiled by AQMS Roslyn AST Transpiler from Dailies/FreeDailyBoost[Mem].cs
 if (typeof Include === "function") Include("CoreDailies.js");
 
 var FreeDailyBoost = globalThis.FreeDailyBoost = class FreeDailyBoost {

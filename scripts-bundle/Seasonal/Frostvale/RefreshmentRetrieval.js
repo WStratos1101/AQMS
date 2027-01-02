@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/Frostvale/RefreshmentRetrieval.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/Frostvale/RefreshmentRetrieval.cs
 if (typeof Include === "function") Include("CoreStory.js");
 
 var RefreshmentRetrieval = globalThis.RefreshmentRetrieval = class RefreshmentRetrieval {

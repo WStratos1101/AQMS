@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Story/Lair.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Story/Lair.cs
 if (typeof Include === "function") Include("CoreStory.js");
 
 var Lair = globalThis.Lair = class Lair {

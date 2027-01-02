@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Other/Weapons/SoleBloodBladeEmpowered.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Other/Weapons/SoleBloodBladeEmpowered.cs
 if (typeof Include === "function") Include("Nation/CoreNation.js");
 
 var SoleBloodBladeEmpowered = globalThis.SoleBloodBladeEmpowered = class SoleBloodBladeEmpowered {

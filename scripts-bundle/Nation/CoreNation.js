@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Nation/CoreNation.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Nation/CoreNation.cs
 if (typeof Include === "function") Include("CoreFarms.js");
 
 var ChooseReward = globalThis.ChooseReward = { Tainted_Gem: 4769, Dark_Crystal_Shard: 4770, Diamond_of_Nulgath: 4771, Gem_of_Nulgath: 6136, Blood_Gem_of_the_Archfiend: 22332, Totem_of_Nulgath: 5357 };

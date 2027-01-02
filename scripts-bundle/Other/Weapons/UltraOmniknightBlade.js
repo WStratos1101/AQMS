@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Other/Weapons/UltraOmniknightBlade.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Other/Weapons/UltraOmniknightBlade.cs
 
 var UltraOmniKnightBlade = globalThis.UltraOmniKnightBlade = class UltraOmniKnightBlade {
   constructor() {

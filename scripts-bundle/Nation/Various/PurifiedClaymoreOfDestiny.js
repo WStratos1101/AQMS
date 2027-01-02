@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Nation/Various/PurifiedClaymoreOfDestiny.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Nation/Various/PurifiedClaymoreOfDestiny.cs
 if (typeof Include === "function") Include("CoreFarms.js");
 
 var PurifiedClaymoreOfDestiny = globalThis.PurifiedClaymoreOfDestiny = class PurifiedClaymoreOfDestiny {

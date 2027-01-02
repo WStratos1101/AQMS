@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/Carnaval/SambaFlag.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/Carnaval/SambaFlag.cs
 if (typeof Include === "function") Include("CoreStory.js");
 
 var SambasFlag = globalThis.SambasFlag = class SambasFlag {

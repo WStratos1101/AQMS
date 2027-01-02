@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Other/LoreMasterUniversityHouse.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Other/LoreMasterUniversityHouse.cs
 if (typeof Include === "function") Include("CoreFarms.js");
 
 var LoreMasterUniversity = globalThis.LoreMasterUniversity = class LoreMasterUniversity {

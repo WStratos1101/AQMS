@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/Grenwog(Easter)/BattleBunnyPlushies.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/Grenwog(Easter)/BattleBunnyPlushies.cs
 
 var BattleBunnyPlushies = globalThis.BattleBunnyPlushies = class BattleBunnyPlushies {
   constructor() {

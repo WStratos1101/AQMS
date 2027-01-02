@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/StaffBirthdays/Nulgath/VanquishTheBetrayers.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/StaffBirthdays/Nulgath/VanquishTheBetrayers.cs
 if (typeof Include === "function") Include("CoreFarms.js");
 
 var VanquishTheBetrayers = globalThis.VanquishTheBetrayers = class VanquishTheBetrayers {

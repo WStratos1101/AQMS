@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Farm/REP/GrimskullTrollingRep.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Farm/REP/GrimskullTrollingRep.cs
 if (typeof Include === "function") Include("Chaos/DrakathsArmor.js");
 if (typeof Include === "function") Include("Chaos/EternalDrakathSet.js");
 if (typeof Include === "function") Include("CoreAdvanced.js");

@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Story/Doomwood/CoreDoomwood.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Story/Doomwood/CoreDoomwood.cs
 if (typeof Include === "function") Include("CoreStory.js");
 
 var CoreDoomwood = globalThis.CoreDoomwood = class CoreDoomwood {

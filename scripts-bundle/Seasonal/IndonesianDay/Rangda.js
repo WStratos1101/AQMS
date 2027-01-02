@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/IndonesianDay/Rangda.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/IndonesianDay/Rangda.cs
 if (typeof Include === "function") Include("CoreStory.js");
 
 var RangdaSeasonal = globalThis.RangdaSeasonal = class RangdaSeasonal {

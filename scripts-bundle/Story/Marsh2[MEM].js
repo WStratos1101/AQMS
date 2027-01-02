@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Story/Marsh2[MEM].cs
+// Transpiled by AQMS Roslyn AST Transpiler from Story/Marsh2[MEM].cs
 if (typeof Include === "function") Include("CoreStory.js");
 
 var Marsh2 = globalThis.Marsh2 = class Marsh2 {

@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Story/XansLair.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Story/XansLair.cs
 if (typeof Include === "function") Include("CoreStory.js");
 
 var XansLair = globalThis.XansLair = class XansLair {

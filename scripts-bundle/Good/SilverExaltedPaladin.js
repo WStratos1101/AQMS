@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Good/SilverExaltedPaladin.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Good/SilverExaltedPaladin.cs
 if (typeof Include === "function") Include("CoreStory.js");
 
 var SEP = globalThis.SEP = class SEP {

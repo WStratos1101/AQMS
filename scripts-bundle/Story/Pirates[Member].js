@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Story/Pirates[Member].cs
+// Transpiled by AQMS Roslyn AST Transpiler from Story/Pirates[Member].cs
 if (typeof Include === "function") Include("CoreStory.js");
 
 var Pirates = globalThis.Pirates = class Pirates {

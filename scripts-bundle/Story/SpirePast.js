@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Story/SpirePast.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Story/SpirePast.cs
 if (typeof Include === "function") Include("CoreStory.js");
 
 var SpirePast = globalThis.SpirePast = class SpirePast {

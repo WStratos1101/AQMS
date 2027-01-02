@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Story/AriaGreenhouse.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Story/AriaGreenhouse.cs
 if (typeof Include === "function") Include("CoreStory.js");
 if (typeof Include === "function") Include("CoreFarms.js");
 

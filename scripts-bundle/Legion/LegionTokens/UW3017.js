@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Legion/LegionTokens/UW3017.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Legion/LegionTokens/UW3017.cs
 if (typeof Include === "function") Include("CoreFarms.js");
 if (typeof Include === "function") Include("CoreStory.js");
 if (typeof Include === "function") Include("Legion/CoreLegion.js");

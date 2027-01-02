@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from ShadowsOfWar/RGOWQuestPrereq.cs
+// Transpiled by AQMS Roslyn AST Transpiler from ShadowsOfWar/RGOWQuestPrereq.cs
 if (typeof Include === "function") Include("CoreFarms.js");
 if (typeof Include === "function") Include("Chaos/DrakathsArmor.js");
 if (typeof Include === "function") Include("Good/GearOfAwe/Awescended.js");

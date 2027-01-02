@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Ultrasv3/DependenciesUltras/UltraEnhancements.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Ultrasv3/DependenciesUltras/UltraEnhancements.cs
 if (typeof Include === "function") Include("CoreFarms.js");
 if (typeof Include === "function") Include("CoreAdvanced.js");
 

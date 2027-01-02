@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Story/Cornelis[mem].cs
+// Transpiled by AQMS Roslyn AST Transpiler from Story/Cornelis[mem].cs
 if (typeof Include === "function") Include("CoreStory.js");
 
 var Cornelis = globalThis.Cornelis = class Cornelis {

@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Story/IsleOfFotia/CoreIsleOfFotia.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Story/IsleOfFotia/CoreIsleOfFotia.cs
 if (typeof Include === "function") Include("CoreStory.js");
 
 var CoreIsleOfFotia = globalThis.CoreIsleOfFotia = class CoreIsleOfFotia {

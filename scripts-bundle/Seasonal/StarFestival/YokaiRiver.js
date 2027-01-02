@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/StarFestival/YokaiRiver.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/StarFestival/YokaiRiver.cs
 if (typeof Include === "function") Include("CoreStory.js");
 if (typeof Include === "function") Include("Seasonal/StarFestival/Akiba.js");
 

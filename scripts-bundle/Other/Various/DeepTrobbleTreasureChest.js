@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Other/Various/DeepTrobbleTreasureChest.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Other/Various/DeepTrobbleTreasureChest.cs
 
 var DeepTrobbleTreasureChest = globalThis.DeepTrobbleTreasureChest = class DeepTrobbleTreasureChest {
   constructor() {

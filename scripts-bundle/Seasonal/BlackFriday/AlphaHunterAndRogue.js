@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/BlackFriday/AlphaHunterAndRogue.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/BlackFriday/AlphaHunterAndRogue.cs
 
 var BlackFridayAlphaHunterRogue = globalThis.BlackFridayAlphaHunterRogue = class BlackFridayAlphaHunterRogue {
   constructor() {

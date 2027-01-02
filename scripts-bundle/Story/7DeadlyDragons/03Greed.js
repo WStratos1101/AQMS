@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Story/7DeadlyDragons/03Greed.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Story/7DeadlyDragons/03Greed.cs
 if (typeof Include === "function") Include("CoreStory.js");
 if (typeof Include === "function") Include("Story/7DeadlyDragons/Core7DD.js");
 

@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/Frostvale/FrostvalBarbarian.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/Frostvale/FrostvalBarbarian.cs
 if (typeof Include === "function") Include("CoreFarms.js");
 if (typeof Include === "function") Include("CoreAdvanced.js");
 if (typeof Include === "function") Include("CoreStory.js");

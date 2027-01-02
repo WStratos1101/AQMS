@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Story/DjinnGuard.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Story/DjinnGuard.cs
 if (typeof Include === "function") Include("CoreStory.js");
 if (typeof Include === "function") Include("Story/DjinnGate.js");
 

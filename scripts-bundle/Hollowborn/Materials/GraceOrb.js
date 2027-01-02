@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Hollowborn/Materials/GraceOrb.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Hollowborn/Materials/GraceOrb.cs
 
 var GraceOrb = globalThis.GraceOrb = class GraceOrb {
   constructor() {

@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Prototypes/FourHarbingers/CoreFourHarbingers.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Prototypes/FourHarbingers/CoreFourHarbingers.cs
 
 var FarmMode = globalThis.FarmMode = { Once: 0, Until_Stopped: 1, Quest_Completions: 2, Item_Quantity: 3 };
 var CoreFourHarbingers = globalThis.CoreFourHarbingers = class CoreFourHarbingers {

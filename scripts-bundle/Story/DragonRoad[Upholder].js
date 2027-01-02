@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Story/DragonRoad[Upholder].cs
+// Transpiled by AQMS Roslyn AST Transpiler from Story/DragonRoad[Upholder].cs
 if (typeof Include === "function") Include("CoreStory.js");
 
 var DragonRoad = globalThis.DragonRoad = class DragonRoad {

@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Other/Weapons/BurningBlade.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Other/Weapons/BurningBlade.cs
 
 var BurningBlade = globalThis.BurningBlade = class BurningBlade {
   constructor() {

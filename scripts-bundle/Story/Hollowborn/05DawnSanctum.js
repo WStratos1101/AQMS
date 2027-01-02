@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Story/Hollowborn/05DawnSanctum.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Story/Hollowborn/05DawnSanctum.cs
 if (typeof Include === "function") Include("CoreStory.js");
 if (typeof Include === "function") Include("Story/Hollowborn/CoreHollowbornStory.js");
 

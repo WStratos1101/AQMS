@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/Frostvale/CheckForDonatedACs.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/Frostvale/CheckForDonatedACs.cs
 if (typeof Include === "function") Include("CoreFarms.js");
 if (typeof Include === "function") Include("Army/CoreArmyLite.js");
 if (typeof Include === "function") Include("CoreDailies.js");

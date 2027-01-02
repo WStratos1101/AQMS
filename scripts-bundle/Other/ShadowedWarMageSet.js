@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Other/ShadowedWarMageSet.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Other/ShadowedWarMageSet.cs
 if (typeof Include === "function") Include("CoreFarms.js");
 
 var ShadowedWarMageSet = globalThis.ShadowedWarMageSet = class ShadowedWarMageSet {

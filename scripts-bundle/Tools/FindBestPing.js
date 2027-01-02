@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Tools/FindBestPing.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Tools/FindBestPing.cs
 
 var FindBestPing = globalThis.FindBestPing = class FindBestPing {
   constructor() {

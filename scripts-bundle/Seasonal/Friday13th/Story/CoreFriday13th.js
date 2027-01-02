@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/Friday13th/Story/CoreFriday13th.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/Friday13th/Story/CoreFriday13th.cs
 if (typeof Include === "function") Include("CoreStory.js");
 
 var CoreFriday13th = globalThis.CoreFriday13th = class CoreFriday13th {

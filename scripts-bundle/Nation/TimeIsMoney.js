@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Nation/TimeIsMoney.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Nation/TimeIsMoney.cs
 if (typeof Include === "function") Include("CoreFarms.js");
 
 var TimeIsMoney = globalThis.TimeIsMoney = class TimeIsMoney {

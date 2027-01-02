@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Other/Badges/DerpMoosefishBadge.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Other/Badges/DerpMoosefishBadge.cs
 if (typeof Include === "function") Include("CoreFarms.js");
 
 var DerpMoosefishBadge = globalThis.DerpMoosefishBadge = class DerpMoosefishBadge {

@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Other/Badges/YokaiAscension.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Other/Badges/YokaiAscension.cs
 if (typeof Include === "function") Include("CoreStory.js");
 if (typeof Include === "function") Include("Story/DragonsOfYokai/CoreDOY.js");
 

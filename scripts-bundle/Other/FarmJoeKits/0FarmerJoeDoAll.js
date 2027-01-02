@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Other/FarmJoeKits/0FarmerJoeDoAll.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Other/FarmJoeKits/0FarmerJoeDoAll.cs
 if (typeof Include === "function") Include("CoreAdvanced.js");
 if (typeof Include === "function") Include("CoreDailies.js");
 if (typeof Include === "function") Include("CoreFarms.js");

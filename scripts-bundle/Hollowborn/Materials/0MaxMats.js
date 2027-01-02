@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Hollowborn/Materials/0MaxMats.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Hollowborn/Materials/0MaxMats.cs
 if (typeof Include === "function") Include("Hollowborn/Materials/VindicatorBadge.js");
 if (typeof Include === "function") Include("Hollowborn/Materials/DeathsPower.js");
 if (typeof Include === "function") Include("Hollowborn/Materials/GraceOrb.js");

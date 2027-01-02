@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/AqwBirthday/AspiringNecromancer.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/AqwBirthday/AspiringNecromancer.cs
 if (typeof Include === "function") Include("CoreFarms.js");
 
 var AspiringNecromancer = globalThis.AspiringNecromancer = class AspiringNecromancer {

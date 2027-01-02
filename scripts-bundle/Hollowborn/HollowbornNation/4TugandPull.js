@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Hollowborn/HollowbornNation/4TugandPull.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Hollowborn/HollowbornNation/4TugandPull.cs
 if (typeof Include === "function") Include("CoreFarms.js");
 if (typeof Include === "function") Include("Nation/CoreNation.js");
 if (typeof Include === "function") Include("CoreDailies.js");

@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Story/CastleOfGlass.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Story/CastleOfGlass.cs
 if (typeof Include === "function") Include("CoreStory.js");
 
 var CastleOfGlass = globalThis.CastleOfGlass = class CastleOfGlass {

@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Story/NecroProject.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Story/NecroProject.cs
 if (typeof Include === "function") Include("CoreStory.js");
 
 var NecroProject = globalThis.NecroProject = class NecroProject {

@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/FathersDay/OneFinalTaskRewards.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/FathersDay/OneFinalTaskRewards.cs
 if (typeof Include === "function") Include("CoreStory.js");
 if (typeof Include === "function") Include("Seasonal/FathersDay/HoratioQuests.js");
 

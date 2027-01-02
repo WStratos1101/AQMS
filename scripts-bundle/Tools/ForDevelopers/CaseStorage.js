@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Tools/ForDevelopers/CaseStorage.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Tools/ForDevelopers/CaseStorage.cs
 if (typeof Include === "function") Include("CoreFarms.js");
 if (typeof Include === "function") Include("CoreAdvanced.js");
 

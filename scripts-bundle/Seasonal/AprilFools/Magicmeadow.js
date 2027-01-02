@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/AprilFools/Magicmeadow.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/AprilFools/Magicmeadow.cs
 if (typeof Include === "function") Include("CoreStory.js");
 
 var Magicmeadow = globalThis.Magicmeadow = class Magicmeadow {

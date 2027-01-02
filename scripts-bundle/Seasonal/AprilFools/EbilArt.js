@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/AprilFools/EbilArt.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/AprilFools/EbilArt.cs
 if (typeof Include === "function") Include("CoreStory.js");
 
 var EbilArt = globalThis.EbilArt = class EbilArt {

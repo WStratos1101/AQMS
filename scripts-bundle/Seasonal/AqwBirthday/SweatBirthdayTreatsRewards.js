@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/AqwBirthday/SweatBirthdayTreatsRewards.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/AqwBirthday/SweatBirthdayTreatsRewards.cs
 if (typeof Include === "function") Include("CoreFarms.js");
 
 var SweatBirthdayTreatsRewards = globalThis.SweatBirthdayTreatsRewards = class SweatBirthdayTreatsRewards {

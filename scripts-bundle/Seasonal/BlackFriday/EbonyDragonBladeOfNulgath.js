@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/BlackFriday/EbonyDragonBladeOfNulgath.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/BlackFriday/EbonyDragonBladeOfNulgath.cs
 if (typeof Include === "function") Include("CoreFarms.js");
 if (typeof Include === "function") Include("Nation/CoreNation.js");
 if (typeof Include === "function") Include("Nation/Various/DragonBlade[mem].js");

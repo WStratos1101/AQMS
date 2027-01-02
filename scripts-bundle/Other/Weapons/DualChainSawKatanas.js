@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Other/Weapons/DualChainSawKatanas.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Other/Weapons/DualChainSawKatanas.cs
 if (typeof Include === "function") Include("CoreFarms.js");
 
 var DualChainSawKatanas = globalThis.DualChainSawKatanas = class DualChainSawKatanas {

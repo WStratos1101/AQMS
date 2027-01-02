@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/BlackFriday/CreepyUndeadMonkeyQuest.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/BlackFriday/CreepyUndeadMonkeyQuest.cs
 if (typeof Include === "function") Include("CoreStory.js");
 if (typeof Include === "function") Include("Story/IsleOfFotia/CoreIsleOfFotia.js");
 

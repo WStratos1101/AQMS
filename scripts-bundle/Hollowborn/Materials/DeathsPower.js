@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Hollowborn/Materials/DeathsPower.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Hollowborn/Materials/DeathsPower.cs
 
 var DeathsPower = globalThis.DeathsPower = class DeathsPower {
   constructor() {

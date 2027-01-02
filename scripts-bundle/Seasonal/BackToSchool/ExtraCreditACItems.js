@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/BackToSchool/ExtraCreditACItems.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/BackToSchool/ExtraCreditACItems.cs
 if (typeof Include === "function") Include("CoreFarms.js");
 
 var ExtraCreditAC = globalThis.ExtraCreditAC = class ExtraCreditAC {

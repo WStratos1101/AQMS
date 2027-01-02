@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Evil/GravelynDoomFire.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Evil/GravelynDoomFire.cs
 if (typeof Include === "function") Include("CoreFarms.js");
 
 var GravelynDoomFire = globalThis.GravelynDoomFire = class GravelynDoomFire {

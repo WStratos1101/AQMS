@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/BackToSchool/YesMaam.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/BackToSchool/YesMaam.cs
 
 var YesMaam = globalThis.YesMaam = class YesMaam {
   constructor() {

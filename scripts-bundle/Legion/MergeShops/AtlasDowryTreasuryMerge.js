@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Legion/MergeShops/AtlasDowryTreasuryMerge.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Legion/MergeShops/AtlasDowryTreasuryMerge.cs
 if (typeof Include === "function") Include("CoreFarms.js");
 if (typeof Include === "function") Include("CoreAdvanced.js");
 if (typeof Include === "function") Include("CoreStory.js");

@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Story/MemetsRealm/CoreMemet.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Story/MemetsRealm/CoreMemet.cs
 if (typeof Include === "function") Include("CoreStory.js");
 
 var MemetsRealm = globalThis.MemetsRealm = class MemetsRealm {

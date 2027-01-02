@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Story/Nation/Tercessuinotlim.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Story/Nation/Tercessuinotlim.cs
 if (typeof Include === "function") Include("CoreStory.js");
 
 var Tercessuinotlim = globalThis.Tercessuinotlim = class Tercessuinotlim {

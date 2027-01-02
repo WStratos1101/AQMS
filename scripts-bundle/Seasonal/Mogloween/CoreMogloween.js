@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/Mogloween/CoreMogloween.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/Mogloween/CoreMogloween.cs
 if (typeof Include === "function") Include("CoreStory.js");
 
 var CoreMogloween = globalThis.CoreMogloween = class CoreMogloween {

@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Dailies/CyserosSuperHammer.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Dailies/CyserosSuperHammer.cs
 if (typeof Include === "function") Include("CoreDailies.js");
 
 var CyserosSuperHammer = globalThis.CyserosSuperHammer = class CyserosSuperHammer {

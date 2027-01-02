@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Other/OnePercentDrops/LowDRCapes.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Other/OnePercentDrops/LowDRCapes.cs
 if (typeof Include === "function") Include("CoreFarms.js");
 
 var Capes = globalThis.Capes = { Infinity_Shield_Cape: 0, Drakath_Wings: 1, Wings_Of_Destruction: 2, Chaotic_Champion_Wings: 3, ShadowScythe_Warlocks_Demonic_Flames: 4, ShadowScythe_Warlocks_Flames: 5, Skull_Pauldrons_of_Vordred: 6, All: 7, None: 8 };

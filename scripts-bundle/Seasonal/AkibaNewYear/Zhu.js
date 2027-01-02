@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/AkibaNewYear/Zhu.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/AkibaNewYear/Zhu.cs
 if (typeof Include === "function") Include("CoreStory.js");
 
 var Zhu = globalThis.Zhu = class Zhu {

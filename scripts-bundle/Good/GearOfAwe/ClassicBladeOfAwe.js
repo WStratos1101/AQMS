@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Good/GearOfAwe/ClassicBladeOfAwe.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Good/GearOfAwe/ClassicBladeOfAwe.cs
 if (typeof Include === "function") Include("CoreStory.js");
 if (typeof Include === "function") Include("CoreFarms.js");
 if (typeof Include === "function") Include("CoreAdvanced.js");

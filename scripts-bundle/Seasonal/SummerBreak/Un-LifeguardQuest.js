@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/SummerBreak/Un-LifeguardQuest.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/SummerBreak/Un-LifeguardQuest.cs
 
 var UnLifeGuardQuest = globalThis.UnLifeGuardQuest = class UnLifeGuardQuest {
   constructor() {

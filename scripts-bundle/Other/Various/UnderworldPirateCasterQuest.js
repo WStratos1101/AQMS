@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Other/Various/UnderworldPirateCasterQuest.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Other/Various/UnderworldPirateCasterQuest.cs
 if (typeof Include === "function") Include("CoreFarms.js");
 
 var UnderWorldPirateCasterQuset = globalThis.UnderWorldPirateCasterQuset = class UnderWorldPirateCasterQuset {

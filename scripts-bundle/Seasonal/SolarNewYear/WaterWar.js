@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/SolarNewYear/WaterWar.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/SolarNewYear/WaterWar.cs
 if (typeof Include === "function") Include("CoreStory.js");
 
 var WaterWar = globalThis.WaterWar = class WaterWar {

@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Story/ThroneofDarkness/05aSekt(ShiftingPyramid).cs
+// Transpiled by AQMS Roslyn AST Transpiler from Story/ThroneofDarkness/05aSekt(ShiftingPyramid).cs
 if (typeof Include === "function") Include("CoreStory.js");
 if (typeof Include === "function") Include("CoreFarms.js");
 if (typeof Include === "function") Include("Story/ThroneofDarkness/CoreToD.js");

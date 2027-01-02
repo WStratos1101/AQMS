@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Story/River.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Story/River.cs
 if (typeof Include === "function") Include("CoreStory.js");
 
 var River = globalThis.River = class River {

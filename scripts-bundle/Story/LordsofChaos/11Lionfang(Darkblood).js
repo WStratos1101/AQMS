@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Story/LordsofChaos/11Lionfang(Darkblood).cs
+// Transpiled by AQMS Roslyn AST Transpiler from Story/LordsofChaos/11Lionfang(Darkblood).cs
 if (typeof Include === "function") Include("CoreStory.js");
 if (typeof Include === "function") Include("CoreAdvanced.js");
 if (typeof Include === "function") Include("Story/LordsofChaos/Core13LoC.js");

@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Story/Asylum.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Story/Asylum.cs
 if (typeof Include === "function") Include("CoreStory.js");
 
 var Asylum = globalThis.Asylum = class Asylum {

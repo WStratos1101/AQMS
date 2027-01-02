@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Story/LaeWedding.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Story/LaeWedding.cs
 if (typeof Include === "function") Include("CoreStory.js");
 
 var LaeWedding = globalThis.LaeWedding = class LaeWedding {

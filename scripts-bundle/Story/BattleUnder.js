@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Story/BattleUnder.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Story/BattleUnder.cs
 if (typeof Include === "function") Include("CoreStory.js");
 
 var BattleUnder = globalThis.BattleUnder = class BattleUnder {

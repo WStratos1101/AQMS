@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Nation/Materials/GemofNulgath.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Nation/Materials/GemofNulgath.cs
 if (typeof Include === "function") Include("CoreFarms.js");
 if (typeof Include === "function") Include("Nation/CoreNation.js");
 

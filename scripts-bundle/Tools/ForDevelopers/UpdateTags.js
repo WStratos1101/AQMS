@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Tools/ForDevelopers/UpdateTags.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Tools/ForDevelopers/UpdateTags.cs
 
 var UpdateTags = globalThis.UpdateTags = class UpdateTags {
   constructor() {

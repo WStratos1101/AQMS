@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/HerosHeartDay/Fezzini.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/HerosHeartDay/Fezzini.cs
 if (typeof Include === "function") Include("CoreStory.js");
 
 var FezziniStory = globalThis.FezziniStory = class FezziniStory {

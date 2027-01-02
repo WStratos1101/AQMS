@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/Mogloween/MergeShops/TricktownMerge.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/Mogloween/MergeShops/TricktownMerge.cs
 if (typeof Include === "function") Include("CoreFarms.js");
 if (typeof Include === "function") Include("CoreStory.js");
 if (typeof Include === "function") Include("CoreAdvanced.js");

@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Other/Materials/DarknessShard.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Other/Materials/DarknessShard.cs
 if (typeof Include === "function") Include("CoreFarms.js");
 if (typeof Include === "function") Include("CoreDailies.js");
 

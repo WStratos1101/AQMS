@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Story/BeleensDream.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Story/BeleensDream.cs
 if (typeof Include === "function") Include("CoreStory.js");
 
 var BeleensDream = globalThis.BeleensDream = class BeleensDream {

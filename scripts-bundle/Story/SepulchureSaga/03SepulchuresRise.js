@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Story/SepulchureSaga/03SepulchuresRise.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Story/SepulchureSaga/03SepulchuresRise.cs
 if (typeof Include === "function") Include("CoreStory.js");
 if (typeof Include === "function") Include("Story/SepulchureSaga/CoreSepulchure.js");
 

@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Story/Doomwood/Part1/6MadScientistLab.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Story/Doomwood/Part1/6MadScientistLab.cs
 if (typeof Include === "function") Include("CoreStory.js");
 if (typeof Include === "function") Include("Story/Doomwood/CoreDoomwood.js");
 

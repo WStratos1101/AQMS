@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Story/ShadowVault.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Story/ShadowVault.cs
 if (typeof Include === "function") Include("CoreStory.js");
 
 var ShadowVault = globalThis.ShadowVault = class ShadowVault {

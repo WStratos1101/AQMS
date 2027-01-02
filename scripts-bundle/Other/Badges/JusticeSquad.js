@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Other/Badges/JusticeSquad.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Other/Badges/JusticeSquad.cs
 
 var JusticeSquadBadge = globalThis.JusticeSquadBadge = class JusticeSquadBadge {
   constructor() {

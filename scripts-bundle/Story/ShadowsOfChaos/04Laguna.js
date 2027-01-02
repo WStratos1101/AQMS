@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Story/ShadowsOfChaos/04Laguna.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Story/ShadowsOfChaos/04Laguna.cs
 if (typeof Include === "function") Include("CoreStory.js");
 if (typeof Include === "function") Include("CoreFarms.js");
 if (typeof Include === "function") Include("CoreAdvanced.js");

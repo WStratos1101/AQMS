@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Other/OnePercentDrops/LowDRArmors.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Other/OnePercentDrops/LowDRArmors.cs
 if (typeof Include === "function") Include("CoreFarms.js");
 
 var Armors = globalThis.Armors = { Dark_FrostSpawn_Mage: 0, Feral_DoomKnight: 1, Alteons_Royal_Armor: 2, Dracolich_Destroyer: 3, Asherion_Armor: 4, Lore_Golem: 5, All: 6, None: 7 };

@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Story/QueenReign.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Story/QueenReign.cs
 if (typeof Include === "function") Include("CoreStory.js");
 
 var QueenReign = globalThis.QueenReign = class QueenReign {

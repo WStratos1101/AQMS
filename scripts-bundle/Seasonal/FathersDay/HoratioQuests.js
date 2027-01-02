@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/FathersDay/HoratioQuests.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/FathersDay/HoratioQuests.cs
 if (typeof Include === "function") Include("CoreStory.js");
 
 var HoratioQuests = globalThis.HoratioQuests = class HoratioQuests {

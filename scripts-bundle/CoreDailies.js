@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from CoreDailies.cs
+// Transpiled by AQMS Roslyn AST Transpiler from CoreDailies.cs
 
 var frGift = globalThis.frGift = { Roses: 76272, Lilies: 76273, Tulips: 76274, Sunflowers: 76275, Chrysanthemums: 76276, Orchids: 76277, Apples: 76278, Oranges: 76279, Bananas: 76280, Strawberries: 76281, Grapes: 76282, Melons: 76283, Diamonds: 76284, Emeralds: 76285, Rubies: 76286, Sapphires: 76287, Opals: 76288, Turqoise: 76289, Chaos_Diemond: 76355, A_Fish: 76322, Cracked_Opal: 76657, Blood_Roseberry: 76658 };
 var MineCraftingMetalsEnum = globalThis.MineCraftingMetalsEnum = { Aluminum: 11608, Barium: 11932, Gold: 12157, Iron: 12263, Copper: 12297, Silver: 12308, Platinum: 12315 };

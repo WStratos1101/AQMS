@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Other/Classes/ArcanaInvoker[Non-Insignia].cs
+// Transpiled by AQMS Roslyn AST Transpiler from Other/Classes/ArcanaInvoker[Non-Insignia].cs
 if (typeof Include === "function") Include("CoreFarms.js");
 if (typeof Include === "function") Include("CoreAdvanced.js");
 if (typeof Include === "function") Include("CoreStory.js");

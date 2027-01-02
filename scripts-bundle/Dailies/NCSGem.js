@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Dailies/NCSGem.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Dailies/NCSGem.cs
 if (typeof Include === "function") Include("CoreDailies.js");
 
 var NCSGem = globalThis.NCSGem = class NCSGem {

@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Story/CrashSite.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Story/CrashSite.cs
 if (typeof Include === "function") Include("CoreStory.js");
 
 var CrashSite = globalThis.CrashSite = class CrashSite {

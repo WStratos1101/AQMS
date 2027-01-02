@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Tools/MemoryLeakAudit/MemoryLeakAudit.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Tools/MemoryLeakAudit/MemoryLeakAudit.cs
 
 var MemoryLeakAudit = globalThis.MemoryLeakAudit = class MemoryLeakAudit {
   constructor() {

@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Story/AgeOfRuin/03SunlightZone.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Story/AgeOfRuin/03SunlightZone.cs
 if (typeof Include === "function") Include("CoreStory.js");
 if (typeof Include === "function") Include("CoreFarms.js");
 if (typeof Include === "function") Include("CoreAdvanced.js");

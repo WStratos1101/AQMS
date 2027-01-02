@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/ObrigadoBrasil/IaraStory.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/ObrigadoBrasil/IaraStory.cs
 if (typeof Include === "function") Include("CoreStory.js");
 
 var Iara = globalThis.Iara = class Iara {

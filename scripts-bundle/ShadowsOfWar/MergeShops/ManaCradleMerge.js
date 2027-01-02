@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from ShadowsOfWar/MergeShops/ManaCradleMerge.cs
+// Transpiled by AQMS Roslyn AST Transpiler from ShadowsOfWar/MergeShops/ManaCradleMerge.cs
 if (typeof Include === "function") Include("CoreFarms.js");
 if (typeof Include === "function") Include("CoreAdvanced.js");
 if (typeof Include === "function") Include("CoreStory.js");

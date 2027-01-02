@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Dailies/PearlOfNulgath.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Dailies/PearlOfNulgath.cs
 if (typeof Include === "function") Include("CoreDailies.js");
 
 var PearlOfNulgath = globalThis.PearlOfNulgath = class PearlOfNulgath {

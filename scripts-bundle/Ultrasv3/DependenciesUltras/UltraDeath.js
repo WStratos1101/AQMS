@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Ultrasv3/DependenciesUltras/UltraDeath.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Ultrasv3/DependenciesUltras/UltraDeath.cs
 if (typeof Include === "function") Include("Ultrasv3/DependenciesUltras/CoreUltrav3.js");
 if (typeof Include === "function") Include("Ultrasv3/DependenciesUltras/UltraWaitForArmy.js");
 

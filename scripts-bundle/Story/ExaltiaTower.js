@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Story/ExaltiaTower.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Story/ExaltiaTower.cs
 if (typeof Include === "function") Include("CoreStory.js");
 
 var ExaltiaTower = globalThis.ExaltiaTower = class ExaltiaTower {

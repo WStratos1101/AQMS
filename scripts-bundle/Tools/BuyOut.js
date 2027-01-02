@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Tools/BuyOut.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Tools/BuyOut.cs
 if (typeof Include === "function") Include("CoreFarms.js");
 
 var BuyEnums = globalThis.BuyEnums = { all: 0, zero_ac_only: 1, zero_ac_and_gold: 2, gold_only: 3 };

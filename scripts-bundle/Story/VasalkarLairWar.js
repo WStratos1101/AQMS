@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Story/VasalkarLairWar.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Story/VasalkarLairWar.cs
 if (typeof Include === "function") Include("CoreStory.js");
 
 var LairWar = globalThis.LairWar = class LairWar {

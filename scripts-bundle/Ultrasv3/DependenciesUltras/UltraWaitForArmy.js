@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Ultrasv3/DependenciesUltras/UltraWaitForArmy.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Ultrasv3/DependenciesUltras/UltraWaitForArmy.cs
 if (typeof Include === "function") Include("CoreAdvanced.js");
 
 var UltraWaitForArmy = globalThis.UltraWaitForArmy = class UltraWaitForArmy {

@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Ultras/DarkCarnax.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Ultras/DarkCarnax.cs
 if (typeof Include === "function") Include("Ultras/CoreEngine.js");
 if (typeof Include === "function") Include("Ultras/CoreUltra.js");
 if (typeof Include === "function") Include("CoreStory.js");

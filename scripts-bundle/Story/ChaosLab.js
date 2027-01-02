@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Story/ChaosLab.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Story/ChaosLab.cs
 if (typeof Include === "function") Include("CoreStory.js");
 
 var ChaosLabStory = globalThis.ChaosLabStory = class ChaosLabStory {

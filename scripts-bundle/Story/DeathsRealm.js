@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Story/DeathsRealm.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Story/DeathsRealm.cs
 if (typeof Include === "function") Include("CoreStory.js");
 
 var DeathsRealm = globalThis.DeathsRealm = class DeathsRealm {

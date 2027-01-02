@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Story/FrozenNorthlands.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Story/FrozenNorthlands.cs
 if (typeof Include === "function") Include("CoreStory.js");
 
 var FrozenNorthlands = globalThis.FrozenNorthlands = class FrozenNorthlands {

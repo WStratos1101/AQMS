@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Other/Classes/GrimNecromancer[600kAC].cs
+// Transpiled by AQMS Roslyn AST Transpiler from Other/Classes/GrimNecromancer[600kAC].cs
 if (typeof Include === "function") Include("CoreStory.js");
 if (typeof Include === "function") Include("CoreFarms.js");
 if (typeof Include === "function") Include("CoreAdvanced.js");

@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Story/Legion/DageTheEvilIsland/03LegionCrypt.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Story/Legion/DageTheEvilIsland/03LegionCrypt.cs
 if (typeof Include === "function") Include("CoreStory.js");
 if (typeof Include === "function") Include("Story/Legion/DageTheEvilIsland/CoreDageTheEvilIsland.js");
 

@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Other/Weapons/GuardianOfSpiritsBlade.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Other/Weapons/GuardianOfSpiritsBlade.cs
 
 var GuardianOfSpiritsBlade = globalThis.GuardianOfSpiritsBlade = class GuardianOfSpiritsBlade {
   constructor() {

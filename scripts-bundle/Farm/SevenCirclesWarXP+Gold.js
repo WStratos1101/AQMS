@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Farm/SevenCirclesWarXP+Gold.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Farm/SevenCirclesWarXP+Gold.cs
 if (typeof Include === "function") Include("CoreFarms.js");
 if (typeof Include === "function") Include("CoreAdvanced.js");
 if (typeof Include === "function") Include("CoreStory.js");

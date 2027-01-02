@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Story/Legion/SevenCircles(War).cs
+// Transpiled by AQMS Roslyn AST Transpiler from Story/Legion/SevenCircles(War).cs
 if (typeof Include === "function") Include("CoreStory.js");
 
 var SevenCircles = globalThis.SevenCircles = class SevenCircles {

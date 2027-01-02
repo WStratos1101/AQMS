@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Other/Badges/WorldCup.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Other/Badges/WorldCup.cs
 if (typeof Include === "function") Include("CoreFarms.js");
 
 var WorldCup = globalThis.WorldCup = class WorldCup {

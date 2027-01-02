@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Dailies/WheelofDoom.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Dailies/WheelofDoom.cs
 if (typeof Include === "function") Include("CoreDailies.js");
 
 var WheelofDoom = globalThis.WheelofDoom = class WheelofDoom {

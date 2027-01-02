@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/Mogloween/MergeShops/WalpurgaWitchWares.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/Mogloween/MergeShops/WalpurgaWitchWares.cs
 if (typeof Include === "function") Include("CoreFarms.js");
 if (typeof Include === "function") Include("CoreAdvanced.js");
 if (typeof Include === "function") Include("Seasonal/Mogloween/CoreMogloween.js");

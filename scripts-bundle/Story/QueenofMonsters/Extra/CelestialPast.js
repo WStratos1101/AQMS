@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Story/QueenofMonsters/Extra/CelestialPast.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Story/QueenofMonsters/Extra/CelestialPast.cs
 if (typeof Include === "function") Include("CoreStory.js");
 
 var CelestialPast = globalThis.CelestialPast = class CelestialPast {

@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Story/Friendship.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Story/Friendship.cs
 if (typeof Include === "function") Include("CoreStory.js");
 
 var Friendship = globalThis.Friendship = class Friendship {

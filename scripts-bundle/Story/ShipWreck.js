@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Story/ShipWreck.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Story/ShipWreck.cs
 if (typeof Include === "function") Include("CoreStory.js");
 
 var ShipWreck = globalThis.ShipWreck = class ShipWreck {

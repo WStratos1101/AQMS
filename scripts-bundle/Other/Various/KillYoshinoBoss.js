@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Other/Various/KillYoshinoBoss.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Other/Various/KillYoshinoBoss.cs
 if (typeof Include === "function") Include("CoreAdvanced.js");
 if (typeof Include === "function") Include("CoreFarms.js");
 

@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Other/ZodiacQuests/PiscesVenarisMaterRewards.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Other/ZodiacQuests/PiscesVenarisMaterRewards.cs
 if (typeof Include === "function") Include("CoreFarms.js");
 
 var PiscesVenarisMater = globalThis.PiscesVenarisMater = class PiscesVenarisMater {

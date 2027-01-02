@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Story/TowerOfDoom.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Story/TowerOfDoom.cs
 
 var TowerOfDoom = globalThis.TowerOfDoom = class TowerOfDoom {
   constructor() {

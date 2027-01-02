@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/Frostvale/Story/04SnowyVale.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/Frostvale/Story/04SnowyVale.cs
 if (typeof Include === "function") Include("CoreStory.js");
 if (typeof Include === "function") Include("Story/Glacera.js");
 if (typeof Include === "function") Include("Seasonal/Frostvale/Story/CoreFrostvale.js");

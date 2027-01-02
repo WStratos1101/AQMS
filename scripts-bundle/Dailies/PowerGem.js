@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Dailies/PowerGem.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Dailies/PowerGem.cs
 if (typeof Include === "function") Include("CoreDailies.js");
 
 var PowerGem = globalThis.PowerGem = class PowerGem {

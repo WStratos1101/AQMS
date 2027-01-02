@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Other/MergeShops/WhiteTigerPointMerge.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Other/MergeShops/WhiteTigerPointMerge.cs
 if (typeof Include === "function") Include("CoreFarms.js");
 if (typeof Include === "function") Include("Story/Oasis/CoreOasis.js");
 if (typeof Include === "function") Include("Story/LordsofChaos/Core13LoC.js");

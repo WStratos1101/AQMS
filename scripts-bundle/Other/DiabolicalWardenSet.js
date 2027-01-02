@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Other/DiabolicalWardenSet.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Other/DiabolicalWardenSet.cs
 if (typeof Include === "function") Include("CoreFarms.js");
 
 var DiabolicalWarden = globalThis.DiabolicalWarden = class DiabolicalWarden {

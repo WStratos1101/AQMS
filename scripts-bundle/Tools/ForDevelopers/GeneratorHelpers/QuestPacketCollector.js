@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Tools/ForDevelopers/GeneratorHelpers/QuestPacketCollector.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Tools/ForDevelopers/GeneratorHelpers/QuestPacketCollector.cs
 if (typeof Include === "function") Include("Tools/ForDevelopers/GeneratorHelpers/GenerateSupportUtils.js");
 
 var QuestPacketCollector = globalThis.QuestPacketCollector = class QuestPacketCollector {

@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Tools/ForDevelopers/SummarizeStatistics.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Tools/ForDevelopers/SummarizeStatistics.cs
 
 var SummarizeStats = globalThis.SummarizeStats = class SummarizeStats {
   constructor() {

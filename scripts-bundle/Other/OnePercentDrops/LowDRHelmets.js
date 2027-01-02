@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Other/OnePercentDrops/LowDRHelmets.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Other/OnePercentDrops/LowDRHelmets.cs
 if (typeof Include === "function") Include("CoreFarms.js");
 
 var Helmets = globalThis.Helmets = { Sekts_Mummys_Hat: 0, Dracolich_Destroyer_Mask: 1, Asherion_Helmet: 2, Drakath_Mask: 3, Monster_Queens_Locks: 4, Monster_Queens_Malicious_Morph: 5, Reapers_Morph: 6, Reapers_Scream: 7, Reapers_Visage: 8, All: 9, None: 10 };

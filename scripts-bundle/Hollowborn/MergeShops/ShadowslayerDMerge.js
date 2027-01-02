@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Hollowborn/MergeShops/ShadowslayerDMerge.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Hollowborn/MergeShops/ShadowslayerDMerge.cs
 if (typeof Include === "function") Include("CoreStory.js");
 if (typeof Include === "function") Include("CoreFarms.js");
 if (typeof Include === "function") Include("CoreAdvanced.js");

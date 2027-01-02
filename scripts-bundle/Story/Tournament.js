@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Story/Tournament.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Story/Tournament.cs
 if (typeof Include === "function") Include("CoreStory.js");
 
 var Tournament = globalThis.Tournament = class Tournament {

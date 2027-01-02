@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/AqwBirthday/20thAnniversary.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/AqwBirthday/20thAnniversary.cs
 if (typeof Include === "function") Include("CoreStory.js");
 
 var AnniversaryofDoom = globalThis.AnniversaryofDoom = class AnniversaryofDoom {

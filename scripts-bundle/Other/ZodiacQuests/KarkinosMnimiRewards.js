@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Other/ZodiacQuests/KarkinosMnimiRewards.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Other/ZodiacQuests/KarkinosMnimiRewards.cs
 
 var KarkinosMnimi = globalThis.KarkinosMnimi = class KarkinosMnimi {
   constructor() {

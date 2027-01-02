@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Story/Nation/Bamboozle.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Story/Nation/Bamboozle.cs
 if (typeof Include === "function") Include("CoreStory.js");
 if (typeof Include === "function") Include("Story/BattleUnder.js");
 

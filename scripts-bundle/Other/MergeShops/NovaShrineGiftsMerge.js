@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Other/MergeShops/NovaShrineGiftsMerge.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Other/MergeShops/NovaShrineGiftsMerge.cs
 if (typeof Include === "function") Include("Chaos/AscendedDrakathGear.js");
 if (typeof Include === "function") Include("Chaos/DrakathsArmor.js");
 if (typeof Include === "function") Include("CoreAdvanced.js");

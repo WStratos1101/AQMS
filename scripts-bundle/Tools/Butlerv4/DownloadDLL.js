@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Tools/Butlerv4/DownloadDLL.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Tools/Butlerv4/DownloadDLL.cs
 
 var DownloadDLL = globalThis.DownloadDLL = class DownloadDLL {
   constructor() {

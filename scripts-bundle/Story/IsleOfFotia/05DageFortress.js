@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Story/IsleOfFotia/05DageFortress.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Story/IsleOfFotia/05DageFortress.cs
 if (typeof Include === "function") Include("CoreStory.js");
 if (typeof Include === "function") Include("Story/IsleOfFotia/CoreIsleOfFotia.js");
 

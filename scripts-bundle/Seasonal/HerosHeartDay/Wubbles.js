@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/HerosHeartDay/Wubbles.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/HerosHeartDay/Wubbles.cs
 if (typeof Include === "function") Include("CoreStory.js");
 
 var Wubbles = globalThis.Wubbles = class Wubbles {

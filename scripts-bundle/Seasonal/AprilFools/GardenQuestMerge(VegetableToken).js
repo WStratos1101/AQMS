@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/AprilFools/GardenQuestMerge(VegetableToken).cs
+// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/AprilFools/GardenQuestMerge(VegetableToken).cs
 
 var GardenQuestMerge = globalThis.GardenQuestMerge = class GardenQuestMerge {
   constructor() {

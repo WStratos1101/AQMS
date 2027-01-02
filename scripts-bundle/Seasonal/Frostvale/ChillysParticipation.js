@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/Frostvale/ChillysParticipation.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/Frostvale/ChillysParticipation.cs
 if (typeof Include === "function") Include("CoreFarms.js");
 
 var ChillysQuest = globalThis.ChillysQuest = class ChillysQuest {

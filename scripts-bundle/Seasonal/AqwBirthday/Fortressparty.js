@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/AqwBirthday/Fortressparty.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/AqwBirthday/Fortressparty.cs
 if (typeof Include === "function") Include("CoreStory.js");
 
 var Fortressparty = globalThis.Fortressparty = class Fortressparty {

@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Dailies/TenacityChallenge.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Dailies/TenacityChallenge.cs
 if (typeof Include === "function") Include("CoreDailies.js");
 
 var TenacityChallenge = globalThis.TenacityChallenge = class TenacityChallenge {

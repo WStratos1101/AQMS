@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Story/Cleric.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Story/Cleric.cs
 if (typeof Include === "function") Include("CoreStory.js");
 
 var Cleric = globalThis.Cleric = class Cleric {

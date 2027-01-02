@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Story/BloodMoon.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Story/BloodMoon.cs
 if (typeof Include === "function") Include("CoreStory.js");
 
 var BloodMoon = globalThis.BloodMoon = class BloodMoon {

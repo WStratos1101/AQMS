@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Other/Badges/Stubborn.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Other/Badges/Stubborn.cs
 
 var Stubborn = globalThis.Stubborn = class Stubborn {
   constructor() {

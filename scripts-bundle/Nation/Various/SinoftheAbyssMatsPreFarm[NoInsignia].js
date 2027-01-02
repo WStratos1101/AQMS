@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Nation/Various/SinoftheAbyssMatsPreFarm[NoInsignia].cs
+// Transpiled by AQMS Roslyn AST Transpiler from Nation/Various/SinoftheAbyssMatsPreFarm[NoInsignia].cs
 if (typeof Include === "function") Include("CoreFarms.js");
 if (typeof Include === "function") Include("CoreAdvanced.js");
 if (typeof Include === "function") Include("Nation/CoreNation.js");

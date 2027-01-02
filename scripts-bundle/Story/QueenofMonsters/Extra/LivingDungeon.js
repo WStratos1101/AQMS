@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Story/QueenofMonsters/Extra/LivingDungeon.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Story/QueenofMonsters/Extra/LivingDungeon.cs
 if (typeof Include === "function") Include("CoreStory.js");
 
 var LivingDungeon = globalThis.LivingDungeon = class LivingDungeon {

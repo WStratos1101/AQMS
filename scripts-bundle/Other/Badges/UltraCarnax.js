@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Other/Badges/UltraCarnax.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Other/Badges/UltraCarnax.cs
 if (typeof Include === "function") Include("CoreStory.js");
 
 var UltraCarnaxBadge = globalThis.UltraCarnaxBadge = class UltraCarnaxBadge {

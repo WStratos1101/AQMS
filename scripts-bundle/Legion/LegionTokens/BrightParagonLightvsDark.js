@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Legion/LegionTokens/BrightParagonLightvsDark.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Legion/LegionTokens/BrightParagonLightvsDark.cs
 if (typeof Include === "function") Include("CoreFarms.js");
 if (typeof Include === "function") Include("CoreStory.js");
 if (typeof Include === "function") Include("Legion/CoreLegion.js");

@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Darkon/MergeShops/EridaniMerge.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Darkon/MergeShops/EridaniMerge.cs
 if (typeof Include === "function") Include("CoreFarms.js");
 if (typeof Include === "function") Include("CoreStory.js");
 if (typeof Include === "function") Include("CoreAdvanced.js");

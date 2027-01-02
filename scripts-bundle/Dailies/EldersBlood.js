@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Dailies/EldersBlood.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Dailies/EldersBlood.cs
 if (typeof Include === "function") Include("CoreDailies.js");
 
 var EldersBlood = globalThis.EldersBlood = class EldersBlood {

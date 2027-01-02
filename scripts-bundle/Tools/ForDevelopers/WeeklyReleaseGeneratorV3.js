@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Tools/ForDevelopers/WeeklyReleaseGeneratorV3.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Tools/ForDevelopers/WeeklyReleaseGeneratorV3.cs
 if (typeof Include === "function") Include("CoreStory.js");
 if (typeof Include === "function") Include("Tools/ForDevelopers/GeneratorHelpers/DropPacketCollector.js");
 if (typeof Include === "function") Include("Tools/ForDevelopers/GeneratorHelpers/LocationSwfQuestReader.js");

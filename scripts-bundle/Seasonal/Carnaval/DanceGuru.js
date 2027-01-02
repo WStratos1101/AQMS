@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/Carnaval/DanceGuru.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/Carnaval/DanceGuru.cs
 if (typeof Include === "function") Include("CoreStory.js");
 
 var DanceGuru = globalThis.DanceGuru = class DanceGuru {

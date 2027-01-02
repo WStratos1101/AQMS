@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/AkibaNewYear/GongJiZhanshiSet.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/AkibaNewYear/GongJiZhanshiSet.cs
 if (typeof Include === "function") Include("CoreStory.js");
 
 var GongJiZhanshiSet = globalThis.GongJiZhanshiSet = class GongJiZhanshiSet {

@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Story/DragonFableOrigins.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Story/DragonFableOrigins.cs
 if (typeof Include === "function") Include("CoreStory.js");
 
 var DragonFableOrigins = globalThis.DragonFableOrigins = class DragonFableOrigins {

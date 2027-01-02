@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Hollowborn/GiftsoftheCryomancer.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Hollowborn/GiftsoftheCryomancer.cs
 if (typeof Include === "function") Include("CoreFarms.js");
 
 var GiftsoftheCryomancer = globalThis.GiftsoftheCryomancer = class GiftsoftheCryomancer {

@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Other/Pets/CursedWazikashi.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Other/Pets/CursedWazikashi.cs
 if (typeof Include === "function") Include("CoreAdvanced.js");
 if (typeof Include === "function") Include("CoreFarms.js");
 

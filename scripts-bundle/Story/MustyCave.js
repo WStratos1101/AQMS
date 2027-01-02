@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Story/MustyCave.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Story/MustyCave.cs
 if (typeof Include === "function") Include("CoreStory.js");
 
 var MustyCave = globalThis.MustyCave = class MustyCave {

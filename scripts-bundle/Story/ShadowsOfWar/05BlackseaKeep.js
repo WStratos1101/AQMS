@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Story/ShadowsOfWar/05BlackseaKeep.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Story/ShadowsOfWar/05BlackseaKeep.cs
 if (typeof Include === "function") Include("CoreStory.js");
 if (typeof Include === "function") Include("CoreFarms.js");
 if (typeof Include === "function") Include("CoreAdvanced.js");

@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Other/TyroniusWeddingGift.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Other/TyroniusWeddingGift.cs
 if (typeof Include === "function") Include("CoreFarms.js");
 
 var TyroniusWeddingGift = globalThis.TyroniusWeddingGift = class TyroniusWeddingGift {

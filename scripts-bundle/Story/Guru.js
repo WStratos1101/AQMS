@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Story/Guru.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Story/Guru.cs
 if (typeof Include === "function") Include("CoreStory.js");
 
 var Guru = globalThis.Guru = class Guru {

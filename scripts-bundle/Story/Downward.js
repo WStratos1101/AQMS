@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Story/Downward.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Story/Downward.cs
 if (typeof Include === "function") Include("CoreStory.js");
 
 var Downward = globalThis.Downward = class Downward {

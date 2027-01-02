@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Other/RevontheusSet.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Other/RevontheusSet.cs
 
 var RevontheusSet = globalThis.RevontheusSet = class RevontheusSet {
   constructor() {

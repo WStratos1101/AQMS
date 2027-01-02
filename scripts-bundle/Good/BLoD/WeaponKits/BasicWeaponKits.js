@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Good/BLoD/WeaponKits/BasicWeaponKits.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Good/BLoD/WeaponKits/BasicWeaponKits.cs
 if (typeof Include === "function") Include("CoreFarms.js");
 if (typeof Include === "function") Include("CoreDailies.js");
 if (typeof Include === "function") Include("CoreStory.js");

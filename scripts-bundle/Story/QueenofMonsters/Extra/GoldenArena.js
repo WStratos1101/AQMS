@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Story/QueenofMonsters/Extra/GoldenArena.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Story/QueenofMonsters/Extra/GoldenArena.cs
 if (typeof Include === "function") Include("CoreStory.js");
 
 var GoldenArena = globalThis.GoldenArena = class GoldenArena {

@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Story/Fireisland/CoreFireisland.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Story/Fireisland/CoreFireisland.cs
 if (typeof Include === "function") Include("CoreStory.js");
 
 var CoreFireIsland = globalThis.CoreFireIsland = class CoreFireIsland {

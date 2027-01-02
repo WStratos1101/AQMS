@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Other/Badges/6thBirthdaySavior.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Other/Badges/6thBirthdaySavior.cs
 if (typeof Include === "function") Include("CoreStory.js");
 if (typeof Include === "function") Include("Story/Artixpointe.js");
 

@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Story/ElegyofMadness(Darkon)/DarkonGarden.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Story/ElegyofMadness(Darkon)/DarkonGarden.cs
 if (typeof Include === "function") Include("CoreStory.js");
 
 var DarkonGarden = globalThis.DarkonGarden = class DarkonGarden {

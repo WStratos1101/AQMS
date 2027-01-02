@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Story/Nation/FiendPast.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Story/Nation/FiendPast.cs
 if (typeof Include === "function") Include("CoreStory.js");
 
 var FiendPast = globalThis.FiendPast = class FiendPast {

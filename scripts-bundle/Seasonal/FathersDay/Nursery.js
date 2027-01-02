@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/FathersDay/Nursery.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/FathersDay/Nursery.cs
 if (typeof Include === "function") Include("CoreStory.js");
 
 var Nursery = globalThis.Nursery = class Nursery {

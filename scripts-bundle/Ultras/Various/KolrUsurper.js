@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Ultras/Various/KolrUsurper.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Ultras/Various/KolrUsurper.cs
 if (typeof Include === "function") Include("CoreAdvanced.js");
 if (typeof Include === "function") Include("Ultras/CoreUltra.js");
 

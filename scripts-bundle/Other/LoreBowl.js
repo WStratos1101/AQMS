@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Other/LoreBowl.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Other/LoreBowl.cs
 if (typeof Include === "function") Include("CoreFarms.js");
 
 var LoreBowl = globalThis.LoreBowl = class LoreBowl {

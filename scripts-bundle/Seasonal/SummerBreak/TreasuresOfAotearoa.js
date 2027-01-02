@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/SummerBreak/TreasuresOfAotearoa.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/SummerBreak/TreasuresOfAotearoa.cs
 
 var TreasuresOfAotearoa = globalThis.TreasuresOfAotearoa = class TreasuresOfAotearoa {
   constructor() {

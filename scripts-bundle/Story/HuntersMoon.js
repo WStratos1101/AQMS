@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Story/HuntersMoon.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Story/HuntersMoon.cs
 if (typeof Include === "function") Include("CoreStory.js");
 
 var HuntersMoon = globalThis.HuntersMoon = class HuntersMoon {

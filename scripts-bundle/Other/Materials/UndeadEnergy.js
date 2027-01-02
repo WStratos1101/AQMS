@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Other/Materials/UndeadEnergy.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Other/Materials/UndeadEnergy.cs
 if (typeof Include === "function") Include("CoreFarms.js");
 
 var UndeadEnergy = globalThis.UndeadEnergy = class UndeadEnergy {

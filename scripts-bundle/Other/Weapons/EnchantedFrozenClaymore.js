@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Other/Weapons/EnchantedFrozenClaymore.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Other/Weapons/EnchantedFrozenClaymore.cs
 if (typeof Include === "function") Include("CoreFarms.js");
 if (typeof Include === "function") Include("CoreStory.js");
 if (typeof Include === "function") Include("Story/DragonFableOrigins.js");

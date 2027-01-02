@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Story/DarkDungeon.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Story/DarkDungeon.cs
 if (typeof Include === "function") Include("CoreStory.js");
 
 var DarkDungeon = globalThis.DarkDungeon = class DarkDungeon {

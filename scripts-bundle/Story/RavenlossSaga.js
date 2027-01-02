@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Story/RavenlossSaga.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Story/RavenlossSaga.cs
 if (typeof Include === "function") Include("CoreStory.js");
 
 var RavenlossSaga = globalThis.RavenlossSaga = class RavenlossSaga {

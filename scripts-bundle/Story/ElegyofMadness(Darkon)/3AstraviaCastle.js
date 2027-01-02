@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Story/ElegyofMadness(Darkon)/3AstraviaCastle.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Story/ElegyofMadness(Darkon)/3AstraviaCastle.cs
 if (typeof Include === "function") Include("CoreStory.js");
 if (typeof Include === "function") Include("Story/ElegyofMadness(Darkon)/CoreAstravia.js");
 

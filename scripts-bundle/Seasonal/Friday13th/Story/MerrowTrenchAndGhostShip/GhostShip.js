@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/Friday13th/Story/MerrowTrenchAndGhostShip/GhostShip.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/Friday13th/Story/MerrowTrenchAndGhostShip/GhostShip.cs
 if (typeof Include === "function") Include("CoreStory.js");
 
 var GhostShip = globalThis.GhostShip = class GhostShip {

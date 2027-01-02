@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/SummerBreak/BeachPartyTokenItems.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/SummerBreak/BeachPartyTokenItems.cs
 if (typeof Include === "function") Include("CoreStory.js");
 if (typeof Include === "function") Include("Story/MemetsRealm/CoreMemet.js");
 

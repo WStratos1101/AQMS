@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Other/FreeBoosts/FreeBoostsQuest(10mns)[Rng].cs
+// Transpiled by AQMS Roslyn AST Transpiler from Other/FreeBoosts/FreeBoostsQuest(10mns)[Rng].cs
 if (typeof Include === "function") Include("CoreFarms.js");
 
 var Booster = globalThis.Booster = { Gold: 7140, Class: 8877, Reputation: 8879 };

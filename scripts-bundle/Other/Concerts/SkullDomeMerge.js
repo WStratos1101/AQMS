@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Other/Concerts/SkullDomeMerge.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Other/Concerts/SkullDomeMerge.cs
 if (typeof Include === "function") Include("CoreStory.js");
 if (typeof Include === "function") Include("CoreFarms.js");
 if (typeof Include === "function") Include("CoreDailies.js");

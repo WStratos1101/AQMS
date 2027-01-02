@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/AprilFools/Pal9001.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/AprilFools/Pal9001.cs
 if (typeof Include === "function") Include("CoreStory.js");
 
 var Pal9001 = globalThis.Pal9001 = class Pal9001 {

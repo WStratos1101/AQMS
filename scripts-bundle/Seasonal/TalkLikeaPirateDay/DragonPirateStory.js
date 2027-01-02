@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/TalkLikeaPirateDay/DragonPirateStory.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/TalkLikeaPirateDay/DragonPirateStory.cs
 if (typeof Include === "function") Include("CoreStory.js");
 
 var DragonPirateStory = globalThis.DragonPirateStory = class DragonPirateStory {

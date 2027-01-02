@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/Grenwog(Easter)/BringmethePURPLEEggs!(Armor).cs
+// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/Grenwog(Easter)/BringmethePURPLEEggs!(Armor).cs
 
 var SteampunkEggsplorer = globalThis.SteampunkEggsplorer = class SteampunkEggsplorer {
   constructor() {

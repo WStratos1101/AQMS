@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/Frostvale/Yulecat.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/Frostvale/Yulecat.cs
 
 var Yulecat = globalThis.Yulecat = class Yulecat {
   constructor() {

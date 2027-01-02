@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Nation/Materials/TaintedGem.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Nation/Materials/TaintedGem.cs
 if (typeof Include === "function") Include("CoreFarms.js");
 if (typeof Include === "function") Include("Nation/CoreNation.js");
 

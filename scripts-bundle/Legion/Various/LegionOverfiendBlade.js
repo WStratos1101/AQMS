@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Legion/Various/LegionOverfiendBlade.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Legion/Various/LegionOverfiendBlade.cs
 
 var LegionBlade = globalThis.LegionBlade = class LegionBlade {
   constructor() {

@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Story/Nation/tercesarchive.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Story/Nation/tercesarchive.cs
 if (typeof Include === "function") Include("CoreStory.js");
 if (typeof Include === "function") Include("Story/Nation/DeleuzeTundra.js");
 if (typeof Include === "function") Include("Story/Nation/VoidRefuge.js");

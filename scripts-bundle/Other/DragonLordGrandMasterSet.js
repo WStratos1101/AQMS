@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Other/DragonLordGrandMasterSet.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Other/DragonLordGrandMasterSet.cs
 if (typeof Include === "function") Include("CoreStory.js");
 if (typeof Include === "function") Include("Story/VasalkarLairWar.js");
 

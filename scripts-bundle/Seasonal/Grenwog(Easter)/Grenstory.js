@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/Grenwog(Easter)/Grenstory.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/Grenwog(Easter)/Grenstory.cs
 if (typeof Include === "function") Include("CoreStory.js");
 
 var Grenstory = globalThis.Grenstory = class Grenstory {

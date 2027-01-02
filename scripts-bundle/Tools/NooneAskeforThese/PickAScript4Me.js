@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Tools/NooneAskeforThese/PickAScript4Me.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Tools/NooneAskeforThese/PickAScript4Me.cs
 if (typeof Include === "function") Include("CoreStory.js");
 if (typeof Include === "function") Include("CoreAdvanced.js");
 if (typeof Include === "function") Include("CoreFarms.js");

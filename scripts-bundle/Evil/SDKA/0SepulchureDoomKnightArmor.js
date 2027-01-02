@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Evil/SDKA/0SepulchureDoomKnightArmor.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Evil/SDKA/0SepulchureDoomKnightArmor.cs
 if (typeof Include === "function") Include("CoreFarms.js");
 if (typeof Include === "function") Include("CoreAdvanced.js");
 if (typeof Include === "function") Include("CoreDailies.js");

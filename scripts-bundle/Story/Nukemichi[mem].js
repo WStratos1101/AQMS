@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Story/Nukemichi[mem].cs
+// Transpiled by AQMS Roslyn AST Transpiler from Story/Nukemichi[mem].cs
 if (typeof Include === "function") Include("CoreStory.js");
 
 var Nukemichi = globalThis.Nukemichi = class Nukemichi {

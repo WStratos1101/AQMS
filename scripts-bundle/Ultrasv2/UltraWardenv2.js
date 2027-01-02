@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Ultrasv2/UltraWardenv2.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Ultrasv2/UltraWardenv2.cs
 if (typeof Include === "function") Include("Ultrasv3/DependenciesUltras/CoreEnginev3.js");
 if (typeof Include === "function") Include("Ultrasv3/DependenciesUltras/CoreUltrav3.js");
 if (typeof Include === "function") Include("Ultrasv3/DependenciesUltras/UltraPotions.js");

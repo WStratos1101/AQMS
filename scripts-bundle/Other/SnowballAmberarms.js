@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Other/SnowballAmberarms.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Other/SnowballAmberarms.cs
 if (typeof Include === "function") Include("CoreFarms.js");
 
 var SnowballAmberarms = globalThis.SnowballAmberarms = class SnowballAmberarms {

@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Farm/REP/EternalREP.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Farm/REP/EternalREP.cs
 if (typeof Include === "function") Include("CoreFarms.js");
 if (typeof Include === "function") Include("CoreStory.js");
 if (typeof Include === "function") Include("Story/ThroneofDarkness/CoreToD.js");

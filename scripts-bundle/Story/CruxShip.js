@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Story/CruxShip.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Story/CruxShip.cs
 if (typeof Include === "function") Include("CoreStory.js");
 
 var CruxShip = globalThis.CruxShip = class CruxShip {

@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Story/Manor.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Story/Manor.cs
 if (typeof Include === "function") Include("CoreStory.js");
 
 var Manor = globalThis.Manor = class Manor {

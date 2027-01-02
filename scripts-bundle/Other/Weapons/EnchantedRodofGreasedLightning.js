@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Other/Weapons/EnchantedRodofGreasedLightning.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Other/Weapons/EnchantedRodofGreasedLightning.cs
 if (typeof Include === "function") Include("CoreFarms.js");
 
 var EnchantedRodofGreasedLightning = globalThis.EnchantedRodofGreasedLightning = class EnchantedRodofGreasedLightning {

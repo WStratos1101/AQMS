@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Other/Classes/MechaJouster.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Other/Classes/MechaJouster.cs
 if (typeof Include === "function") Include("CoreFarms.js");
 if (typeof Include === "function") Include("CoreAdvanced.js");
 

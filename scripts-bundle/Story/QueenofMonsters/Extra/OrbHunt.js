@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Story/QueenofMonsters/Extra/OrbHunt.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Story/QueenofMonsters/Extra/OrbHunt.cs
 if (typeof Include === "function") Include("CoreStory.js");
 
 var OrbHunt = globalThis.OrbHunt = class OrbHunt {

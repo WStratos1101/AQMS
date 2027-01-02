@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/HarvestDay/CoreHarvestDay.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/HarvestDay/CoreHarvestDay.cs
 if (typeof Include === "function") Include("CoreStory.js");
 
 var CoreHarvestDay = globalThis.CoreHarvestDay = class CoreHarvestDay {

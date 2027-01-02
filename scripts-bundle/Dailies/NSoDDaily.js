@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Dailies/NSoDDaily.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Dailies/NSoDDaily.cs
 if (typeof Include === "function") Include("CoreDailies.js");
 
 var NSODDaily = globalThis.NSODDaily = class NSODDaily {

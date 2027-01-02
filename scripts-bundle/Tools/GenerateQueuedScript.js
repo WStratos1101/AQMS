@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Tools/GenerateQueuedScript.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Tools/GenerateQueuedScript.cs
 
 var GenQueueScript = globalThis.GenQueueScript = class GenQueueScript {
   constructor() {

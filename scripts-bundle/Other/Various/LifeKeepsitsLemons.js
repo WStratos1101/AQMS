@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Other/Various/LifeKeepsitsLemons.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Other/Various/LifeKeepsitsLemons.cs
 if (typeof Include === "function") Include("CoreFarms.js");
 if (typeof Include === "function") Include("CoreStory.js");
 if (typeof Include === "function") Include("Story/Extinction.js");

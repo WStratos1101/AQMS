@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/Frostvale/NanurklurkShop.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/Frostvale/NanurklurkShop.cs
 if (typeof Include === "function") Include("CoreFarms.js");
 if (typeof Include === "function") Include("CoreAdvanced.js");
 if (typeof Include === "function") Include("Seasonal/Frostvale/Nanurluk.js");

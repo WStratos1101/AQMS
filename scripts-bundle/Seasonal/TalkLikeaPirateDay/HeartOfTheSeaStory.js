@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/TalkLikeaPirateDay/HeartOfTheSeaStory.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/TalkLikeaPirateDay/HeartOfTheSeaStory.cs
 if (typeof Include === "function") Include("CoreStory.js");
 
 var HeartOfTheSeaStory = globalThis.HeartOfTheSeaStory = class HeartOfTheSeaStory {

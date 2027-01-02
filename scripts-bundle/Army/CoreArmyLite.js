@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Army/CoreArmyLite.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Army/CoreArmyLite.cs
 if (typeof Include === "function") Include("CoreFarms.js");
 
 var CoreArmyLite = globalThis.CoreArmyLite = class CoreArmyLite {

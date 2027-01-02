@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Other/Jir'abinChallenge.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Other/Jir'abinChallenge.cs
 if (typeof Include === "function") Include("CoreStory.js");
 
 var JirabinChallenge = globalThis.JirabinChallenge = class JirabinChallenge {

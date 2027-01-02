@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Nation/Various/LeeryExchange(gold).cs
+// Transpiled by AQMS Roslyn AST Transpiler from Nation/Various/LeeryExchange(gold).cs
 if (typeof Include === "function") Include("CoreAdvanced.js");
 if (typeof Include === "function") Include("Nation/CoreNation.js");
 if (typeof Include === "function") Include("CoreFarms.js");

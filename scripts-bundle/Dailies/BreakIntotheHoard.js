@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Dailies/BreakIntotheHoard.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Dailies/BreakIntotheHoard.cs
 if (typeof Include === "function") Include("CoreDailies.js");
 if (typeof Include === "function") Include("CoreStory.js");
 if (typeof Include === "function") Include("Story/BoneBreak.js");

@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Story/SuperDeath.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Story/SuperDeath.cs
 if (typeof Include === "function") Include("CoreStory.js");
 
 var SuperDeath = globalThis.SuperDeath = class SuperDeath {

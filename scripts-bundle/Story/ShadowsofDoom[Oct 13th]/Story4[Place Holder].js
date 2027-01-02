@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Story/ShadowsofDoom[Oct 13th]/Story4[Place Holder].cs
+// Transpiled by AQMS Roslyn AST Transpiler from Story/ShadowsofDoom[Oct 13th]/Story4[Place Holder].cs
 if (typeof Include === "function") Include("CoreStory.js");
 
 var Story4 = globalThis.Story4 = class Story4 {

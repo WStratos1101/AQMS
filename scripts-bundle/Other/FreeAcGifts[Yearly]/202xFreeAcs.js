@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Other/FreeAcGifts[Yearly]/202xFreeAcs.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Other/FreeAcGifts[Yearly]/202xFreeAcs.cs
 if (typeof Include === "function") Include("CoreFarms.js");
 
 var FreeAcs = globalThis.FreeAcs = class FreeAcs {

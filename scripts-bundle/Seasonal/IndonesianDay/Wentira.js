@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/IndonesianDay/Wentira.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/IndonesianDay/Wentira.cs
 if (typeof Include === "function") Include("CoreStory.js");
 
 var Wentira = globalThis.Wentira = class Wentira {

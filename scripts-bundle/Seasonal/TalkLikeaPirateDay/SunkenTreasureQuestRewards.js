@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/TalkLikeaPirateDay/SunkenTreasureQuestRewards.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/TalkLikeaPirateDay/SunkenTreasureQuestRewards.cs
 if (typeof Include === "function") Include("CoreFarms.js");
 
 var SunkenTreasure = globalThis.SunkenTreasure = class SunkenTreasure {

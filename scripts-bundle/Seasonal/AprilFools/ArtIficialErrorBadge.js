@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/AprilFools/ArtIficialErrorBadge.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/AprilFools/ArtIficialErrorBadge.cs
 if (typeof Include === "function") Include("CoreStory.js");
 if (typeof Include === "function") Include("Seasonal/AprilFools/EbilArt.js");
 

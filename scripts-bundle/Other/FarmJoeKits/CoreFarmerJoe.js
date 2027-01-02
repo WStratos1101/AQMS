@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Other/FarmJoeKits/CoreFarmerJoe.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Other/FarmJoeKits/CoreFarmerJoe.cs
 if (typeof Include === "function") Include("Chaos/DrakathsArmor.js");
 if (typeof Include === "function") Include("Chaos/EternalDrakathSet.js");
 if (typeof Include === "function") Include("Dailies/0AllDailies.js");

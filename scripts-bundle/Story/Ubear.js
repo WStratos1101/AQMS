@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Story/Ubear.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Story/Ubear.cs
 if (typeof Include === "function") Include("CoreStory.js");
 
 var Ubear = globalThis.Ubear = class Ubear {

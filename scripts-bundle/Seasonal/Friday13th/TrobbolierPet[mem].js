@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/Friday13th/TrobbolierPet[mem].cs
+// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/Friday13th/TrobbolierPet[mem].cs
 if (typeof Include === "function") Include("CoreStory.js");
 if (typeof Include === "function") Include("CoreFarms.js");
 if (typeof Include === "function") Include("Seasonal/Friday13th/Story/CoreFriday13th.js");

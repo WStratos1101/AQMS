@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from CoreFarms.cs
+// Transpiled by AQMS Roslyn AST Transpiler from CoreFarms.cs
 
 var AlchemyTraits = globalThis.AlchemyTraits = { Dam: 0, APw: 1, Luc: 2, Int: 3, SPw: 4, hOu: 5, hRe: 6, mRe: 7, End: 8, Eva: 9, Str: 10, Cri: 11, Dex: 12, Wis: 13, Hea: 14 };
 var BoostIDs = globalThis.BoostIDs = { DailyXP60: 19189, XP20: 22448, XP60: 27552, DoomClass60: 19761, Class20: 22447, Class60: 27555, DoomREP60: 19762, REP20: 22449, REP60: 27553, DoomGold60: 19763, Gold20: 22450, Gold60: 27554 };

@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Dailies/GrumbleGrumble.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Dailies/GrumbleGrumble.cs
 if (typeof Include === "function") Include("CoreDailies.js");
 
 var GrumbleGrumble = globalThis.GrumbleGrumble = class GrumbleGrumble {

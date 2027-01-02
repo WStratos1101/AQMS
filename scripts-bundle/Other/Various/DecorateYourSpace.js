@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Other/Various/DecorateYourSpace.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Other/Various/DecorateYourSpace.cs
 
 var DecorateYourSpace = globalThis.DecorateYourSpace = class DecorateYourSpace {
   constructor() {

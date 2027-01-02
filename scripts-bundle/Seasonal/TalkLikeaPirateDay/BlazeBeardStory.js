@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/TalkLikeaPirateDay/BlazeBeardStory.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/TalkLikeaPirateDay/BlazeBeardStory.cs
 if (typeof Include === "function") Include("CoreStory.js");
 
 var BlazeBeard = globalThis.BlazeBeard = class BlazeBeard {

@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Other/Various/TwillySupportsYou.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Other/Various/TwillySupportsYou.cs
 
 var TwillySupportsYou = globalThis.TwillySupportsYou = class TwillySupportsYou {
   constructor() {

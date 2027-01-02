@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Nation/Various/VoidWarlock.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Nation/Various/VoidWarlock.cs
 if (typeof Include === "function") Include("CoreFarms.js");
 if (typeof Include === "function") Include("Nation/CoreNation.js");
 if (typeof Include === "function") Include("Nation/Various/EnchantedNulgathNationHouse.js");

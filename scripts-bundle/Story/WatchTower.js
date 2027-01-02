@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Story/WatchTower.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Story/WatchTower.cs
 if (typeof Include === "function") Include("CoreStory.js");
 
 var WatchTower = globalThis.WatchTower = class WatchTower {

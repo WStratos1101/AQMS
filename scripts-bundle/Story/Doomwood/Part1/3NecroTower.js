@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Story/Doomwood/Part1/3NecroTower.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Story/Doomwood/Part1/3NecroTower.cs
 if (typeof Include === "function") Include("CoreStory.js");
 if (typeof Include === "function") Include("Story/Doomwood/CoreDoomwood.js");
 

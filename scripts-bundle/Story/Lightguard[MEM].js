@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Story/Lightguard[MEM].cs
+// Transpiled by AQMS Roslyn AST Transpiler from Story/Lightguard[MEM].cs
 if (typeof Include === "function") Include("CoreStory.js");
 
 var Lightguard = globalThis.Lightguard = class Lightguard {

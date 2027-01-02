@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Dailies/DagesScrollFragment.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Dailies/DagesScrollFragment.cs
 if (typeof Include === "function") Include("CoreDailies.js");
 
 var DagesScrollFragment = globalThis.DagesScrollFragment = class DagesScrollFragment {

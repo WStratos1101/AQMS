@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Army/Dailies/TheEncroachingShadows.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Army/Dailies/TheEncroachingShadows.cs
 if (typeof Include === "function") Include("Ultrasv3/Entwined Eclipse/CoreEngine.js");
 if (typeof Include === "function") Include("Ultrasv3/Entwined Eclipse/CoreUltra.js");
 if (typeof Include === "function") Include("CoreFarms.js");

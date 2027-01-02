@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Other/ZodiacQuests/LeonineRegaliaRewards.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Other/ZodiacQuests/LeonineRegaliaRewards.cs
 if (typeof Include === "function") Include("CoreFarms.js");
 
 var LeonineRegalia = globalThis.LeonineRegalia = class LeonineRegalia {

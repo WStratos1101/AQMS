@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Story/AriaPet[MEM].cs
+// Transpiled by AQMS Roslyn AST Transpiler from Story/AriaPet[MEM].cs
 if (typeof Include === "function") Include("CoreStory.js");
 
 var AriaPet = globalThis.AriaPet = class AriaPet {

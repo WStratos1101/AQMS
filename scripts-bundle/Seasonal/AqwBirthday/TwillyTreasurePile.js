@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/AqwBirthday/TwillyTreasurePile.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/AqwBirthday/TwillyTreasurePile.cs
 if (typeof Include === "function") Include("CoreFarms.js");
 
 var TwillyTreasurePile = globalThis.TwillyTreasurePile = class TwillyTreasurePile {

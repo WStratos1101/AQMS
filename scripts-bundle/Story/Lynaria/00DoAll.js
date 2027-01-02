@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Story/Lynaria/00DoAll.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Story/Lynaria/00DoAll.cs
 if (typeof Include === "function") Include("CoreStory.js");
 if (typeof Include === "function") Include("Story/Lynaria/CoreLynaria.js");
 

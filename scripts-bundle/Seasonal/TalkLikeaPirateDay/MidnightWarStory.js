@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/TalkLikeaPirateDay/MidnightWarStory.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/TalkLikeaPirateDay/MidnightWarStory.cs
 if (typeof Include === "function") Include("CoreStory.js");
 
 var MidnightWar = globalThis.MidnightWar = class MidnightWar {

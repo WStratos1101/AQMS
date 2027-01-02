@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Other/Badges/YouChuteYouScore.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Other/Badges/YouChuteYouScore.cs
 
 var YouChuteYouScoreBadge = globalThis.YouChuteYouScoreBadge = class YouChuteYouScoreBadge {
   constructor() {

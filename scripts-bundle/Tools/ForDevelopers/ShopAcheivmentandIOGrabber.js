@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Tools/ForDevelopers/ShopAcheivmentandIOGrabber.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Tools/ForDevelopers/ShopAcheivmentandIOGrabber.cs
 
 var ShopAcheivmentandIOGrabber = globalThis.ShopAcheivmentandIOGrabber = class ShopAcheivmentandIOGrabber {
   constructor() {

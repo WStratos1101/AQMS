@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Story/Hollowborn/CoreHollowbornStory.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Story/Hollowborn/CoreHollowbornStory.cs
 if (typeof Include === "function") Include("CoreStory.js");
 
 var CoreHollowbornStory = globalThis.CoreHollowbornStory = class CoreHollowbornStory {

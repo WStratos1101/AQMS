@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Other/MergeShops/CrulonsMerge.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Other/MergeShops/CrulonsMerge.cs
 if (typeof Include === "function") Include("CoreFarms.js");
 if (typeof Include === "function") Include("CoreAdvanced.js");
 

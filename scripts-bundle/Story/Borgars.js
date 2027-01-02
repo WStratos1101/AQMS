@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Story/Borgars.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Story/Borgars.cs
 if (typeof Include === "function") Include("CoreStory.js");
 
 var Borgars = globalThis.Borgars = class Borgars {

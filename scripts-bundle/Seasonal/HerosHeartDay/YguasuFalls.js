@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/HerosHeartDay/YguasuFalls.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/HerosHeartDay/YguasuFalls.cs
 if (typeof Include === "function") Include("CoreStory.js");
 
 var YguasuFalls = globalThis.YguasuFalls = class YguasuFalls {

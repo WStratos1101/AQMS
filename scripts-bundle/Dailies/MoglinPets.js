@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Dailies/MoglinPets.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Dailies/MoglinPets.cs
 if (typeof Include === "function") Include("CoreDailies.js");
 
 var MoglinPets = globalThis.MoglinPets = class MoglinPets {

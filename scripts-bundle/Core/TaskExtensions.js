@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Core/TaskExtensions.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Core/TaskExtensions.cs
 
 var TaskExtensions = globalThis.TaskExtensions = class TaskExtensions {
   constructor() {

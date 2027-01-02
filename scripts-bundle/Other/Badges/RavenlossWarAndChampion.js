@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Other/Badges/RavenlossWarAndChampion.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Other/Badges/RavenlossWarAndChampion.cs
 if (typeof Include === "function") Include("CoreStory.js");
 if (typeof Include === "function") Include("Story/RavenlossSaga.js");
 

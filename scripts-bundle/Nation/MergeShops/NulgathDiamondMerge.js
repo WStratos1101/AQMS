@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Nation/MergeShops/NulgathDiamondMerge.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Nation/MergeShops/NulgathDiamondMerge.cs
 if (typeof Include === "function") Include("CoreFarms.js");
 if (typeof Include === "function") Include("CoreStory.js");
 if (typeof Include === "function") Include("CoreAdvanced.js");

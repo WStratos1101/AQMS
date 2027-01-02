@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/AkibaNewYear/Bingwen.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/AkibaNewYear/Bingwen.cs
 if (typeof Include === "function") Include("CoreStory.js");
 
 var Bingwen = globalThis.Bingwen = class Bingwen {

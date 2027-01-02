@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Other/Classes/ArchMage/Books/1BookOfMagus.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Other/Classes/ArchMage/Books/1BookOfMagus.cs
 if (typeof Include === "function") Include("CoreFarms.js");
 if (typeof Include === "function") Include("CoreStory.js");
 if (typeof Include === "function") Include("CoreDailies.js");

@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Ultrasv3/DependenciesUltras/UltraCounterAttack.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Ultrasv3/DependenciesUltras/UltraCounterAttack.cs
 
 var UltraCounterAttack = globalThis.UltraCounterAttack = class UltraCounterAttack {
   constructor() {

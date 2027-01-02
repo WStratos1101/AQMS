@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Tools/Butlerv3.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Tools/Butlerv3.cs
 if (typeof Include === "function") Include("CoreFarms.js");
 if (typeof Include === "function") Include("Army/CoreArmyLite.js");
 

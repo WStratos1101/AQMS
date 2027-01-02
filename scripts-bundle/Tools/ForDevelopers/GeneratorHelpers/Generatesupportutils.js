@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Tools/ForDevelopers/GeneratorHelpers/Generatesupportutils.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Tools/ForDevelopers/GeneratorHelpers/Generatesupportutils.cs
 
 var GeneratorSupportUtils = globalThis.GeneratorSupportUtils = class GeneratorSupportUtils {
   constructor() {

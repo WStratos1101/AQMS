@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/TalkLikeaPirateDay/DoomPirateStory.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/TalkLikeaPirateDay/DoomPirateStory.cs
 if (typeof Include === "function") Include("CoreStory.js");
 
 var DoomPirate = globalThis.DoomPirate = class DoomPirate {

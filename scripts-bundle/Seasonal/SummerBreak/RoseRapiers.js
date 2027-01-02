@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/SummerBreak/RoseRapiers.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/SummerBreak/RoseRapiers.cs
 
 var RoseRapiers = globalThis.RoseRapiers = class RoseRapiers {
   constructor() {

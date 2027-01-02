@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Story/ArtixWedding.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Story/ArtixWedding.cs
 if (typeof Include === "function") Include("CoreStory.js");
 
 var ArtixWedding = globalThis.ArtixWedding = class ArtixWedding {

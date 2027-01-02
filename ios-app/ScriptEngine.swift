@@ -15,11 +15,18 @@ struct ScriptManifestEntry: Decodable {
     let category: String?
     let description: String?
     let file: String
+    let hash: String?
+}
+
+struct ScriptHelperEntry: Decodable {
+    let file: String
+    let hash: String?
 }
 
 struct ScriptManifest: Decodable {
     let version: String?
     let scripts: [ScriptManifestEntry]
+    let helpers: [ScriptHelperEntry]?
 }
 
 final class ScriptEngine: ObservableObject {
@@ -257,6 +264,34 @@ final class ScriptEngine: ObservableObject {
         reloadScripts()
     }
 
+    private func existingFileHashes() -> [String: String] {
+        var hashes: [String: String] = [:]
+        let fm = FileManager.default
+        let sources: [URL?] = [bundledScriptsDir, scriptsDir]
+        for dir in sources.compactMap({ $0 }) {
+            let mURL = dir.appendingPathComponent("manifest.json")
+            guard let mData = try? Data(contentsOf: mURL),
+                  let m = try? JSONDecoder().decode(ScriptManifest.self, from: mData) else {
+                continue
+            }
+            for e in m.scripts {
+                if let h = e.hash, !h.isEmpty,
+                   let fURL = SecurityPathGuard.safeSubpathURL(in: dir, relativePath: e.file),
+                   fm.fileExists(atPath: fURL.path) {
+                    hashes[e.file.lowercased()] = h
+                }
+            }
+            for hEntry in (m.helpers ?? []) {
+                if let h = hEntry.hash, !h.isEmpty,
+                   let fURL = SecurityPathGuard.safeSubpathURL(in: dir, relativePath: hEntry.file),
+                   fm.fileExists(atPath: fURL.path) {
+                    hashes[hEntry.file.lowercased()] = h
+                }
+            }
+        }
+        return hashes
+    }
+
     func updateScriptsFromRepo() {
         guard !isUpdatingRepo else { return }
         let base = repoBaseURL.trimmingCharacters(in: CharacterSet(charactersIn: "/ "))
@@ -267,7 +302,7 @@ final class ScriptEngine: ObservableObject {
         }
         let expectedHost = baseURL.host?.lowercased()
         isUpdatingRepo = true
-        repoStatus = "Fetching manifest.json..."
+        repoStatus = "Checking for script updates..."
 
         URLSession.shared.dataTask(with: manifestURL) { [weak self] data, response, err in
             guard let self else { return }
@@ -294,26 +329,55 @@ final class ScriptEngine: ObservableObject {
                 return
             }
 
-            let safeEntries = manifest.scripts.prefix(5000).compactMap { entry -> (ScriptManifestEntry, URL, URL)? in
-                guard entry.file.lowercased().hasSuffix(".js"),
-                      let dest = SecurityPathGuard.safeSubpathURL(in: self.scriptsDir, relativePath: entry.file),
-                      let fileURL = SecurityPathGuard.allowedHTTPSURL("\(base)/\(entry.file)"),
-                      fileURL.host?.lowercased() == expectedHost else {
-                    return nil
+            let localHashes = self.existingFileHashes()
+            var candidateFiles: [(String, String?)] = manifest.scripts.prefix(5000).map { ($0.file, $0.hash) }
+            for helper in (manifest.helpers ?? []).prefix(500) {
+                candidateFiles.append((helper.file, helper.hash))
+            }
+
+            var toDownload: [(String, URL, URL)] = []
+            for (relFile, remoteHash) in candidateFiles {
+                guard relFile.lowercased().hasSuffix(".js"),
+                      let dest = SecurityPathGuard.safeSubpathURL(in: self.scriptsDir, relativePath: relFile) else {
+                    continue
                 }
-                return (entry, dest, fileURL)
+                let encodedPath = relFile.addingPercentEncoding(withAllowedCharacters: .urlPathAllowed) ?? relFile
+                guard let fileURL = SecurityPathGuard.allowedHTTPSURL("\(base)/\(encodedPath)"),
+                      fileURL.host?.lowercased() == expectedHost else {
+                    continue
+                }
+                if let remoteHash, !remoteHash.isEmpty,
+                   localHashes[relFile.lowercased()] == remoteHash {
+                    continue
+                }
+                toDownload.append((relFile, dest, fileURL))
             }
 
             let manifestDest = self.scriptsDir.appendingPathComponent("manifest.json")
-            try? data.write(to: manifestDest, options: .atomic)
+            let versionLabel = manifest.version ?? "1"
+
+            if toDownload.isEmpty {
+                try? data.write(to: manifestDest, options: .atomic)
+                DispatchQueue.main.async {
+                    self.isUpdatingRepo = false
+                    self.repoStatus = "Up to date (\(manifest.scripts.count) scripts, v\(versionLabel))"
+                    self.reloadScripts()
+                }
+                return
+            }
+
+            DispatchQueue.main.async {
+                self.repoStatus = "Downloading \(toDownload.count) updated scripts..."
+            }
 
             DispatchQueue.global(qos: .utility).async {
                 let semaphore = DispatchSemaphore(value: 6)
                 let group = DispatchGroup()
                 let countLock = NSLock()
                 var downloaded = 0
+                var failed = 0
 
-                for (_, dest, fileURL) in safeEntries {
+                for (_, dest, fileURL) in toDownload {
                     semaphore.wait()
                     group.enter()
                     URLSession.shared.dataTask(with: fileURL) { fData, fResp, _ in
@@ -322,21 +386,31 @@ final class ScriptEngine: ObservableObject {
                             group.leave()
                         }
                         if let http = fResp as? HTTPURLResponse, !(200...299).contains(http.statusCode) {
+                            countLock.withLock { failed += 1 }
                             return
                         }
                         if let fData, fData.count <= 2 * 1024 * 1024, let text = String(data: fData, encoding: .utf8) {
                             try? FileManager.default.createDirectory(at: dest.deletingLastPathComponent(), withIntermediateDirectories: true)
                             try? text.write(to: dest, atomically: true, encoding: .utf8)
                             countLock.withLock { downloaded += 1 }
+                        } else {
+                            countLock.withLock { failed += 1 }
                         }
                     }.resume()
                 }
 
                 group.wait()
-                let finalCount = countLock.withLock { downloaded }
+                let (finalCount, failCount) = countLock.withLock { (downloaded, failed) }
+                if failCount == 0 {
+                    try? data.write(to: manifestDest, options: .atomic)
+                }
                 DispatchQueue.main.async {
                     self.isUpdatingRepo = false
-                    self.repoStatus = "Updated \(finalCount)/\(safeEntries.count) scripts (v\(manifest.version ?? "1"))"
+                    if failCount == 0 {
+                        self.repoStatus = "Updated \(finalCount) scripts (v\(versionLabel))"
+                    } else {
+                        self.repoStatus = "Updated \(finalCount)/\(toDownload.count) scripts (retry for remaining)"
+                    }
                     self.reloadScripts()
                 }
             }

@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Dailies/ShadowScytheGeneral.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Dailies/ShadowScytheGeneral.cs
 if (typeof Include === "function") Include("CoreDailies.js");
 
 var ShadowScytheClassDaily = globalThis.ShadowScytheClassDaily = class ShadowScytheClassDaily {

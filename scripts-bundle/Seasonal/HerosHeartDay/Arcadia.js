@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/HerosHeartDay/Arcadia.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/HerosHeartDay/Arcadia.cs
 if (typeof Include === "function") Include("CoreStory.js");
 
 var Arcadia = globalThis.Arcadia = class Arcadia {

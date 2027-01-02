@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Chaos/MemoryOfMyFather.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Chaos/MemoryOfMyFather.cs
 
 var MemoryOfMyFather = globalThis.MemoryOfMyFather = class MemoryOfMyFather {
   constructor() {

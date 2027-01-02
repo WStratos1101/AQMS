@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Story/Bludrut.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Story/Bludrut.cs
 if (typeof Include === "function") Include("CoreStory.js");
 
 var Bludrut = globalThis.Bludrut = class Bludrut {

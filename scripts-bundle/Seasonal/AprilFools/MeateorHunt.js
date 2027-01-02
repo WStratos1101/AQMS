@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/AprilFools/MeateorHunt.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/AprilFools/MeateorHunt.cs
 if (typeof Include === "function") Include("CoreFarms.js");
 if (typeof Include === "function") Include("CoreStory.js");
 

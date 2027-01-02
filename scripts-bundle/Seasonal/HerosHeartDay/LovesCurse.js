@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/HerosHeartDay/LovesCurse.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/HerosHeartDay/LovesCurse.cs
 if (typeof Include === "function") Include("CoreStory.js");
 
 var LovesCurse = globalThis.LovesCurse = class LovesCurse {

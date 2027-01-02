@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Nation/AFDL/0DoAll.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Nation/AFDL/0DoAll.cs
 if (typeof Include === "function") Include("CoreFarms.js");
 if (typeof Include === "function") Include("CoreAdvanced.js");
 if (typeof Include === "function") Include("Nation/CoreNation.js");

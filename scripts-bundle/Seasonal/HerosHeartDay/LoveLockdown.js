@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/HerosHeartDay/LoveLockdown.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Seasonal/HerosHeartDay/LoveLockdown.cs
 if (typeof Include === "function") Include("CoreStory.js");
 
 var LoveLockdown = globalThis.LoveLockdown = class LoveLockdown {

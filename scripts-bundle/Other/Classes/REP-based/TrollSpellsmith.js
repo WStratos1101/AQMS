@@ -1,4 +1,4 @@
-﻿// Transpiled by AQMS Roslyn AST Transpiler from Other/Classes/REP-based/TrollSpellsmith.cs
+// Transpiled by AQMS Roslyn AST Transpiler from Other/Classes/REP-based/TrollSpellsmith.cs
 if (typeof Include === "function") Include("CoreFarms.js");
 if (typeof Include === "function") Include("CoreAdvanced.js");
 
