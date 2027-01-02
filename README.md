@@ -36,6 +36,7 @@
 <p>
   <a href="#tiếng-việt">Tiếng Việt</a> ·
   <a href="#english">Full English below</a> ·
+  <a href="SIDESTORE_GUIDE.md">SideStore / AltStore Guide</a> ·
   <a href="COPYRIGHT.md">Copyright & Licenses</a>
 </p>
 
@@ -89,7 +90,17 @@ Trước đây, người chơi AdventureQuest Worlds trên iPhone và iPad gần
 
 AQMS chỉ phục vụ mục đích sử dụng cá nhân và học tập, không phát hành trên App Store.
 
-#### Cách 1: Cài trên iPhone / iPad (SideStore, AltStore hoặc Sideloadly)
+#### Cách 1: Cài & cập nhật 1 chạm trên iPhone / iPad qua SideStore / AltStore Source (Khuyên dùng)
+
+Thêm nguồn AQMS Source 1 lần duy nhất vào **SideStore** hoặc **AltStore** để cập nhật các phiên bản mới trực tiếp trên iPhone/iPad mà không cần tải `.ipa` hay chạy lại Sideloadly:
+
+```text
+https://raw.githubusercontent.com/WStratos1101/AQMS/main/altstore-source.json
+```
+
+Xem hướng dẫn chi tiết từng bước tại [SIDESTORE_GUIDE.md](SIDESTORE_GUIDE.md).
+
+#### Cách 2: Cài thủ công bằng tệp `.ipa` (Sideloadly / AltStore / SideStore)
 
 | Bước | Thao tác thực hiện |
 | --- | --- |
@@ -98,7 +109,7 @@ AQMS chỉ phục vụ mục đích sử dụng cá nhân và học tập, khôn
 | 3. Tin cậy chứng chỉ | Trên iPhone / iPad, vào `Settings` → `General` → `VPN & Device Management`, chọn hồ sơ nhà phát triển tương ứng và bấm `Trust`. |
 | 4. Khởi chạy | Mở biểu tượng AQMS trên màn hình chính, đăng nhập game và bấm nút `MENU` ở cạnh phải để quản lý bot. |
 
-#### Cách 2: Chạy trên Mac Apple Silicon qua PlayCover
+#### Cách 3: Chạy trên Mac Apple Silicon qua PlayCover
 
 1. Tải bản `AQMS-iOS.ipa` mới nhất (hoặc tự biên dịch với cờ `./build-ios.sh --adhoc`).
 2. Kéo trực tiếp tệp `AQMS-iOS.ipa` vào cửa sổ ứng dụng PlayCover để PlayCover tự đóng gói sandbox và thư viện `PlayTools`.
@@ -213,7 +224,17 @@ Running AdventureQuest Worlds smoothly on iPhone and iPad alongside full script 
 
 AQMS is intended strictly for personal and educational sideloading and is not distributed through the App Store.
 
-#### Option 1: Install on iPhone / iPad (SideStore, AltStore, or Sideloadly)
+#### Option 1: One-Tap Install & Updates via SideStore / AltStore Source (Recommended)
+
+Add the AQMS Source once in **SideStore** or **AltStore** to receive future updates directly on your iPhone/iPad without manually downloading `.ipa` files or re-running Sideloadly:
+
+```text
+https://raw.githubusercontent.com/WStratos1101/AQMS/main/altstore-source.json
+```
+
+See the full step-by-step walkthrough in [SIDESTORE_GUIDE.md](SIDESTORE_GUIDE.md).
+
+#### Option 2: Manual `.ipa` Sideload (Sideloadly / AltStore / SideStore)
 
 | Step | Action |
 | --- | --- |
@@ -222,7 +243,7 @@ AQMS is intended strictly for personal and educational sideloading and is not di
 | 3. Trust profile | On your device, open `Settings` → `General` → `VPN & Device Management`, select your developer certificate, and tap `Trust`. |
 | 4. Launch | Open AQMS from the Home Screen, sign into the game, and tap the right-edge `MENU` handle to configure automation. |
 
-#### Option 2: Run on Apple Silicon Mac via PlayCover
+#### Option 3: Run on Apple Silicon Mac via PlayCover
 
 1. Download the latest `AQMS-iOS.ipa` (or build locally with `./build-ios.sh --adhoc`).
 2. Drag `AQMS-iOS.ipa` directly into PlayCover so PlayCover applies its app-sandbox entitlements and injects `PlayTools`.
