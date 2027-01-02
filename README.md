@@ -21,7 +21,7 @@
 </p>
 
 <p>
-  AQMS <code>v1.0.0</code> · SKADI Assistant · iOS 16+ (<code>arm64</code>) & PlayCover (Apple Silicon) · <code>Mugetsu 3.0.0</code> core
+  AQMS <code>v1.0.2</code> · SKADI Assistant · iOS 16+ (<code>arm64</code>) & PlayCover (Apple Silicon) · <code>Mugetsu 3.0.0</code> core
 </p>
 
 <p>
@@ -29,7 +29,7 @@
   <img src="https://img.shields.io/badge/iOS-16%2B-4CBB17?style=flat-square" alt="iOS 16+" />
   <img src="https://img.shields.io/badge/core-Mugetsu%203.0.0-E05D44?style=flat-square" alt="Mugetsu 3.0.0" />
   <img src="https://img.shields.io/badge/engines-JS%20%2B%20.gbot%20Non--JIT-2E8B57?style=flat-square" alt="Non-JIT Engines" />
-  <img src="https://img.shields.io/badge/AQMS-v1.0.0%20MIT-2E8B57?style=flat-square" alt="AQMS v1.0.0 MIT" />
+  <img src="https://img.shields.io/badge/AQMS-v1.0.2%20MIT-2E8B57?style=flat-square" alt="AQMS v1.0.2 MIT" />
   <img src="https://img.shields.io/badge/SKADI-All%20Rights%20Reserved-555555?style=flat-square" alt="SKADI All Rights Reserved" />
 </p>
 
@@ -42,7 +42,7 @@
 <h3><a href="https://github.com/WStratos1101/AQMS/releases/latest">Download Latest (Releases)</a> · <a href="https://github.com/WStratos1101/AQMS/releases">All Releases</a></h3>
 
 <p>
-  Latest: <a href="https://github.com/WStratos1101/AQMS/releases/tag/v1.0.0">AQMS v1.0.0 × SKADI Assistant</a>. Sideload <code>AQMS-iOS.ipa</code> on iPhone / iPad via SideStore, AltStore, or Sideloadly, or run natively on Apple Silicon Macs through PlayCover.
+  Latest: <a href="https://github.com/WStratos1101/AQMS/releases/tag/v1.0.2">AQMS v1.0.2 × SKADI Assistant</a>. Sideload <code>AQMS-iOS.ipa</code> on iPhone / iPad via SideStore, AltStore, or Sideloadly, or run natively on Apple Silicon Macs through PlayCover.
 </p>
 
 <p><em>Vietnamese guide first (<a href="#english">jump to Full English below</a>).</em></p>
@@ -71,12 +71,12 @@ Trước đây, người chơi AdventureQuest Worlds trên iPhone và iPad gần
 ### Kiến trúc & Tính năng nổi bật
 
 <details open>
-<summary>Các thành phần cốt lõi ở v1.0.0 (nhấn để thu gọn / mở rộng)</summary>
+<summary>Các thành phần cốt lõi ở v1.0.2 (nhấn để thu gọn / mở rộng)</summary>
 
 | Hạng mục | Chi tiết kỹ thuật |
 | --- | --- |
 | Lõi dựng hình Metal hợp nhất (`rust-core/`) | Thư viện tĩnh `libaqms_player.a` (`aarch64-apple-ios`) dựa trên Mugetsu `3.0.0-skua.1` (Ruffle `0.8.0` + Metal), giao tiếp `ExternalInterface` trực tiếp qua C ABI nội bộ (`aqms_player.h`), hỗ trợ Flash Anti-Aliasing, nội suy 60 FPS theo `CADisplayLink`, cuộn danh sách bằng cảm ứng (`MouseWheel`) và chủ động giải phóng VRAM/SWF để tránh bị iOS Jetsam ngắt ứng dụng. |
-| Bộ thông dịch JavaScriptCore & Roslyn Transpiler (`scripts-bundle/`) | Công cụ `AQMS.Transpiler` (`.NET 10` Roslyn AST) chuyển đổi kho kịch bản C# `auqw/Scripts` sang hơn 1.930 mô-đun JS chạy trực tiếp trên JavaScriptCore không cần JIT, tích hợp sẵn `CoreBotsRuntime`, đọc trực tiếp thông tin Merge Shop, Reputation, Quest Tree, Bank, Inventory, Auras và tự động nhặt vật phẩm rơi qua gói tin `pext` thật. Hỗ trợ cập nhật kho kịch bản trực tuyến trong ứng dụng mà không cần biên dịch lại `.ipa`. |
+| Bộ thông dịch JavaScriptCore & Roslyn Transpiler (`scripts-bundle/`) | Công cụ `AQMS.Transpiler` (`.NET 10` Roslyn AST) chuyển đổi kho kịch bản C# `auqw/Scripts` sang hơn 1.920 mô-đun JS chạy trực tiếp trên JavaScriptCore không cần JIT, tích hợp sẵn `CoreBotsRuntime`, đọc trực tiếp thông tin Merge Shop, Reputation, Quest Tree, Bank, Inventory, Auras và tự động nhặt vật phẩm rơi qua gói tin `pext` thật. Hỗ trợ tự động đồng bộ và cập nhật quest/script mới hằng ngày ngay trong ứng dụng mà không cần cài lại `.ipa`. |
 | Trình chạy Grimoire `.gbot` thuần Swift (`gbots-bundle/`) | Tích hợp sẵn 207 kịch bản `.gbot` cùng trình nhập tệp từ ứng dụng Files trên iOS, hỗ trợ đầy đủ hệ thống lệnh chiến đấu, biến động, điều kiện câu lệnh, tự động ghi đè Room ID trong gói tin và giãn nhịp gói tin chống giới hạn máy chủ AQW. |
 | <img src="Assets/skadi-icon.png" width="16" height="16" alt="SKADI" align="absmiddle" /> SKADI Assistant (`skadi-ios/`) | Module Raw-TCP không sử dụng GPU, hỗ trợ tối đa 7 tài khoản chạy song song ở hai chế độ tách biệt: Assistant (`Follow`/`Leech`, đồng bộ mục tiêu theo Leader, Smart Heal, Anti-Counter, Ultra Boss Lock) và Headless Bot (chạy `.gbot` hoặc JS đồng loạt cho cả tổ đội). |
 | Giao diện di động & Chế độ treo máy OLED | Thanh điều hướng phẳng chuẩn Apple HIG với nút `MENU` gắn cạnh phải mở ngăn kéo 6 mục (`Bot`, `Scripts`, `Tools`, `SKADI`, `Config`, `Logs`), Aura HUD trực quan (`NO HEAL` / `TAUNT` / `ENRAGE`), 5 ô lưu trang bị Loadouts, danh sách ghim Quest, lưu mật khẩu bằng iOS Keychain, tự động kết nối lại khi mất mạng và chế độ OLED AFK hạ xuống 2 FPS kèm dịch chuyển điểm ảnh chống lưu ảnh màn hình. |
@@ -195,12 +195,12 @@ Running AdventureQuest Worlds smoothly on iPhone and iPad alongside full script 
 ### Architecture & Key Features
 
 <details open>
-<summary>Core capabilities in v1.0.0 (click to collapse / expand)</summary>
+<summary>Core capabilities in v1.0.2 (click to collapse / expand)</summary>
 
 | Area | Technical Details |
 | --- | --- |
 | In-Process Metal Flash Core (`rust-core/`) | Native `arm64` static library (`libaqms_player.a`) powered by Mugetsu `3.0.0-skua.1` (Ruffle `0.8.0` + Metal) with direct in-process `ExternalInterface` C ABI (`aqms_player.h`), Flash Anti-Aliasing, 60 FPS `CADisplayLink` frame interpolation, touch-swipe `MouseWheel` scrolling, and proactive VRAM/SWF memory trimming to prevent iOS Jetsam terminations. |
-| Non-JIT JavaScriptCore & Roslyn Transpiler (`scripts-bundle/`) | `.NET 10` Roslyn AST tool (`AQMS.Transpiler`) converts the `auqw/Scripts` C# corpus into over 1,930 JavaScriptCore-validated modules backed by `CoreBotsRuntime`, live Flash readers (Merge Shops, Factions, Quest Tree, Bank, Inventory, Auras), and live `pext` drop auto-pickup. Supports in-app script repository updates without rebuilding the `.ipa`. |
+| Non-JIT JavaScriptCore & Roslyn Transpiler (`scripts-bundle/`) | `.NET 10` Roslyn AST tool (`AQMS.Transpiler`) converts the `auqw/Scripts` C# corpus into over 1,920 JavaScriptCore-validated modules backed by `CoreBotsRuntime`, live Flash readers (Merge Shops, Factions, Quest Tree, Bank, Inventory, Auras), and live `pext` drop auto-pickup. Includes daily auto-sync and in-app quest/script updates without rebuilding the `.ipa`. |
 | Native Swift Grimoire `.gbot` Engine (`gbots-bundle/`) | Bundles 207 `.gbot` scripts alongside an iOS Files importer with full command, statement, variable resolution, dynamic Room ID packet rewriting, and server-safe packet pacing. |
 | <img src="Assets/skadi-icon.png" width="16" height="16" alt="SKADI" align="absmiddle" /> SKADI Assistant (`skadi-ios/`) | 0% GPU Raw-TCP companion engine supporting up to 7 concurrent accounts across two dedicated modes: Assistant (`Follow`/`Leech`, Leader synchronization, Smart Heal, Anti-Counter, Ultra Boss Lock) and Headless Bot (parallel `.gbot` or JS execution across the squad). |
 | Tactical Mobile UI & OLED AFK Mode | Apple HIG-aligned right-edge `MENU` drawer with 6 tabs (`Bot`, `Scripts`, `Tools`, `SKADI`, `Config`, `Logs`), live Aura HUD (`NO HEAL` / `TAUNT` / `ENRAGE`), 5-Slot Gear Loadouts with automatic bank unbanking, Mobile Quest pinning, iOS Keychain credential storage, AFK Auto-Reconnect, and 2 FPS OLED burn-in-safe AFK overlay. |
