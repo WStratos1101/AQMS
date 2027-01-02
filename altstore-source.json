@@ -25,7 +25,7 @@
       "versionDate": "2027-01-02T03:54:32Z",
       "versionDescription": "Added daily auto-sync for auqw/Scripts with incremental in-app OTA quest/script updates, persistent AQW mobile joystick/skills toggle, and security hardening.",
       "downloadURL": "https://github.com/WStratos1101/AQMS/releases/download/v1.0.2/AQMS-iOS.ipa",
-      "size": 11126832,
+      "size": 11135092,
       "versions": [
         {
           "version": "1.0.2",
@@ -33,7 +33,7 @@
           "date": "2027-01-02T03:54:32Z",
           "localizedDescription": "Added daily auto-sync for auqw/Scripts with incremental in-app OTA quest/script updates, persistent AQW mobile joystick/skills toggle, and security hardening.",
           "downloadURL": "https://github.com/WStratos1101/AQMS/releases/download/v1.0.2/AQMS-iOS.ipa",
-          "size": 11126832,
+          "size": 11135092,
           "minOSVersion": "16.0"
         }
       ],

@@ -47,6 +47,10 @@ struct ContentView: View {
     @State private var showGbotImporter = false
     @State private var showLoadoutsSheet = false
     @State private var showQuestSheet = false
+    @AppStorage("aqms.menu.edgeLeft") private var menuOnLeftEdge = false
+    @AppStorage("aqms.menu.yFrac") private var menuYFraction: Double = 0.14
+    @State private var menuDragOffset = CGSize.zero
+    @State private var isDraggingMenu = false
 
     private let driftTimer = Timer.publish(every: 30, on: .main, in: .common).autoconnect()
     private let clockTimer = Timer.publish(every: 1, on: .main, in: .common).autoconnect()
@@ -107,36 +111,77 @@ struct ContentView: View {
                 }
 
                 if !bridge.isHeadless && !showPanel {
+                    GeometryReader { fullGeo in
+                        let fullW = max(fullGeo.size.width, 1)
+                        let fullH = max(fullGeo.size.height, 1)
+                        let handleW: CGFloat = 44
+                        let handleH: CGFloat = 52
+                        let edgeMargin: CGFloat = 4
+                        let minY = max(safeTop, 10) + handleH / 2
+                        let maxY = max(minY, fullH - max(safeBottom, 10) - handleH / 2)
+                        let baseX: CGFloat = menuOnLeftEdge
+                            ? (handleW / 2 + edgeMargin)
+                            : (fullW - handleW / 2 - edgeMargin)
+                        let baseY = min(max(CGFloat(menuYFraction) * fullH, minY), maxY)
+                        let liveX = min(max(baseX + menuDragOffset.width, handleW / 2 + edgeMargin), fullW - handleW / 2 - edgeMargin)
+                        let liveY = min(max(baseY + menuDragOffset.height, minY), maxY)
 
-                    HStack {
-                        Spacer()
                         Button {
+                            guard !isDraggingMenu else { return }
                             bridge.dismissKeyboard()
                             withAnimation(.easeOut(duration: 0.16)) {
                                 showPanel = true
                             }
                         } label: {
                             HStack(spacing: 0) {
-                                Rectangle()
-                                    .fill(statusColor)
-                                    .frame(width: 3, height: 76)
-                                VStack(spacing: 5) {
+                                if !menuOnLeftEdge {
+                                    Rectangle()
+                                        .fill(statusColor)
+                                        .frame(width: 3, height: handleH)
+                                }
+                                VStack(spacing: 3) {
                                     Image(systemName: "line.3.horizontal")
-                                        .font(.system(size: 17, weight: .semibold))
+                                        .font(.system(size: 15, weight: .semibold))
                                         .foregroundStyle(AQTheme.labelPrimary)
                                     Text("MENU")
-                                        .font(.system(size: 9.5, weight: .bold, design: .monospaced))
+                                        .font(.system(size: 8.5, weight: .bold, design: .monospaced))
                                         .foregroundStyle(AQTheme.labelSecondary)
                                 }
-                                .frame(width: 44, height: 76)
+                                .frame(width: handleW - 3, height: handleH)
+                                if menuOnLeftEdge {
+                                    Rectangle()
+                                        .fill(statusColor)
+                                        .frame(width: 3, height: handleH)
+                                }
                             }
-                            .background(AQTheme.panelBg.opacity(0.92))
-                            .overlay(Rectangle().stroke(AQTheme.border, lineWidth: 1))
+                            .background(AQTheme.panelBg.opacity(isDraggingMenu ? 0.98 : 0.88))
+                            .overlay(Rectangle().stroke(isDraggingMenu ? AQTheme.accent : AQTheme.border, lineWidth: 1))
                             .contentShape(Rectangle())
                         }
                         .buttonStyle(.plain)
-                        .padding(.trailing, safeTrailing)
+                        .position(x: liveX, y: liveY)
+                        .simultaneousGesture(
+                            DragGesture(minimumDistance: 8, coordinateSpace: .named("aqmsFullOverlay"))
+                                .onChanged { value in
+                                    isDraggingMenu = true
+                                    menuDragOffset = value.translation
+                                }
+                                .onEnded { value in
+                                    let endX = baseX + value.translation.width
+                                    let endY = min(max(baseY + value.translation.height, minY), maxY)
+                                    withAnimation(.spring(response: 0.24, dampingFraction: 0.84)) {
+                                        menuOnLeftEdge = endX < fullW * 0.5
+                                        menuYFraction = Double(endY / fullH)
+                                        menuDragOffset = .zero
+                                    }
+                                    DispatchQueue.main.asyncAfter(deadline: .now() + 0.05) {
+                                        isDraggingMenu = false
+                                    }
+                                }
+                        )
                     }
+                    .coordinateSpace(name: "aqmsFullOverlay")
+                    .ignoresSafeArea()
                 }
 
                 if showPanel && !bridge.isHeadless {
