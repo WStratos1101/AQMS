@@ -109,6 +109,8 @@ Xem hướng dẫn chi tiết từng bước tại [SIDESTORE_GUIDE.md](SIDESTOR
 | 3. Tin cậy chứng chỉ | Trên iPhone / iPad, vào `Settings` → `General` → `VPN & Device Management`, chọn hồ sơ nhà phát triển tương ứng và bấm `Trust`. |
 | 4. Khởi chạy | Mở biểu tượng AQMS trên màn hình chính, đăng nhập game và bấm nút `MENU` ở cạnh phải để quản lý bot. |
 
+> Giới hạn chứng chỉ 7 ngày & Developer Mode trên iOS: Khi cài bằng Apple ID miễn phí (Sideloadly, AltStore, SideStore), chứng chỉ ứng dụng chỉ có hiệu lực 7 ngày và iOS 16+ yêu cầu bật `Developer Mode` một lần duy nhất. Đây là cơ chế khóa cứng ở cấp hệ điều hành của Apple áp dụng cho mọi ứng dụng cài ngoài App Store (không thể vượt qua bằng mã nguồn bên trong ứng dụng). Khi hết 7 ngày, chỉ cần gia hạn hoặc cài đè cùng Bundle ID `com.wstratos.aqms` để giữ nguyên toàn bộ cấu hình, Loadouts và dữ liệu Keychain. Bạn có thể bật tự động gia hạn qua Wi-Fi (Sideloadly / AltStore / SideStore), hoặc ký bằng tài khoản Apple Developer / chứng chỉ UDID trả phí (hạn 365 ngày).
+
 #### Cách 3: Chạy trên Mac Apple Silicon qua PlayCover
 
 1. Tải bản `AQMS-iOS.ipa` mới nhất (hoặc tự biên dịch với cờ `./build-ios.sh --adhoc`).
@@ -242,6 +244,8 @@ See the full step-by-step walkthrough in [SIDESTORE_GUIDE.md](SIDESTORE_GUIDE.md
 | 2. Sideload | Open SideStore, AltStore, or Sideloadly, select `AQMS-iOS.ipa`, and sign with your personal Apple ID. |
 | 3. Trust profile | On your device, open `Settings` → `General` → `VPN & Device Management`, select your developer certificate, and tap `Trust`. |
 | 4. Launch | Open AQMS from the Home Screen, sign into the game, and tap the right-edge `MENU` handle to configure automation. |
+
+> 7-Day Signing Limit & Developer Mode on iOS: When sideloaded with a free Apple ID (Sideloadly, AltStore, or SideStore), app provisioning profiles expire every 7 days and iOS 16+ requires enabling `Developer Mode` once. This is an OS-level code-signing restriction enforced by Apple for all non-App Store apps and cannot be bypassed in app code. Re-signing or refreshing with the same Bundle ID (`com.wstratos.aqms`) preserves all local settings, Loadouts, and Keychain credentials. You can enable Wi-Fi auto-refresh (Sideloadly / AltStore / SideStore) or sign with a paid Apple Developer / UDID certificate for 365-day validity.
 
 #### Option 3: Run on Apple Silicon Mac via PlayCover
 
